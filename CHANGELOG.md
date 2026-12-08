@@ -1,3 +1,10 @@
+## Version 2.0.1
+
+- Simplified public reproducibility repository.
+- Removed redundant generated figures, LaTeX tables and internal audit documents.
+- Updated file catalogs and integrity manifests.
+- Scientific implementation and experimental results remain unchanged.
+
 # Changelog
 
 ## 2.0.0 — prepared for manual publication

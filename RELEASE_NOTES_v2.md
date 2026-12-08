@@ -1,4 +1,4 @@
-# Version 2.0.0 — Extended Validation and Reproducibility
+# Version 2.0.1 — Extended Validation and Reproducibility
 
 This release accompanies the revised manuscript:
 

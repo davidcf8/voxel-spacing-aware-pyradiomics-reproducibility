@@ -3,7 +3,7 @@ title: Voxel-Spacing-Aware PyRadiomics Reproducibility Repository
 message: If you use this repository, please cite the associated technical study and
   this software archive.
 type: software
-version: 2.0.0
+version: 2.0.1
 authors:
 - given-names: David
   family-names: Corral Fontecha
