@@ -74,7 +74,7 @@ Identical imaging arrays and redundant tables are stored once; the catalog resto
 
 Start with [REVIEWER_QUICKSTART.md](REVIEWER_QUICKSTART.md) and [documentation/SCIENTIFIC_SPECIFICATION.md](documentation/SCIENTIFIC_SPECIFICATION.md).
 
-Authorship is preserved in `CITATION.cff`. DOI **10.5281/zenodo.22813444** identifies the previous archive, as supplied by the authors; it is not the DOI of this candidate. No new DOI is invented. See [PUBLICATION_CHECKLIST.md](PUBLICATION_CHECKLIST.md) before publishing.
+Authorship is preserved in `CITATION.cff`.
 
 ## Licensing and limitations
 
