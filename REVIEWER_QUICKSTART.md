@@ -14,4 +14,4 @@ Read `release_claim_verification.csv` in the generated consolidation directory a
 
 For the implementation itself, install the full lock file, then run `scripts/release.py software`. This compiles both backends, retrieves official hash-verified test fixtures, runs both regression suites and independent mathematical checks. `scripts/release.py demo` produces a small native/aware feature comparison and geometry diagnostics. `scripts/release.py subset` repeats six existing benchmark configurations. Neither command represents full benchmark reproduction.
 
-Use [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for full reproduction and [FINAL_REPRODUCIBILITY_AUDIT.md](FINAL_REPRODUCIBILITY_AUDIT.md) for the actual clean-room execution record, unresolved issues and platform scope.
+See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for detailed experimental reproduction instructions.

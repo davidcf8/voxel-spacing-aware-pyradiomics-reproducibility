@@ -2,7 +2,7 @@
 
 Reproducibility material for **A Voxel-Spacing-Aware Extension of PyRadiomics for Anisotropic Texture Analysis**. Version **2.0.0** expands the verification and digital phantom evaluation of the earlier `1.0.0-paper` release. It preserves the evaluated Python/C implementation byte for byte. This is a research reproducibility release, distinct from upstream PyRadiomics versioning.
 
-The archived clean-room audit executed the full benchmark and all four reproduction levels on an Apple M1 Pro (macOS ARM64); regenerated feature and bootstrap tables matched the archived results byte for byte. The publication cleanup retains these scientific inputs and outputs, removes external image fixtures from the source archive, and is verified separately. See the [final audit](FINAL_REPRODUCIBILITY_AUDIT.md) and [manuscript crosswalk](documentation/FIGURE_TABLE_CROSSWALK.md). Linux execution remains untested.
+The experimental workflows were evaluated on macOS ARM64. Linux execution has not been independently verified.
 
 ## Scientific scope
 
@@ -72,7 +72,7 @@ Identical imaging arrays and redundant tables are stored once; the catalog resto
 
 ## Reading and citation
 
-Start with [REVIEWER_QUICKSTART.md](REVIEWER_QUICKSTART.md), [documentation/SCIENTIFIC_SPECIFICATION.md](documentation/SCIENTIFIC_SPECIFICATION.md), and [documentation/MANUSCRIPT_TRACEABILITY.md](documentation/MANUSCRIPT_TRACEABILITY.md). The [final audit](FINAL_REPRODUCIBILITY_AUDIT.md) distinguishes historical evidence, newly executed checks and untested stages.
+Start with [REVIEWER_QUICKSTART.md](REVIEWER_QUICKSTART.md) and [documentation/SCIENTIFIC_SPECIFICATION.md](documentation/SCIENTIFIC_SPECIFICATION.md).
 
 Authorship is preserved in `CITATION.cff`. DOI **10.5281/zenodo.22813444** identifies the previous archive, as supplied by the authors; it is not the DOI of this candidate. No new DOI is invented. See [PUBLICATION_CHECKLIST.md](PUBLICATION_CHECKLIST.md) before publishing.
 
