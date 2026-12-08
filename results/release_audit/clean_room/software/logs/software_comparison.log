@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "RELEASE_ROOT/scripts/compare_software.py", line 9, in <module>
+    p=f'01_reproduction/regression_{v}.xml';want=counts(ROOT/'revision_validation'/p);got=counts(B/p);checks.append(dict(check='regression_'+v,expected=want,actual=got,passed=want==got))
+  File "RELEASE_ROOT/scripts/compare_software.py", line 7, in counts
+    r=ET.parse(gzip.open(p,'rb') if p.suffix=='.gz' else p).getroot();s=list(r.iter('testsuite'));return {k:sum(int(x.attrib.get(k,0)) for x in s) for k in ['tests','failures','errors','skipped']}
+  File "LOCAL_PATH_REDACTED", line 1222, in parse
+    tree.parse(source, parser)
+  File "LOCAL_PATH_REDACTED", line 580, in parse
+    self._root = parser._parse_whole(source)
+xml.etree.ElementTree.ParseError: not well-formed (invalid token): line 1, column 15166

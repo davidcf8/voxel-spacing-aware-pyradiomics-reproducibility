@@ -1,0 +1,32 @@
+[
+  {
+    "shape": "(128, 128, 128)",
+    "spacing": "(5, 5, 1)",
+    "expanded_voxels": 52428800,
+    "expanded_roi": 12500000,
+    "expansion_factor": 25,
+    "estimated_bytes": 27411939328,
+    "budget_bytes": 2147483648,
+    "allowed": false
+  },
+  {
+    "shape": "(256, 256, 256)",
+    "spacing": "(10, 10, 1)",
+    "expanded_voxels": 1677721600,
+    "expanded_roi": 500000000,
+    "expansion_factor": 100,
+    "estimated_bytes": 2101821308928,
+    "budget_bytes": 2147483648,
+    "allowed": false
+  },
+  {
+    "shape": "(64, 64, 64)",
+    "spacing": "(1001, 1, 1)",
+    "expanded_voxels": 262406144,
+    "expanded_roi": 100100000,
+    "expansion_factor": 1001,
+    "estimated_bytes": 111033614336,
+    "budget_bytes": 2147483648,
+    "allowed": false
+  }
+]

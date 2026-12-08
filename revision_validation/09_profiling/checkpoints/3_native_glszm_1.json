@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "wall_seconds": 0.0010215420043095946,
+  "process_peak_rss_bytes": 137347072,
+  "baseline_high_water_bytes": 136691712,
+  "native_shape": [
+    6,
+    36,
+    46
+  ],
+  "native_roi_voxels": 1336,
+  "spacing_zyx": [
+    5.0,
+    0.9,
+    0.7
+  ],
+  "guard": {
+    "expanded_voxels": 69552,
+    "expanded_roi": 9352,
+    "expansion_factor": 7,
+    "estimated_bytes": 139436032,
+    "budget_bytes": 2147483648,
+    "allowed": true
+  },
+  "input": 3,
+  "method": "native",
+  "family": "glszm",
+  "repetition": 1
+}

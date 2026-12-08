@@ -1,0 +1,22 @@
+{
+  "target_files": 18,
+  "supplemental_objects": 3,
+  "seed": 4517,
+  "realizations_per_class": 1,
+  "acquisition_spacing": [
+    5,
+    0.9,
+    0.7
+  ],
+  "targets": [
+    1.0,
+    0.7
+  ],
+  "integer_lattice_comparisons": 33120,
+  "integer_lattice_objects": 30,
+  "integer_lattice_geometries": 4,
+  "integer_lattice_discretizations": 6,
+  "integer_lattice_features": 46,
+  "resampled_roi_voxel_counts": "not archived; cannot verify from feature-only files",
+  "additional_extraction_executed": false
+}

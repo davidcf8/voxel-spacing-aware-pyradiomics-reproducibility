@@ -1,0 +1,33 @@
+{
+  "command": "patch --batch -p1 -i implementation/voxel_spacing_overlay.patch",
+  "exit_code": 0,
+  "matched_overlay_files": [
+    "radiomics/featureextractor.py",
+    "radiomics/glcm.py",
+    "radiomics/shape2D.py",
+    "radiomics/gldm.py",
+    "radiomics/firstorder.py",
+    "radiomics/__init__.py",
+    "radiomics/ngtdm.py",
+    "radiomics/spacing_utils.py",
+    "radiomics/glrlm.py",
+    "radiomics/glszm.py",
+    "radiomics/imageoperations.py",
+    "radiomics/shape.py",
+    "radiomics/generalinfo.py",
+    "radiomics/base.py",
+    "radiomics/schemas/paramSchema.yaml",
+    "radiomics/schemas/schemaFuncs.py",
+    "radiomics/scripts/__init__.py",
+    "radiomics/scripts/voxel.py",
+    "radiomics/scripts/segment.py",
+    "radiomics/src/cshape.c",
+    "radiomics/src/_cmatrices.c",
+    "radiomics/src/cmatrices.c",
+    "radiomics/src/CMakeLists.txt",
+    "radiomics/src/_cshape.c",
+    "radiomics/src/cshape.h",
+    "radiomics/src/cmatrices.h"
+  ],
+  "all_byte_identical": true
+}

@@ -1,0 +1,36 @@
+{
+  "figures": 5,
+  "inspected_formats": [
+    "png"
+  ],
+  "all_panels_readable": true,
+  "no_clipping": true,
+  "final_render_comparison": [
+    {
+      "file": "figure1_extraction_strategy.png",
+      "pixel_file_bytes_unchanged": true
+    },
+    {
+      "file": "figure2_digital_phantom_acquisitions.png",
+      "pixel_file_bytes_unchanged": true
+    },
+    {
+      "file": "figure5_glszm_equivalence_efficiency.png",
+      "pixel_file_bytes_unchanged": true
+    },
+    {
+      "file": "figure3_directional_weighting.png",
+      "pixel_file_bytes_unchanged": false
+    },
+    {
+      "file": "figure4_reference_agreement.png",
+      "pixel_file_bytes_unchanged": true
+    }
+  ],
+  "additional_visual_checks": [
+    "Final exponential legend in figure 3",
+    "New-run figure 5 with explicit profiling provenance label"
+  ],
+  "notes": "Final archived figures checked against earlier visually reviewed renderings. Final manuscript caption/artwork crosswalk pending.",
+  "record_scope": "Historical rc1 preparation evidence. Publication cleanup and current metadata/figure checks are recorded separately in publication_cleanup/ and the root final audit."
+}

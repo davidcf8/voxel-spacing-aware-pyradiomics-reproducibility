@@ -1,131 +1,97 @@
-# Voxel-Spacing-Aware PyRadiomics Reproducibility Repository
+# Voxel-Spacing-Aware PyRadiomics — revised reproducibility release
 
-This repository contains the implementation snapshot and reproducibility material supporting the technical study "A Voxel-Spacing-Aware Extension of PyRadiomics for Anisotropic Texture Analysis".
+Reproducibility material for **A Voxel-Spacing-Aware Extension of PyRadiomics for Anisotropic Texture Analysis**. Version **2.0.0** expands the verification and digital phantom evaluation of the earlier `1.0.0-paper` release. It preserves the evaluated Python/C implementation byte for byte. This is a research reproducibility release, distinct from upstream PyRadiomics versioning.
 
-## Scope
+The archived clean-room audit executed the full benchmark and all four reproduction levels on an Apple M1 Pro (macOS ARM64); regenerated feature and bootstrap tables matched the archived results byte for byte. The publication cleanup retains these scientific inputs and outputs, removes external image fixtures from the source archive, and is verified separately. See the [final audit](FINAL_REPRODUCIBILITY_AUDIT.md) and [manuscript crosswalk](documentation/FIGURE_TABLE_CROSSWALK.md). Linux execution remains untested.
 
-The repository focuses on software validation using synthetic phantoms. It does not contain clinical CT or MRI data, private cohort data, or raw patient images. The voxel-spacing-aware functionality is an opt-in methodological extension to PyRadiomics. Outputs from this mode should not be interpreted as conventional IBSI reference values.
+## Scientific scope
 
-## Implemented Approach
+Anisotropic sampling changes the physical distances represented by voxel neighborhoods. The optional `weightingNorm="voxelSpacing"` mode handles this differently across texture families:
 
-The included implementation snapshot adds spacing-aware behavior to selected texture families:
+| Family | Original operation | Consequence |
+| --- | --- | --- |
+| GLCM | Inverse anisotropy-relative weighting of directional feature values | Retains the native directional count matrices; changes angular aggregation |
+| NGTDM | Spacing-weighted mean over native neighbors | Retains native neighbor locations, but changes accumulated differences |
+| GLRLM, GLDM, GLSZM | Integer repetition of discretized gray levels and mask at nominal spacing h=min(spacing) | Changes the computational lattice, run lengths, dependencies and voxel multiplicity |
 
-- GLCM: anisotropy-relative feature-level angular aggregation.
-- NGTDM: anisotropy-relative weighted neighborhood mean.
-- GLRLM, GLDM, and GLSZM: finite-volume zero-order-hold representation on an expanded lattice.
+For matched integer ratios, aligned cells, masks and discretized labels, the finite-volume values for GLRLM/GLDM/GLSZM agree with nearest-neighbor replication. The 33,120 benchmark checks concern four specific geometries with h=1 mm, six discretizations and 46 features. They do not establish equivalence for arbitrary resampling grids or for GLCM/NGTDM. Noninteger ratios use NumPy ties-to-even rounding and approximate physical support. Direction cosines are not incorporated in the spacing-aware weights.
 
-For the finite-volume paths, discretized gray levels are replicated into isotropic subcells rather than interpolated. This does not generate interpolated gray levels, but it changes the computational lattice and should not be described as preserving native voxel topology. The current spacing-aware implementation uses NumPy array order `(z, y, x)`, SimpleITK spacing order `(x, y, z)`, and maps spacing with `GetSpacing()[::-1]`. The SimpleITK direction matrix is not incorporated in the spacing-aware calculations.
+The original inverse-weighting formulation remains the default **within the opt-in mode**. Alternative exponents, exponential weighting, analytical GLSZM and physical-volume GLSZM are separate experimental functions. Analytical GLSZM is a computationally equivalent optimization; physical-volume GLSZM changes descriptor units. Neither replaces the distributed original implementation.
 
-All validation experiments are fully 3D with `force2D=False`.
+## What the revision adds
 
-## Repository Structure
+- Separate upstream and modified builds, regression evidence, backend import checks, and default/isotropic compatibility.
+- Independent NumPy reference implementations for five texture families: 11 cases, five configurations, 4125 feature comparisons and 319 matrix checks.
+- A digital phantom benchmark of 30 generated objects, 15 acquisition geometries and six discretizations: 2700 configurations and 2,405,700 feature values.
+- Mathematical sensitivity analyses, object-level bootstrap intervals, class/discretization/target sensitivities, post hoc NGTDM diagnostics, and isolated-process runtime/RSS profiling.
+- Machine-readable claim, source, schema and integrity manifests, with reproducible table and figure workflows.
 
-```text
-AUDIT/                                  Audit and provenance notes
-experiments/                            Synthetic phantoms, scripts, figures, and frozen outputs
-implementation/radiomics/               Frozen voxel-spacing-aware PyRadiomics implementation snapshot
-parameter_examples/                     Example parameter files
-results/                                Frozen machine-readable validation summaries
-scripts/                                Supporting scripts, where present
-tests/                                  Dedicated synthetic tests
-reproduce_paper.py                      Lightweight published-output verification
-rerun_experiments.py                    End-to-end local regeneration workflow
-requirements.txt                        Lightweight verification dependencies
-requirements-repro.txt                  End-to-end build and regeneration dependencies
-```
+The primary benchmark reports 41 improved, 23 worsened and 11 equivalent feature means under its numerical tolerance. GLCM mean NAE decreases from 0.718940 to 0.522601; 22 of 24 means decrease, but only 17 pointwise intervals lie entirely below zero. Family mean improvement occurs in nine of ten classes and all six discretizations. Other families show unfavorable and conditional behavior. Physical-volume GLSZM has a larger mean reference error than the original finite-volume definition. Extreme NGTDM means are retained and explicitly diagnosed.
 
-No manuscript source or submission drafting files are included in this release copy.
+These are software and synthetic-reference results. They establish neither clinical utility nor universal superiority. The modified descriptors are **not claimed to be formally IBSI-compliant**.
 
-## Reproduction Levels
+## Install
 
-### Lightweight Verification
+Use a new Python 3.10 environment and a C compiler (Apple Command Line Tools on macOS, or an appropriate compiler toolchain elsewhere). The historical and release checks use Python 3.10.9. The pinned scientific dependencies are in `environment/requirements-lock.txt`.
 
 ```bash
-python reproduce_paper.py
+python3.10 -m venv .venv
+.venv/bin/python -m pip install -r environment/requirements-lock.txt
 ```
 
-This checks the frozen machine-readable outputs and reported validation quantities. It writes local verification artifacts under `reproduced_results/`, which is ignored by Git.
+All commands below use that interpreter. Do not rely on an already activated environment. Source is compiled locally; no platform-specific extension binaries are distributed. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for precise tested versus intended platform support, resource controls and output locations.
 
-Expected final line:
+## Four reproducibility levels
 
-```text
-Overall status: PASS
-```
+| Objective | Command | Scope |
+| --- | --- | --- |
+| 1. Integrity, archived numerical claims, tables and figures | `.venv/bin/python scripts/release.py review` | Recomputes statistics from archived values; no C build or feature extraction |
+| 2. Software verification | `.venv/bin/python scripts/release.py software` | Separate C builds, official upstream fixtures, regression, reference fixtures, equivalence and compatibility |
+| 3. Complete end-to-end reproduction | `.venv/bin/python scripts/release.py full` | New extraction, statistical analyses, mathematical experiments, NGTDM diagnostics and profiling |
+| 4. Small usage demonstration | `.venv/bin/python scripts/release.py demo` | Native versus opt-in extraction from a shipped anisotropic synthetic image and mask |
 
-### End-to-End Reproduction
+A small end-to-end regression subset is also available with `scripts/release.py subset`. It repeats six existing object/geometry configurations and compares their values against the archived benchmark. It is not the complete benchmark.
+
+Generated files are isolated under `.runs/<level>/`; use `--run NAME` for a separate attempt. Frozen results and implementation sources are never overwritten by these entry points. Commands stop on errors and retain logs. First-time software verification downloads official public PyRadiomics regression images using a checked-in URL/hash manifest. They are test fixtures, not a clinical study and not part of this archive.
+
+## Repository map
+
+The original top-level architecture is retained:
+
+- `implementation/radiomics/`: exact published/evaluated overlay; reproducible patch alongside it.
+- `experiments/`, `parameter_examples/`, `tests/`, `reproduce_paper.py`, `rerun_experiments.py`: historical first-release material. Legacy entry points concern the earlier evaluation, not the complete revised claims.
+- `revision_validation/src/`, `configs/`, `tests/`: revised scientific implementations, fixed designs and tests.
+- `revision_validation/01_reproduction/` through `13_final_results_consolidation/`: archived evidence by analysis stage. Historical path `04_physical_phantoms` is retained for traceability; it contains **digital**, simulated acquisitions.
+- `environment/`: pinned dependencies, exact-commit source subset, fixture provenance.
+- `scripts/`: public orchestration and independent release checks.
+- `manifests/`: integrity, source-to-release transformations, schemas and manuscript traceability.
+- `figures/`, `tables/`: release figures/tables and their source crosswalk.
+- `documentation/`: methods, provenance, limitations and the audit of the earlier repository.
+
+Identical imaging arrays and redundant tables are stored once; the catalog restores their original logical paths. Large textual results are losslessly gzip-compressed; the workflow verifies and expands them in `.runs/`. The source catalog records both compressed and expanded hashes. Archived checkpoint and imaging arrays retain their seeds, metadata and scientific values.
+
+## Reading and citation
+
+Start with [REVIEWER_QUICKSTART.md](REVIEWER_QUICKSTART.md), [documentation/SCIENTIFIC_SPECIFICATION.md](documentation/SCIENTIFIC_SPECIFICATION.md), and [documentation/MANUSCRIPT_TRACEABILITY.md](documentation/MANUSCRIPT_TRACEABILITY.md). The [final audit](FINAL_REPRODUCIBILITY_AUDIT.md) distinguishes historical evidence, newly executed checks and untested stages.
+
+Authorship is preserved in `CITATION.cff`. DOI **10.5281/zenodo.22813444** identifies the previous archive, as supplied by the authors; it is not the DOI of this candidate. No new DOI is invented. See [PUBLICATION_CHECKLIST.md](PUBLICATION_CHECKLIST.md) before publishing.
+
+## Licensing and limitations
+
+The original BSD-3-Clause license and Harvard Medical School copyright notice are preserved. See [documentation/THIRD_PARTY_NOTICES.md](documentation/THIRD_PARTY_NOTICES.md). There are no private clinical images or credentials in the intended distribution. Public author/copyright names are retained as required attribution; workstation paths are removed from distributed metadata with changes recorded in the source catalog.
+
+Finite-volume expansion can be expensive. The experiment adapter enforces a 2 GiB conservative allocation estimate, an expanded-voxel limit and a repeat-factor limit; the unchanged library guard alone limits the expansion factor. Workflows default to one worker and one numerical-library thread. The final target sensitivity includes only three additional objects and one geometry; matched nominal targets do not eliminate lattice/mask/discretization confounding. Only three realizations per phantom class are available. Bootstrap intervals are pointwise, without multiplicity adjustment. Profiling values depend on hardware and process accounting. The identity of any complementary clinical-study implementation is not established by this package.
+
+## Distribution and publication files
+
+This distribution deliberately contains no hidden files. `GITIGNORE.template` contains the Git exclusions; copy it to `.gitignore` in your Git working tree before staging changes. `ZENODO_METADATA.json` contains the deposition metadata; for a GitHub–Zenodo integration that uses `.zenodo.json`, copy it to that name in the Git working tree. These optional Git working-tree files are excluded from the standalone archive.
 
 ```bash
-python -m pip install -r requirements-repro.txt
-python rerun_experiments.py
+cp GITIGNORE.template .gitignore
+# Optional, if using Zenodo's GitHub metadata integration:
+cp ZENODO_METADATA.json .zenodo.json
 ```
 
-The end-to-end workflow:
+The repository contains synthetic benchmark images, not the external upstream regression images. Those fixtures are retrieved from official URLs and checked against SHA-256 hashes when the software/full workflow needs them. The unexecuted clinical-input prototype and transient pytest caches are excluded. Historical failures and unfavorable scientific results remain available.
 
-- reconstructs upstream PyRadiomics at commit `8ed579383b44806651c463d5e691f3b2b57522ab`;
-- overlays the included `implementation/radiomics/` snapshot;
-- builds the local compiled extension modules;
-- verifies that `radiomics` and `_cmatrices` are loaded from the local reproduction build;
-- reruns the experiments from the included synthetic NIfTI inputs;
-- writes regenerated outputs under `results/rerun/`;
-- compares regenerated outputs with the frozen published outputs;
-- runs the lightweight verification workflow.
-
-Expected final lines:
-
-```text
-End-to-end rerun: PASS
-Published-result verification: PASS
-Overall status: PASS
-```
-
-Useful options:
-
-```bash
-python rerun_experiments.py --clean
-python rerun_experiments.py --skip-build
-python rerun_experiments.py --upstream-source /path/to/pyradiomics
-python rerun_experiments.py --run-upstream-tests
-python rerun_experiments.py --verbose
-```
-
-Generated build and rerun outputs are local artifacts and are intentionally ignored by Git.
-
-## Validation Summary
-
-The frozen outputs support the following validation results:
-
-- Clean upstream suite in the reconstructed release tree: 3563 / 3563 tests passed.
-- Default compatibility: 75 texture features, 0 classified as changed, mean absolute difference `8.08e-16`, maximum absolute difference `5.68e-14`.
-- Isotropic equivalence: exact equivalence across 75 texture features.
-- Anisotropic activation medians: GLCM 10.1%, GLRLM 26.1%, NGTDM 33.6%, GLDM 49.1%, GLSZM 40.0%.
-- GLDM and GLSZM changed-feature counts: 11/14 and 8/16, respectively.
-- Finite-volume rounding sensitivity: `2.5:1:1` gives `q_z=2` and -20.0% through-plane representation error; `3.5:1:1` gives `q_z=4` and +14.3%.
-- Rounding sensitivity summary: largest family-level median relative feature difference 0.167 for GLSZM; lowest Spearman correlation 0.900 for NGTDM.
-- Discretization sensitivity: binWidth values 5, 10, 25, and 50; median relative difference versus native 14.5% to 23.3%; Spearman correlation 0.973 to 0.982.
-- Resampling comparison: nearest-neighbor 192/225 changed, linear 225/225, B-spline 225/225, voxelSpacing 192/225.
-- Resampling median-of-family-medians: nearest-neighbor 0.333, linear 0.304, B-spline 0.302, voxelSpacing 0.307.
-- Computational profiling: synthetic native volumes 16x64x64, 32x96x96, and 48x128x128; ROI sizes 12,126, 50,328, and 139,028; expansion factors R=1,2,3,5,7. The most demanding validated geometry uses spacing `0.7:0.7:5.0`, `q=(1,1,7)`, expanded shape `48x128x896`, and expanded ROI 973,196.
-
-Runtime and memory measurements are machine-dependent. The frozen profiling outputs remain included as reference results for the tested environment.
-
-## Requirements
-
-Use `requirements.txt` for the lightweight verification workflow. Use `requirements-repro.txt` for the end-to-end workflow, which rebuilds the local PyRadiomics extension. The validated development environment used Python 3.10.9 with NumPy 2.2.6, SimpleITK 2.5.5, and pytest 8.4.2. Other platforms may produce different runtime or memory measurements.
-
-## Citation
-
-Citation metadata are provided in `CITATION.cff`. A DOI will be added after archival of the `v1.0.0-paper` release.
-
-## License
-
-See `LICENSE`. This repository includes PyRadiomics-derived implementation material and preserves the licensing terms provided in the release copy.
-
-## Limitations
-
-- Finite-volume representation uses integer repeat factors.
-- Non-integer spacing ratios are rounded, which introduces a quantified representation error.
-- Expansion can increase memory requirements.
-- The library-level safeguard limits the expansion factor R, not absolute expanded voxel count.
-- The SimpleITK direction matrix is not incorporated in the current spacing-aware paths.
-- Validation is synthetic software validation, not clinical validation.
-- No independent IBSI benchmark is claimed for voxelSpacing mode.
+For manual GitHub and Zenodo publication, follow [PUBLICATION_CHECKLIST.md](PUBLICATION_CHECKLIST.md). The previous DOI is a historical reference, not a DOI assigned to this new version.

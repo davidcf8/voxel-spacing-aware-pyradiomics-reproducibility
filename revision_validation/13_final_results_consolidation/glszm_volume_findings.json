@@ -1,0 +1,9 @@
+{
+  "small_FV": 1840,
+  "full_FV": 43200,
+  "physical_transformation": 1056,
+  "physical_features_lower_error_than_FV": 4,
+  "physical_features_higher_error_than_FV": 4,
+  "invariant_features": 8,
+  "within_definition_reference_max_difference": 0.0
+}

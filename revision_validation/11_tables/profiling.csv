@@ -1,0 +1,4 @@
+method,median_seconds,max_rss_bytes
+analytical_glszm,0.0042991249938495,141918208
+aware_original,0.0143597910064272,173441024
+native,0.0043597919866442,141557760

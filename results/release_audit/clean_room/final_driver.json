@@ -1,0 +1,110 @@
+[
+  {
+    "stage": "reuse_official_fixtures_within_clean_room",
+    "files": 19,
+    "all_sha256_verified": true,
+    "no_scientific_outputs_or_builds_reused": true
+  },
+  {
+    "stage": "documented_full_environment",
+    "command": [
+      "CLEAN_ENV/bin/python",
+      "-m",
+      "pip",
+      "install",
+      "--no-index",
+      "-r",
+      "RELEASE_ROOT/environment/requirements-lock.txt"
+    ],
+    "returncode": 0,
+    "seconds": 0.48092850000830367
+  },
+  {
+    "stage": "software",
+    "command": [
+      "CLEAN_ENV/bin/python",
+      "RELEASE_ROOT/scripts/release.py",
+      "software",
+      "--run",
+      "software-final"
+    ],
+    "returncode": 0,
+    "seconds": 86.85965008300263
+  },
+  {
+    "stage": "demo",
+    "command": [
+      "CLEAN_ENV/bin/python",
+      "RELEASE_ROOT/scripts/release.py",
+      "demo",
+      "--run",
+      "demo-final"
+    ],
+    "returncode": 0,
+    "seconds": 4.4002942919614725
+  },
+  {
+    "stage": "subset",
+    "command": [
+      "CLEAN_ENV/bin/python",
+      "RELEASE_ROOT/scripts/release.py",
+      "subset",
+      "--run",
+      "subset-final"
+    ],
+    "returncode": 0,
+    "seconds": 8.336812166962773
+  },
+  {
+    "stage": "minimal_environment_isolation",
+    "command": [
+      "REVIEW_ENV/bin/python",
+      "-c",
+      "import importlib.util,sys; assert sys.prefix != sys.base_prefix; assert importlib.util.find_spec('SimpleITK') is None; assert importlib.util.find_spec('radiomics') is None; print('Minimal reviewer environment: no radiomics/SimpleITK; fresh isolated venv')"
+    ],
+    "returncode": 0,
+    "seconds": 0.0218073750147596
+  },
+  {
+    "stage": "minimal_review",
+    "command": [
+      "REVIEW_ENV/bin/python",
+      "RELEASE_ROOT/scripts/release.py",
+      "review",
+      "--run",
+      "review-final"
+    ],
+    "returncode": 0,
+    "seconds": 55.52192066697171
+  },
+  {
+    "stage": "additional_analysis_comparison",
+    "command": [
+      "CLEAN_ENV/bin/python",
+      "RELEASE_ROOT/verification/compare_reproduced_analyses.py",
+      "RELEASE_ROOT/.runs/full-final/revision_validation"
+    ],
+    "returncode": 0,
+    "seconds": 2.2879354580072686
+  },
+  {
+    "stage": "figures_from_new_results",
+    "command": [
+      "CLEAN_ENV/bin/python",
+      "RELEASE_ROOT/scripts/figures_from_archive.py",
+      "RELEASE_ROOT/.runs/full-final/revision_validation",
+      "New clean-room macOS measurements"
+    ],
+    "returncode": 0,
+    "seconds": 14.509720792004373
+  },
+  {
+    "stage": "historical_lightweight_workflow",
+    "command": [
+      "REVIEW_ENV/bin/python",
+      "RELEASE_ROOT/reproduce_paper.py"
+    ],
+    "returncode": 0,
+    "seconds": 0.233965374995023
+  }
+]

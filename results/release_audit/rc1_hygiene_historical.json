@@ -1,0 +1,89 @@
+{
+  "workstation_paths": [],
+  "credential_patterns": [],
+  "compiled_or_cache_files": [],
+  "broken_local_markdown_links": [],
+  "duplicate_large_files": [],
+  "largest_files": [
+    {
+      "file": "revision_validation/07_statistics/all_feature_errors.csv.gz",
+      "bytes": 91083721
+    },
+    {
+      "file": "environment/upstream-source.tar.gz",
+      "bytes": 34517099
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/features.csv.gz",
+      "bytes": 30802589
+    },
+    {
+      "file": "revision_validation/07_statistics/per_feature_spacing_agreement.csv.gz",
+      "bytes": 4734524
+    },
+    {
+      "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/ngtdm_existing_observations.csv.gz",
+      "bytes": 4017967
+    },
+    {
+      "file": "manifests/source_to_release.csv",
+      "bytes": 2381722
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2049141
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2047892
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2045729
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2045699
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2045697
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2045673
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2045608
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2045560
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2045385
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2044907
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2044866
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2044698
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2044592
+    },
+    {
+      "file": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes": 2044487
+    }
+  ]
+}

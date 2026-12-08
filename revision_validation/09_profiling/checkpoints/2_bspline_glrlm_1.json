@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "wall_seconds": 0.01589300000341609,
+  "process_peak_rss_bytes": 138444800,
+  "baseline_high_water_bytes": 136609792,
+  "native_shape": [
+    5,
+    32,
+    32
+  ],
+  "native_roi_voxels": 628,
+  "spacing_zyx": [
+    7,
+    1,
+    1
+  ],
+  "guard": {
+    "expanded_voxels": 35840,
+    "expanded_roi": 4396,
+    "expansion_factor": 7,
+    "estimated_bytes": 136912000,
+    "budget_bytes": 2147483648,
+    "allowed": true
+  },
+  "input": 2,
+  "method": "bspline",
+  "family": "glrlm",
+  "repetition": 1
+}

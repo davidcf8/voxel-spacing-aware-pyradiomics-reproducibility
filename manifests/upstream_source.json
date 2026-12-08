@@ -1,0 +1,475 @@
+{
+  "commit": "8ed579383b44806651c463d5e691f3b2b57522ab",
+  "original_git_archive_sha256": "e6fa3fa2c1c10bfcb48fd08889b3c270e37296864bb75d310bf805d72436edb3",
+  "distributed_source_archive_sha256": "4e22beec018b9cee1f7ed59f54eb739cc1320f8d309b58321baf900c9c70e240",
+  "scope": "Unchanged upstream source, tests, numerical baselines, eight example settings and license/build files. All NRRD images and masks are excluded; required regression fixtures are obtained separately using the official URL/SHA-256 manifest.",
+  "files": [
+    {
+      "file": "CMakeLists.txt",
+      "sha256": "5a373664d921c6386de9da8d1576482cabf126b6659b244d80001aae3479413a",
+      "size_bytes": 237
+    },
+    {
+      "file": "LICENSE.txt",
+      "sha256": "5c1fc504fb0865a72a29e035b25ef3513e6d7e9c7169cb445eae855f03b006e2",
+      "size_bytes": 1467
+    },
+    {
+      "file": "README.md",
+      "sha256": "ef2269d96ff7f5de29e4da4e7e17dca98239fdcf47cc29c65ea97ffafec17c31",
+      "size_bytes": 7345
+    },
+    {
+      "file": "data/README.md",
+      "sha256": "5b0edfd00ebef5299fd24049502ef49478f212dce55c2c002563daef153505f5",
+      "size_bytes": 693
+    },
+    {
+      "file": "data/baseline/baseline_firstorder.csv",
+      "sha256": "246a0931bea293bb9a2b78199fc3a8cec4725abc4c5d9506f35516e618a4704d",
+      "size_bytes": 22452
+    },
+    {
+      "file": "data/baseline/baseline_glcm.csv",
+      "sha256": "d59c54915550142a90ea43f3cc8d72020b1b237e542b60ddd0b05b43f9b9e6f9",
+      "size_bytes": 50343
+    },
+    {
+      "file": "data/baseline/baseline_gldm.csv",
+      "sha256": "86c90481d524407411f9158e3abbc1f9a29995e594bcd3d4b002d9da8e82d400",
+      "size_bytes": 38515
+    },
+    {
+      "file": "data/baseline/baseline_glrlm.csv",
+      "sha256": "91f6ca15490697be78084dd5b19be8f6e2399b64a15eaddd2cc8056af71e7316",
+      "size_bytes": 45681
+    },
+    {
+      "file": "data/baseline/baseline_glszm.csv",
+      "sha256": "81a11cb20ea276d50677b717e6ed046556206da2435bca521ed99e1b930924b3",
+      "size_bytes": 39113
+    },
+    {
+      "file": "data/baseline/baseline_ngtdm.csv",
+      "sha256": "8ed88f099a0863c6218cbc227a49cfc9e5756387093e6d603d825ccd72cdf4e0",
+      "size_bytes": 32054
+    },
+    {
+      "file": "data/baseline/baseline_shape.csv",
+      "sha256": "a812d001a0dfbcbbc522fc047d7eb643accd2c6cc3c2c9b30efc92783af2c856",
+      "size_bytes": 12747
+    },
+    {
+      "file": "data/baseline/baseline_shape2D.csv",
+      "sha256": "697438df2a08c1c178199bccb86df9f3fd037705d5126641769697085dca23ab",
+      "size_bytes": 7451
+    },
+    {
+      "file": "data/baseline/brain1_glcm.npy",
+      "sha256": "e77985b76238096282c6c746b13db30ca62a07d7d8396cb44e4523b2e07a266e",
+      "size_bytes": 113384
+    },
+    {
+      "file": "data/baseline/brain1_gldm.npy",
+      "sha256": "911166add7030196300a1286688ec50211d949b1ae4470f6268ac61d3d2d3379",
+      "size_bytes": 2768
+    },
+    {
+      "file": "data/baseline/brain1_glrlm.npy",
+      "sha256": "5bc770c3fafb536fd6a7f30fd4db7cbb81b0d658fa61723fc00ff3eeca3b8722",
+      "size_bytes": 24152
+    },
+    {
+      "file": "data/baseline/brain1_glszm.npy",
+      "sha256": "f44341dcae5ccd269c5293d681493088619475a9e48af28040df09e60638ee75",
+      "size_bytes": 6728
+    },
+    {
+      "file": "data/baseline/brain1_ngtdm.npy",
+      "sha256": "f146c26a8b0114ccc9bf7f7c4abacf1ecc5f6aa28f7ed77afb284eab0d5b8349",
+      "size_bytes": 920
+    },
+    {
+      "file": "data/baseline/brain2_glcm.npy",
+      "sha256": "1adc707cd3b8d0c408deb1ec63e359f25cb37fc3347ae7431fcc6bd3815dfa1d",
+      "size_bytes": 75944
+    },
+    {
+      "file": "data/baseline/brain2_gldm.npy",
+      "sha256": "5e1b4323dd602ce3558a2e7e68d56ffe8e855ad829a3fb752aff0404826f295e",
+      "size_bytes": 1856
+    },
+    {
+      "file": "data/baseline/brain2_glrlm.npy",
+      "sha256": "2aacf12ad1008eb02660ca00c4013d931adb5dfc348392aeb5f9888d087a4f0b",
+      "size_bytes": 19784
+    },
+    {
+      "file": "data/baseline/brain2_glszm.npy",
+      "sha256": "d4621b6a66d5dfe5144a4dd0070a3a313bd80f61e0125442f5233c43d1473bab",
+      "size_bytes": 3152
+    },
+    {
+      "file": "data/baseline/brain2_ngtdm.npy",
+      "sha256": "34ee338de919ccab60b54f67a82e90754a1ec8a6765495f26a252d79c7ac7639",
+      "size_bytes": 776
+    },
+    {
+      "file": "data/baseline/breast1_glcm.npy",
+      "sha256": "5e6de57862c228788722e3c63aff69b0e565a398e88133d7652291620f2f5d60",
+      "size_bytes": 1064
+    },
+    {
+      "file": "data/baseline/breast1_gldm.npy",
+      "sha256": "5df1481b5aa5a641a7f8d6a2370071bd27b53082e6fa5baa6c691844cb0e5b0d",
+      "size_bytes": 536
+    },
+    {
+      "file": "data/baseline/breast1_glrlm.npy",
+      "sha256": "f67f23bc87caacb0ff4172dbd26666fc98cd0aa7b9d686ec62e2efea3b54ef13",
+      "size_bytes": 2312
+    },
+    {
+      "file": "data/baseline/breast1_glszm.npy",
+      "sha256": "9abda9d200b321120c568f4d9e5d6bafaaeff09d41d25362f2c743d83f67d693",
+      "size_bytes": 248
+    },
+    {
+      "file": "data/baseline/breast1_ngtdm.npy",
+      "sha256": "4e625917504b4b6ecfb36aa8d2f0d2020fd8cbe422ad4f122f5d9f57868b446f",
+      "size_bytes": 200
+    },
+    {
+      "file": "data/baseline/lung1_glcm.npy",
+      "sha256": "3943e300e7ded6c4cd8e08dbfb029a6036c1779395ebb0c17bbf1adf4385508c",
+      "size_bytes": 65128
+    },
+    {
+      "file": "data/baseline/lung1_gldm.npy",
+      "sha256": "f55801eba6adeabe98c4221262e5a2107544cfacabf63b1a42599ddea7546fa2",
+      "size_bytes": 4928
+    },
+    {
+      "file": "data/baseline/lung1_glrlm.npy",
+      "sha256": "e552d6866d17f3eba7f4bd317e01dd9d7d6882b8ad019c9c71eebb097588c6ec",
+      "size_bytes": 28728
+    },
+    {
+      "file": "data/baseline/lung1_glszm.npy",
+      "sha256": "ded5163705935c058c33169f9f85f718ce732102641c61b7f94ea48d00f9360e",
+      "size_bytes": 3128
+    },
+    {
+      "file": "data/baseline/lung1_ngtdm.npy",
+      "sha256": "d62b1a1a495f0e772d077be819ea39f5a3fc64205df48b55f107030c8c8d83aa",
+      "size_bytes": 728
+    },
+    {
+      "file": "data/baseline/lung2_glcm.npy",
+      "sha256": "2ddfd809697ac39b5160b909cc3820b29b97325dc91732f7c7b7bf05ea643567",
+      "size_bytes": 158312
+    },
+    {
+      "file": "data/baseline/lung2_gldm.npy",
+      "sha256": "3eb7ae1ff09ded2ec9fe52ae9a5df95f2c1f1b34593e1caba56a4a9afdbb5bd7",
+      "size_bytes": 8552
+    },
+    {
+      "file": "data/baseline/lung2_glrlm.npy",
+      "sha256": "880d29770f18c18204b97635b13295b8c119931aa2cb1fc69412085737dbba7a",
+      "size_bytes": 158312
+    },
+    {
+      "file": "data/baseline/lung2_glszm.npy",
+      "sha256": "4cd0c062b14786b311e87ca23cec98fcf1e298f19d96a28ad11168a8c0235415",
+      "size_bytes": 11984
+    },
+    {
+      "file": "data/baseline/lung2_ngtdm.npy",
+      "sha256": "830f300cda51e2eed5be1414a7ede82d7b003a77d9194c3f55f283ae4742fe7a",
+      "size_bytes": 1064
+    },
+    {
+      "file": "data/baseline/wavelet.npy",
+      "sha256": "e3b0fc437128f11011c32f6094780e0ec604438ec4f9263d322cd93ecce1eb5f",
+      "size_bytes": 17000
+    },
+    {
+      "file": "examples/exampleSettings/MR_2D_extraction.yaml",
+      "sha256": "9333a0d1c67f35f61ff857ac3b79d0021a9bae632a77ac9ee8f323c00f67b41f",
+      "size_bytes": 2124
+    },
+    {
+      "file": "examples/exampleSettings/Params.yaml",
+      "sha256": "f451ec8c30f812e684630c4690a781e361c75f258fd7e37e2d46e65a56467d55",
+      "size_bytes": 3037
+    },
+    {
+      "file": "examples/exampleSettings/exampleCT.yaml",
+      "sha256": "2ee6aa75dc25a32796197dc13c3674253451787278789dafe3a5e79f5ef8be53",
+      "size_bytes": 3403
+    },
+    {
+      "file": "examples/exampleSettings/exampleMR_3mm.yaml",
+      "sha256": "774ede14be52863ed8299217a1097a117d1d68f773f9b84ff8dd58865ae28117",
+      "size_bytes": 3692
+    },
+    {
+      "file": "examples/exampleSettings/exampleMR_5mm.yaml",
+      "sha256": "96037a9405e37be0ddf695bce5195fedb8b2b891538d3d3abb6ddb3960ba563e",
+      "size_bytes": 3515
+    },
+    {
+      "file": "examples/exampleSettings/exampleMR_NoResampling.yaml",
+      "sha256": "1a9beb7d4d05902d58a0b8a86583ecc216989f23c431c9170f0c6b271a1806f5",
+      "size_bytes": 4090
+    },
+    {
+      "file": "examples/exampleSettings/exampleVoxel.yaml",
+      "sha256": "3c50d4acf4ca0bf85a7973242fd9e5183f3ca6b1a6b131a630e4c9901d0b571c",
+      "size_bytes": 212
+    },
+    {
+      "file": "examples/exampleSettings/example_allShape.yaml",
+      "sha256": "9771c3a1fb3bbd3e82247ed07348dfe6c49c66f96c46d5f4a7b7fb23c4c37728",
+      "size_bytes": 1359
+    },
+    {
+      "file": "pyproject.toml",
+      "sha256": "a89ec922d6b0bff17416cc71503101dc15c474f52302d3a67058825d970e20db",
+      "size_bytes": 10285
+    },
+    {
+      "file": "radiomics/__init__.py",
+      "sha256": "821b1db816f57469675b1ad52c780d00919b19eee7938604967385a0510c49fc",
+      "size_bytes": 14844
+    },
+    {
+      "file": "radiomics/base.py",
+      "sha256": "e8057f68a101e937330dc3094cb426eccb844969b4c52877884f2fe9614daa91",
+      "size_bytes": 12621
+    },
+    {
+      "file": "radiomics/featureextractor.py",
+      "sha256": "7ace5bc5f35baed8952326da4d2fe95afd0a7e71c08a8b3da56c65fb929d47f7",
+      "size_bytes": 35674
+    },
+    {
+      "file": "radiomics/firstorder.py",
+      "sha256": "f7581d301e43867d918352e62a145406c9ec894caf4ce6b03aa95362a2256e41",
+      "size_bytes": 17892
+    },
+    {
+      "file": "radiomics/generalinfo.py",
+      "sha256": "4f8dbe221930c29163ee7d2e2c5d38937b19313387aafb78cd32ca5e00d6915a",
+      "size_bytes": 8417
+    },
+    {
+      "file": "radiomics/glcm.py",
+      "sha256": "79649001c0035c670c428125eb503525f8ee27b20eda0c5edf5334ed1c230b42",
+      "size_bytes": 36981
+    },
+    {
+      "file": "radiomics/gldm.py",
+      "sha256": "bf620a3c347a8c1e0ff8b1a6c82c8ea3119e864713915b11b086fb6b3e236a9f",
+      "size_bytes": 16059
+    },
+    {
+      "file": "radiomics/glrlm.py",
+      "sha256": "a0317eda618bdc776f8f32939c47af59b37d1b1fa2a811cc99b16775b7ed29f8",
+      "size_bytes": 20033
+    },
+    {
+      "file": "radiomics/glszm.py",
+      "sha256": "f8503dcd2478999571ada0e59f26ea0bace26854475c7199bdce6026ea5bc40a",
+      "size_bytes": 15931
+    },
+    {
+      "file": "radiomics/imageoperations.py",
+      "sha256": "dc30e57110b98174d237f82e248013cfc88a246eef6916940ca2fefec5b7d35a",
+      "size_bytes": 58351
+    },
+    {
+      "file": "radiomics/ngtdm.py",
+      "sha256": "5717864e537b43ef84456bf26b88a6493c7bde842140ac95b9b291aec6dd7db6",
+      "size_bytes": 11578
+    },
+    {
+      "file": "radiomics/schemas/paramSchema.yaml",
+      "sha256": "d0c7fe031215f03ddd8a55c419fb66601c194df03b4c552e2b555c74782a43e8",
+      "size_bytes": 3250
+    },
+    {
+      "file": "radiomics/schemas/schemaFuncs.py",
+      "sha256": "60794a4b8e6480a2f7fe04e6c2f24fea73ba82e5a0bfeb6b592e8a971d120aba",
+      "size_bytes": 3230
+    },
+    {
+      "file": "radiomics/scripts/__init__.py",
+      "sha256": "3275e6507a32ef248dc6985efe236a9ccb4a2abb8fd7edfd71cd10f42f553ec5",
+      "size_bytes": 27519
+    },
+    {
+      "file": "radiomics/scripts/segment.py",
+      "sha256": "de73741b54856911d5bc048bcc80f08c863bad776641748d3c294c4e07a38e96",
+      "size_bytes": 6074
+    },
+    {
+      "file": "radiomics/scripts/voxel.py",
+      "sha256": "a67e28dfe420a321ed1e67f154a9de278da09b4298d965c539c5aa9eb00b7dea",
+      "size_bytes": 5332
+    },
+    {
+      "file": "radiomics/shape.py",
+      "sha256": "3b49536cd871ac02fe67267da76044a24daf9f7b02984f1bed1fca50d70ce58f",
+      "size_bytes": 19194
+    },
+    {
+      "file": "radiomics/shape2D.py",
+      "sha256": "579883893b90368d61ec95b2a8210c92cf51119bce0f12c38bf65e92dd863848",
+      "size_bytes": 14174
+    },
+    {
+      "file": "radiomics/src/CMakeLists.txt",
+      "sha256": "ab8b705e5eaec7f4e9f372c512c5f0b0d8a670eb22bfe9d151304909f8525b8c",
+      "size_bytes": 286
+    },
+    {
+      "file": "radiomics/src/_cmatrices.c",
+      "sha256": "377402e9a916492d6126e4368c5a396ff1126c09940f19f33055bda17fd4ce69",
+      "size_bytes": 32286
+    },
+    {
+      "file": "radiomics/src/_cshape.c",
+      "sha256": "eb9607dfeee4014d47315ee00a50e9276b83a1313f6e0dfa96169a4e3f2d653e",
+      "size_bytes": 7147
+    },
+    {
+      "file": "radiomics/src/cmatrices.c",
+      "sha256": "3e5d49381d5acaac813685a74199b6614e0731687b27905c058eed1df16a2070",
+      "size_bytes": 36445
+    },
+    {
+      "file": "radiomics/src/cmatrices.h",
+      "sha256": "f16392013723c6d1544246b0e9e79438ddaccb8f24fabe4f0ece80d291e09711",
+      "size_bytes": 963
+    },
+    {
+      "file": "radiomics/src/cshape.c",
+      "sha256": "aae593ed7e6c80aadb80ba5f9726c3ed8275a10a3d439f82f73fe92ae90125ae",
+      "size_bytes": 25196
+    },
+    {
+      "file": "radiomics/src/cshape.h",
+      "sha256": "56df4f74e3b88884aab17d4073ce7129a4c98c61eeb3ea62cbda419fb72ca800",
+      "size_bytes": 332
+    },
+    {
+      "file": "tests/addTest.py",
+      "sha256": "e6e78aa0e0dc2c17a67274f246c9c3569d6ffbf1c80acb3a2c7ed70f9de3b27b",
+      "size_bytes": 2712
+    },
+    {
+      "file": "tests/add_baseline.py",
+      "sha256": "3f6e534733aa8c3c8efa839d432bb25250662b0b96388343591aa82ef5f7370c",
+      "size_bytes": 5914
+    },
+    {
+      "file": "tests/testUtils.py",
+      "sha256": "29a7a3692573801643d46d843aa53691e97b7e518466dcb2afc7b105149157fc",
+      "size_bytes": 17400
+    },
+    {
+      "file": "tests/test_docstrings.py",
+      "sha256": "503fc96e3fe2d6fe1452d0683b8320a1cb049158d555c68a9bccc02254befd48",
+      "size_bytes": 989
+    },
+    {
+      "file": "tests/test_exampleSettings.py",
+      "sha256": "adcc94194b3e7339b27e59ad7a9db75593a071d343b04f1330fc435b2ca76f78",
+      "size_bytes": 1293
+    },
+    {
+      "file": "tests/test_features.py",
+      "sha256": "722427bb2420af2efacdfef9233de835c8f88ce285ca7aaaa9661129a88f4fc5",
+      "size_bytes": 4110
+    },
+    {
+      "file": "tests/test_matrices.py",
+      "sha256": "b449260aa110cb1e53e13d038cb90965e99385ca7272f2bb810dad444786fcfe",
+      "size_bytes": 1880
+    },
+    {
+      "file": "tests/test_package.py",
+      "sha256": "242fe0734709565f8ef8d1bd926419d3a77705670f203700f5af9177f74160c2",
+      "size_bytes": 177
+    },
+    {
+      "file": "tests/test_wavelet.py",
+      "sha256": "6698bbf3c0c3c565f0ef982dec7e9843e2163b0ed201801a3d8c66a7b4adff14",
+      "size_bytes": 2794
+    }
+  ],
+  "excluded_image_assets": [
+    {
+      "file": "data/brain1_image.nrrd",
+      "bytes": 2023786,
+      "sha256": "fffdb111ee8b428ede7256707393c927a7d5be912f0604cf3c6f1bd5fc9644cf"
+    },
+    {
+      "file": "data/brain1_label.nrrd",
+      "bytes": 7517,
+      "sha256": "ae6d8e6b84f7e99d68c210ee2fa6aaaefa0b2df0a84f55efca4feebe2b216059"
+    },
+    {
+      "file": "data/brain2_image.nrrd",
+      "bytes": 1737246,
+      "sha256": "d35a1c6a3e1eb72bae97c5515472fbe057fb38ee8e1e199215d1c3c6f292332e"
+    },
+    {
+      "file": "data/brain2_label.nrrd",
+      "bytes": 6394,
+      "sha256": "15189c024936ecc337649b9a10c475117c7c40df0d53c22163f9a2023ed741a5"
+    },
+    {
+      "file": "data/breast1_image.nrrd",
+      "bytes": 78730,
+      "sha256": "0e8b668f3ce9b9aacff20dc3c216866f43069ff96b269fb45b76f5e205a431e2"
+    },
+    {
+      "file": "data/breast1_label.nrrd",
+      "bytes": 710,
+      "sha256": "07085bb0e36a956de5bd1c1c1b5f8bdf2ce80952125b13cbd352412c108c8950"
+    },
+    {
+      "file": "data/lung1_image.nrrd",
+      "bytes": 12548518,
+      "sha256": "379fa48bf34cfa961e6f5ec19c0c38757a30b9aa884212ef28dc29b5061c64ed"
+    },
+    {
+      "file": "data/lung1_label.nrrd",
+      "bytes": 24999,
+      "sha256": "e9d9a88054d7bc1d3034193ff907ce6b8c6ba28a7bc3a16f23728982d1b6b50a"
+    },
+    {
+      "file": "data/lung2_image.nrrd",
+      "bytes": 17817709,
+      "sha256": "aa2b94eec79127ed786798ac8dc3c013010e1692d5787bebfae1a1e9685a4651"
+    },
+    {
+      "file": "data/lung2_label.nrrd",
+      "bytes": 33427,
+      "sha256": "cef52738dc51aab69a48fe30639da956d2b911b1c2920439c091fab84727657a"
+    },
+    {
+      "file": "data/prostate_phantom_subvolume-label.nrrd",
+      "bytes": 3453,
+      "sha256": "6d6381cb6b227e996fed73b54239a177985681fd56a7c39a2e46e8d471727b22"
+    },
+    {
+      "file": "data/prostate_phantom_subvolume.nrrd",
+      "bytes": 88863,
+      "sha256": "4fb08fc0593a0e06d49bd8f7cb7cb6fc7ca68e9fc3cac0daa3ae26efa1516eba"
+    }
+  ]
+}

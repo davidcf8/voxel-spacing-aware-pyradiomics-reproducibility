@@ -1,0 +1,7 @@
+{
+  "request": "Execute remaining phases, results only, no manuscript writing",
+  "canonical_original_project": "LOCAL_PATH_REDACTED",
+  "execution_directory": "LOCAL_PATH_REDACTED",
+  "no_publication": true,
+  "preserve_original": true
+}

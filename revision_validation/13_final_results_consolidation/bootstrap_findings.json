@@ -1,0 +1,25 @@
+{
+  "total_groups_reproduced": 891,
+  "n_feature_comparisons": 26730,
+  "GLCM_worsened": [
+    "glcm_InverseVariance",
+    "glcm_JointEnergy"
+  ],
+  "GLCM_top5_absolute": [
+    "glcm_Contrast",
+    "glcm_DifferenceAverage",
+    "glcm_Idm",
+    "glcm_Idmn",
+    "glcm_Id"
+  ],
+  "GLCM_top5_relative": [
+    "glcm_Contrast",
+    "glcm_Idmn",
+    "glcm_DifferenceAverage",
+    "glcm_Idn",
+    "glcm_DifferenceVariance"
+  ],
+  "GLCM_top5_share_positive_improvement": 0.6416790117214304,
+  "GLCM_positive_improvement_sum": 4.7589001053141216,
+  "multiplicity_adjustment": "none archived; pointwise percentile intervals only"
+}

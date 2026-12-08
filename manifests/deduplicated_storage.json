@@ -1,0 +1,1836 @@
+{
+  "aliases": [
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_101_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 16549
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_101_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 16549
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_101_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 16549
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_101_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 16549
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_101_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 16549
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_202_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040295
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_202_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040295
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_202_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040295
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_202_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040295
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_202_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040295
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_303_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040665
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_303_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040665
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_303_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040665
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_303_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040665
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_303_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/ellipsoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040665
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_101_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120170
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_101_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120170
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_101_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120170
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_101_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120170
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_101_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120170
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_202_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045560
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_202_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045560
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_202_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045560
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_202_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045560
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_202_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045560
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_303_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044456
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_303_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044456
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_303_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044456
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_303_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044456
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_303_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/gaussian_field_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044456
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_101_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120336
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_101_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120336
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_101_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120336
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_101_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120336
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_101_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120336
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_202_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045608
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_202_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045608
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_202_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045608
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_202_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045608
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_202_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045608
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_303_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044592
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_303_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044592
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_303_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044592
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_303_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044592
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_303_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_core_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044592
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_101_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 121096
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_101_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 121096
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_101_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 121096
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_101_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 121096
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_101_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 121096
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_202_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045697
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_202_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045697
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_202_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045697
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_202_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045697
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_202_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045697
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_303_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044907
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_303_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044907
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_303_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044907
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_303_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044907
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_303_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/heterogeneous_sphere_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044907
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_101_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 125865
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_101_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 125865
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_101_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 125865
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_101_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 125865
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_101_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 125865
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_202_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2049141
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_202_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2049141
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_202_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2049141
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_202_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2049141
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_202_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2049141
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_303_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2047892
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_303_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2047892
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_303_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2047892
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_303_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2047892
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_303_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/irregular_lesion_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2047892
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_101_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 50653
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_101_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 50653
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_101_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 50653
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_101_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 50653
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_101_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 50653
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_202_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045729
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_202_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045729
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_202_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045729
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_202_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045729
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_202_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045729
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_303_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044487
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_303_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044487
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_303_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044487
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_303_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044487
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_303_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_sinusoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044487
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_101_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 122347
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_101_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 122347
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_101_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 122347
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_101_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 122347
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_101_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 122347
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_202_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045673
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_202_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045673
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_202_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045673
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_202_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045673
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_202_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045673
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_303_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044698
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_303_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044698
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_303_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044698
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_303_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044698
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_303_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/multiscale_stochastic_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044698
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_101_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120857
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_101_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120857
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_101_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120857
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_101_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120857
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_101_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 120857
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_202_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045699
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_202_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045699
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_202_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045699
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_202_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045699
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_202_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045699
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_303_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044866
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_303_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044866
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_303_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044866
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_303_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044866
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_303_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/necrotic_core_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044866
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_101_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 19918
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_101_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 19918
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_101_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 19918
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_101_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 19918
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_101_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 19918
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_202_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045385
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_202_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045385
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_202_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045385
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_202_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045385
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_202_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2045385
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_303_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044352
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_303_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044352
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_303_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044352
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_303_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044352
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_303_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/oriented_sinusoid_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2044352
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 18018
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 18018
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 18018
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 18018
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 18018
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.7-0.7-0.7_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 20765
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.7-0.7-0.7_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 20765
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.7-0.7-0.7_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 20765
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.7-0.7-0.7_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 20765
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.7-0.7-0.7_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 20765
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-0.8-0.8_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 10073
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-0.8-0.8_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 10073
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-0.8-0.8_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 10073
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-0.8-0.8_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 10073
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-0.8-0.8_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 10073
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-1-1_10_common_image.npz",
+      "bytes_saved": 4687
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-1-1_10_common_image.npz",
+      "bytes_saved": 4687
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-1-1_10_common_image.npz",
+      "bytes_saved": 4687
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-1-1_10_common_image.npz",
+      "bytes_saved": 4687
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-1-1_10_common_image.npz",
+      "bytes_saved": 4687
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/pilot/checkpoints/sphere_9001_1-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1-1-1_10_common_image.npz",
+      "bytes_saved": 4687
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.25-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 5212
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.25-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 5212
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.25-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 5212
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.25-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 5212
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.25-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 5212
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.5-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 5274
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.5-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 5274
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.5-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 5274
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.5-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 5274
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.5-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 5274
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_10-2-2_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_10-2-2_10_common_image.npz",
+      "bytes_saved": 1317
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_10-2-2_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_10-2-2_10_common_image.npz",
+      "bytes_saved": 1317
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_10-2-2_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_10-2-2_10_common_image.npz",
+      "bytes_saved": 1317
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_10-2-2_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_10-2-2_10_common_image.npz",
+      "bytes_saved": 1317
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_10-2-2_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_10-2-2_10_common_image.npz",
+      "bytes_saved": 1317
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2-1-1_10_common_image.npz",
+      "bytes_saved": 3522
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2-1-1_10_common_image.npz",
+      "bytes_saved": 3522
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2-1-1_10_common_image.npz",
+      "bytes_saved": 3522
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2-1-1_10_common_image.npz",
+      "bytes_saved": 3522
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2-1-1_10_common_image.npz",
+      "bytes_saved": 3522
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 7375
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 7375
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 7375
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 7375
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 7375
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 3626
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 3626
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 3626
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 3626
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 3626
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-0.7-0.7_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 7912
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-0.7-0.7_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 7912
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-0.7-0.7_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 7912
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-0.7-0.7_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 7912
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-0.7-0.7_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 7912
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-1-1_10_common_image.npz",
+      "bytes_saved": 3677
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-1-1_10_common_image.npz",
+      "bytes_saved": 3677
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-1-1_10_common_image.npz",
+      "bytes_saved": 3677
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-1-1_10_common_image.npz",
+      "bytes_saved": 3677
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-1-1_10_common_image.npz",
+      "bytes_saved": 3677
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/pilot/checkpoints/sphere_9001_3-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_3-1-1_10_common_image.npz",
+      "bytes_saved": 3677
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-0.9-0.7_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 5793
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-0.9-0.7_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 5793
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-0.9-0.7_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 5793
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-0.9-0.7_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 5793
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-0.9-0.7_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 5793
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/pilot/checkpoints/sphere_9001_5-0.9-0.7_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 5793
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-1-1_10_common_image.npz",
+      "bytes_saved": 2407
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-1-1_10_common_image.npz",
+      "bytes_saved": 2407
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-1-1_10_common_image.npz",
+      "bytes_saved": 2407
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-1-1_10_common_image.npz",
+      "bytes_saved": 2407
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_5-1-1_10_common_image.npz",
+      "bytes_saved": 2407
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_7-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_7-1-1_10_common_image.npz",
+      "bytes_saved": 2484
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_7-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_7-1-1_10_common_image.npz",
+      "bytes_saved": 2484
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_7-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_7-1-1_10_common_image.npz",
+      "bytes_saved": 2484
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_7-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_7-1-1_10_common_image.npz",
+      "bytes_saved": 2484
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_7-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_7-1-1_10_common_image.npz",
+      "bytes_saved": 2484
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/pilot/checkpoints/sphere_9001_7-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_101_7-1-1_10_common_image.npz",
+      "bytes_saved": 2484
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040417
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040417
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040417
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040417
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2040417
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.7-0.7-0.7_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 768417
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.7-0.7-0.7_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 768417
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.7-0.7-0.7_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 768417
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.7-0.7-0.7_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 768417
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.7-0.7-0.7_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 768417
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-0.8-0.8_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 403288
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-0.8-0.8_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 403288
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-0.8-0.8_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 403288
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-0.8-0.8_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 403288
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-0.8-0.8_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 403288
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-1-1_10_common_image.npz",
+      "bytes_saved": 257278
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-1-1_10_common_image.npz",
+      "bytes_saved": 257278
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-1-1_10_common_image.npz",
+      "bytes_saved": 257278
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-1-1_10_common_image.npz",
+      "bytes_saved": 257278
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1-1-1_10_common_image.npz",
+      "bytes_saved": 257278
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.25-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 210276
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.25-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 210276
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.25-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 210276
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.25-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 210276
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.25-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 210276
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.5-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 170391
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.5-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 170391
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.5-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 170391
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.5-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 170391
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.5-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 170391
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_10-2-2_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_10-2-2_10_common_image.npz",
+      "bytes_saved": 7165
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_10-2-2_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_10-2-2_10_common_image.npz",
+      "bytes_saved": 7165
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_10-2-2_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_10-2-2_10_common_image.npz",
+      "bytes_saved": 7165
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_10-2-2_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_10-2-2_10_common_image.npz",
+      "bytes_saved": 7165
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_10-2-2_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_10-2-2_10_common_image.npz",
+      "bytes_saved": 7165
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2-1-1_10_common_image.npz",
+      "bytes_saved": 129556
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2-1-1_10_common_image.npz",
+      "bytes_saved": 129556
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2-1-1_10_common_image.npz",
+      "bytes_saved": 129556
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2-1-1_10_common_image.npz",
+      "bytes_saved": 129556
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2-1-1_10_common_image.npz",
+      "bytes_saved": 129556
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 417665
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 417665
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 417665
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 417665
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 417665
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 106222
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 106222
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 106222
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 106222
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 106222
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-0.7-0.7_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 186343
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-0.7-0.7_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 186343
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-0.7-0.7_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 186343
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-0.7-0.7_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 186343
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-0.7-0.7_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 186343
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-1-1_10_common_image.npz",
+      "bytes_saved": 90138
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-1-1_10_common_image.npz",
+      "bytes_saved": 90138
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-1-1_10_common_image.npz",
+      "bytes_saved": 90138
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-1-1_10_common_image.npz",
+      "bytes_saved": 90138
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_3-1-1_10_common_image.npz",
+      "bytes_saved": 90138
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-0.9-0.7_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 81413
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-0.9-0.7_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 81413
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-0.9-0.7_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 81413
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-0.9-0.7_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 81413
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-0.9-0.7_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 81413
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-1-1_10_common_image.npz",
+      "bytes_saved": 49541
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-1-1_10_common_image.npz",
+      "bytes_saved": 49541
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-1-1_10_common_image.npz",
+      "bytes_saved": 49541
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-1-1_10_common_image.npz",
+      "bytes_saved": 49541
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_5-1-1_10_common_image.npz",
+      "bytes_saved": 49541
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_7-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_7-1-1_10_common_image.npz",
+      "bytes_saved": 41627
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_7-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_7-1-1_10_common_image.npz",
+      "bytes_saved": 41627
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_7-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_7-1-1_10_common_image.npz",
+      "bytes_saved": 41627
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_7-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_7-1-1_10_common_image.npz",
+      "bytes_saved": 41627
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_7-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_202_7-1-1_10_common_image.npz",
+      "bytes_saved": 41627
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2041017
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2041017
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2041017
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2041017
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 2041017
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.7-0.7-0.7_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 769775
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.7-0.7-0.7_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 769775
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.7-0.7-0.7_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 769775
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.7-0.7-0.7_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 769775
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.7-0.7-0.7_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_0.7-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 769775
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-0.8-0.8_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 403939
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-0.8-0.8_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 403939
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-0.8-0.8_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 403939
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-0.8-0.8_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 403939
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-0.8-0.8_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-0.8-0.8_10_common_image.npz",
+      "bytes_saved": 403939
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-1-1_10_common_image.npz",
+      "bytes_saved": 257638
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-1-1_10_common_image.npz",
+      "bytes_saved": 257638
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-1-1_10_common_image.npz",
+      "bytes_saved": 257638
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-1-1_10_common_image.npz",
+      "bytes_saved": 257638
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1-1-1_10_common_image.npz",
+      "bytes_saved": 257638
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.25-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 210627
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.25-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 210627
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.25-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 210627
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.25-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 210627
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.25-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.25-1-1_10_common_image.npz",
+      "bytes_saved": 210627
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.5-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 170550
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.5-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 170550
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.5-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 170550
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.5-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 170550
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.5-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_1.5-1-1_10_common_image.npz",
+      "bytes_saved": 170550
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_10-2-2_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_10-2-2_10_common_image.npz",
+      "bytes_saved": 7202
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_10-2-2_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_10-2-2_10_common_image.npz",
+      "bytes_saved": 7202
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_10-2-2_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_10-2-2_10_common_image.npz",
+      "bytes_saved": 7202
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_10-2-2_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_10-2-2_10_common_image.npz",
+      "bytes_saved": 7202
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_10-2-2_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_10-2-2_10_common_image.npz",
+      "bytes_saved": 7202
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2-1-1_10_common_image.npz",
+      "bytes_saved": 129764
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2-1-1_10_common_image.npz",
+      "bytes_saved": 129764
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2-1-1_10_common_image.npz",
+      "bytes_saved": 129764
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2-1-1_10_common_image.npz",
+      "bytes_saved": 129764
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2-1-1_10_common_image.npz",
+      "bytes_saved": 129764
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-0.5-0.5_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 417987
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-0.5-0.5_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 417987
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-0.5-0.5_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 417987
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-0.5-0.5_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 417987
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-0.5-0.5_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-0.5-0.5_10_common_image.npz",
+      "bytes_saved": 417987
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 106502
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 106502
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 106502
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 106502
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_2.5-1-1_10_common_image.npz",
+      "bytes_saved": 106502
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-0.7-0.7_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 186781
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-0.7-0.7_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 186781
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-0.7-0.7_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 186781
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-0.7-0.7_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 186781
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-0.7-0.7_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-0.7-0.7_10_common_image.npz",
+      "bytes_saved": 186781
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-1-1_10_common_image.npz",
+      "bytes_saved": 90050
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-1-1_10_common_image.npz",
+      "bytes_saved": 90050
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-1-1_10_common_image.npz",
+      "bytes_saved": 90050
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-1-1_10_common_image.npz",
+      "bytes_saved": 90050
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_3-1-1_10_common_image.npz",
+      "bytes_saved": 90050
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-0.9-0.7_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 81973
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-0.9-0.7_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 81973
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-0.9-0.7_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 81973
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-0.9-0.7_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 81973
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-0.9-0.7_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-0.9-0.7_10_common_image.npz",
+      "bytes_saved": 81973
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-1-1_10_common_image.npz",
+      "bytes_saved": 49799
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-1-1_10_common_image.npz",
+      "bytes_saved": 49799
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-1-1_10_common_image.npz",
+      "bytes_saved": 49799
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-1-1_10_common_image.npz",
+      "bytes_saved": 49799
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_5-1-1_10_common_image.npz",
+      "bytes_saved": 49799
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_7-1-1_10_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_7-1-1_10_common_image.npz",
+      "bytes_saved": 41757
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_7-1-1_25_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_7-1-1_10_common_image.npz",
+      "bytes_saved": 41757
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_7-1-1_25_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_7-1-1_10_common_image.npz",
+      "bytes_saved": 41757
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_7-1-1_50_common_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_7-1-1_10_common_image.npz",
+      "bytes_saved": 41757
+    },
+    {
+      "removed_duplicate": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_7-1-1_50_conventional_image.npz",
+      "canonical": "revision_validation/04_physical_phantoms/full/checkpoints/sphere_303_7-1-1_10_common_image.npz",
+      "bytes_saved": 41757
+    },
+    {
+      "removed_duplicate": "revision_validation/11_tables/per_feature_spacing_agreement.csv.gz",
+      "canonical": "revision_validation/07_statistics/per_feature_spacing_agreement.csv.gz",
+      "bytes_saved": 4734524
+    },
+    {
+      "removed_duplicate": "revision_validation/11_tables/method_outcomes.csv",
+      "canonical": "revision_validation/11_tables/improved_worsened_equivalent.csv",
+      "bytes_saved": 1314
+    }
+  ],
+  "bytes_saved": 243026144,
+  "policy": "Identical NPZ arrays and redundant derived tables stored once; prepare restores every original logical path using source_to_release.csv; no scientific values removed."
+}

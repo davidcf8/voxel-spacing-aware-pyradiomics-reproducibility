@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "RELEASE_ROOT/scripts/release.py", line 157, in <module>
+    if __name__=='__main__':main()
+  File "RELEASE_ROOT/scripts/release.py", line 151, in main
+    elif a.level=='software':software(run,base)
+  File "RELEASE_ROOT/scripts/release.py", line 106, in software
+    build(run,base);fixtures(run,base)
+  File "RELEASE_ROOT/scripts/release.py", line 67, in build
+    m=load_legacy(base);spec=json.loads((ROOT/'manifests/upstream_source.json').read_text());archive=ROOT/'environment/upstream-source.tar.gz'
+  File "RELEASE_ROOT/scripts/release.py", line 64, in load_legacy
+    p=base/'01_reproduction/archive_copy/rerun_experiments.py';spec=importlib.util.spec_from_file_location('release_legacy_builder',p);m=importlib.util.module_from_spec(spec);sys.modules[spec.name]=m;spec.loader.exec_module(m);return m
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "RELEASE_ROOT/.runs/software/revision_validation/01_reproduction/archive_copy/rerun_experiments.py", line 21, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'

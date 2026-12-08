@@ -1,0 +1,14 @@
+[
+  {
+    "file": "04_physical_phantoms/full/features.csv",
+    "archived_expanded_sha256": "6f9b6c6c602521d77c11b953f3e38e42e9bacee4b046c32c39715976159d1a98",
+    "new_sha256": "6f9b6c6c602521d77c11b953f3e38e42e9bacee4b046c32c39715976159d1a98",
+    "byte_identical": true
+  },
+  {
+    "file": "07_statistics/paired_bootstrap_feature_effects.csv",
+    "archived_expanded_sha256": "8ce31f927d8f25f82a5565c79a837c6deb9b5e77ffa0db1dcba39cd2627ade24",
+    "new_sha256": "8ce31f927d8f25f82a5565c79a837c6deb9b5e77ffa0db1dcba39cd2627ade24",
+    "byte_identical": true
+  }
+]

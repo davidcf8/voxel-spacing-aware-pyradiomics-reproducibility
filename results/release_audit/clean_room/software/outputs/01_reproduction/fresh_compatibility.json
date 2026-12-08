@@ -1,0 +1,8 @@
+{
+  "features": 75,
+  "default_mean_abs_difference": 8.082423619271141e-16,
+  "default_max_abs_difference": 5.684341886080803e-14,
+  "isotropic_features": 75,
+  "isotropic_max_abs_difference": 0.0,
+  "note": "Fresh values; historical machine-level roundoff is separately archived; exact zero not required for cross-build default comparison."
+}

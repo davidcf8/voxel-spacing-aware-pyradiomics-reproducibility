@@ -1,0 +1,14 @@
+{"stage": "build_A", "command": ["CLEAN_ENV/bin/python", "setup.py", "build_ext", "--inplace"], "returncode": 0, "seconds": 1.1395313329994678}
+{"stage": "backend_A", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/scripts/check_backend.py", "RELEASE_ROOT/.runs/software/revision_validation/01_reproduction/archive_copy/.repro_build/pyradiomics_upstream_original", "-"], "returncode": 0, "seconds": 9.29903487500269}
+{"stage": "build_B", "command": ["CLEAN_ENV/bin/python", "setup.py", "build_ext", "--inplace"], "returncode": 0, "seconds": 0.7506159580079839}
+{"stage": "backend_B", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/scripts/check_backend.py", "RELEASE_ROOT/.runs/software/revision_validation/01_reproduction/archive_copy/.repro_build/pyradiomics_paper_overlay", "RELEASE_ROOT/implementation/radiomics"], "returncode": 0, "seconds": 0.6611991669924464}
+{"stage": "official_regression_fixtures", "count": 19, "all_sha256_verified": true}
+{"stage": "fresh_default_isotropic_compatibility", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/scripts/compatibility.py", "RELEASE_ROOT/.runs/software/revision_validation"], "returncode": 0, "seconds": 1.865012458001729}
+{"stage": "regression_A", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/.runs/software/revision_validation/src/regression.py", "A"], "returncode": 0, "seconds": 36.585782665992156}
+{"stage": "regression_B", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/.runs/software/revision_validation/src/regression.py", "B"], "returncode": 0, "seconds": 36.627306791982846}
+{"stage": "verify_reference", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/.runs/software/revision_validation/src/verify_reference.py"], "returncode": 0, "seconds": 1.3124629159865435}
+{"stage": "mathematical_analysis", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/.runs/software/revision_validation/src/mathematical_analysis.py"], "returncode": 0, "seconds": 2.0701529170037247}
+{"stage": "supplemental_analysis", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/.runs/software/revision_validation/src/supplemental_analysis.py"], "returncode": 0, "seconds": 0.8320257909945212}
+{"stage": "run_tests", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/.runs/software/revision_validation/src/run_tests.py"], "returncode": 0, "seconds": 8.079742208006792}
+{"stage": "NGTDM_independent_fixtures", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/.runs/software/revision_validation/07_statistics/ngtdm_extreme_value_audit/src/verify_fixtures.py"], "returncode": 0, "seconds": 0.4150848330173176}
+{"stage": "software_comparison", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/scripts/compare_software.py", "RELEASE_ROOT/.runs/software/revision_validation"], "returncode": 1, "seconds": 0.21648537498549558}

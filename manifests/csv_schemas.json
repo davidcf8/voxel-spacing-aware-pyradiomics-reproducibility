@@ -1,0 +1,3137 @@
+[
+  {
+    "file": "AUDIT/FILE_PROVENANCE.csv",
+    "expanded_path": "AUDIT/FILE_PROVENANCE.csv",
+    "columns": [
+      "source_context",
+      "source_name",
+      "copied_to"
+    ],
+    "rows": 239
+  },
+  {
+    "file": "experiments/additional_validation_import_paths.csv",
+    "expanded_path": "experiments/additional_validation_import_paths.csv",
+    "columns": [
+      "variant",
+      "python",
+      "python_version",
+      "machine",
+      "platform",
+      "radiomics_file",
+      "cmatrices_file",
+      "cshape_file",
+      "expected_source"
+    ],
+    "rows": 2
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/bin10_native_original_features.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/bin10_native_original_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/bin10_resample_linear_features.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/bin10_resample_linear_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/bin10_voxel_spacing_aware_features.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/bin10_voxel_spacing_aware_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/bin25_native_original_features.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/bin25_native_original_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/bin25_resample_linear_features.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/bin25_resample_linear_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/bin25_voxel_spacing_aware_features.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/bin25_voxel_spacing_aware_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/bin50_native_original_features.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/bin50_native_original_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/bin50_resample_linear_features.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/bin50_resample_linear_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/bin50_voxel_spacing_aware_features.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/bin50_voxel_spacing_aware_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/bin5_native_original_features.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/bin5_native_original_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/bin5_resample_linear_features.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/bin5_resample_linear_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/bin5_voxel_spacing_aware_features.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/bin5_voxel_spacing_aware_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/binning_features.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/binning_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value",
+      "binWidth",
+      "method"
+    ],
+    "rows": 900
+  },
+  {
+    "file": "experiments/binning_sensitivity/results/binning_summary.csv",
+    "expanded_path": "experiments/binning_sensitivity/results/binning_summary.csv",
+    "columns": [
+      "binWidth",
+      "n_valid_features",
+      "median_rel_diff_vs_native",
+      "median_rel_diff_vs_resample_linear",
+      "spearman_corr_vs_native",
+      "spearman_corr_vs_resample_linear"
+    ],
+    "rows": 4
+  },
+  {
+    "file": "experiments/computational_profiling/results/large_z0p7_y0p7_x5p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/large_z0p7_y0p7_x5p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/large_z1p0_y1p0_x1p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/large_z1p0_y1p0_x1p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/large_z2p0_y1p0_x1p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/large_z2p0_y1p0_x1p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/large_z3p0_y1p0_x1p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/large_z3p0_y1p0_x1p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/large_z5p0_y1p0_x1p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/large_z5p0_y1p0_x1p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/medium_z0p7_y0p7_x5p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/medium_z0p7_y0p7_x5p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/medium_z1p0_y1p0_x1p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/medium_z1p0_y1p0_x1p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/medium_z2p0_y1p0_x1p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/medium_z2p0_y1p0_x1p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/medium_z3p0_y1p0_x1p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/medium_z3p0_y1p0_x1p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/medium_z5p0_y1p0_x1p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/medium_z5p0_y1p0_x1p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/runtime_memory_profile.csv",
+    "expanded_path": "experiments/computational_profiling/results/runtime_memory_profile.csv",
+    "columns": [
+      "size_label",
+      "spacing_z",
+      "spacing_y",
+      "spacing_x",
+      "h",
+      "q_z",
+      "q_y",
+      "q_x",
+      "expansion_factor_R",
+      "represented_spacing_z",
+      "represented_spacing_y",
+      "represented_spacing_x",
+      "absolute_spacing_error_z",
+      "relative_spacing_error_z",
+      "input_shape",
+      "expanded_shape",
+      "success",
+      "failure_reason",
+      "feature_families",
+      "number_of_mask_voxels_before",
+      "number_of_mask_voxels_after",
+      "extraction_time_seconds",
+      "peak_memory_mb"
+    ],
+    "rows": 15
+  },
+  {
+    "file": "experiments/computational_profiling/results/runtime_summary_by_expansion_factor.csv",
+    "expanded_path": "experiments/computational_profiling/results/runtime_summary_by_expansion_factor.csv",
+    "columns": [
+      "expansion_factor_R",
+      "n_runs",
+      "median_time_seconds",
+      "max_time_seconds",
+      "median_peak_memory_mb",
+      "recommendation"
+    ],
+    "rows": 5
+  },
+  {
+    "file": "experiments/computational_profiling/results/small_z0p7_y0p7_x5p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/small_z0p7_y0p7_x5p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/small_z1p0_y1p0_x1p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/small_z1p0_y1p0_x1p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/small_z2p0_y1p0_x1p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/small_z2p0_y1p0_x1p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/small_z3p0_y1p0_x1p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/small_z3p0_y1p0_x1p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/computational_profiling/results/small_z5p0_y1p0_x1p0_features.csv",
+    "expanded_path": "experiments/computational_profiling/results/small_z5p0_y1p0_x1p0_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/finite_volume_rounding_sensitivity/results/rounding_feature_sensitivity.csv",
+    "expanded_path": "experiments/finite_volume_rounding_sensitivity/results/rounding_feature_sensitivity.csv",
+    "columns": [
+      "comparison",
+      "feature",
+      "family",
+      "short_feature",
+      "z2",
+      "z2.5",
+      "abs_diff",
+      "rel_diff",
+      "changed",
+      "z3",
+      "z3.5",
+      "z5",
+      "z5.5"
+    ],
+    "rows": 300
+  },
+  {
+    "file": "experiments/finite_volume_rounding_sensitivity/results/rounding_geometry_table.csv",
+    "expanded_path": "experiments/finite_volume_rounding_sensitivity/results/rounding_geometry_table.csv",
+    "columns": [
+      "spacing_z",
+      "spacing_y",
+      "spacing_x",
+      "h",
+      "q_z",
+      "q_y",
+      "q_x",
+      "expansion_factor_R",
+      "represented_spacing_z",
+      "represented_spacing_y",
+      "represented_spacing_x",
+      "absolute_spacing_error_z",
+      "relative_spacing_error_z",
+      "spacing_label"
+    ],
+    "rows": 6
+  },
+  {
+    "file": "experiments/finite_volume_rounding_sensitivity/results/rounding_summary_by_family.csv",
+    "expanded_path": "experiments/finite_volume_rounding_sensitivity/results/rounding_summary_by_family.csv",
+    "columns": [
+      "comparison",
+      "family",
+      "n_features",
+      "n_changed",
+      "median_abs_diff",
+      "median_rel_diff",
+      "spearman_corr"
+    ],
+    "rows": 20
+  },
+  {
+    "file": "experiments/finite_volume_rounding_sensitivity/results/z2.5_voxel_spacing_aware_features.csv",
+    "expanded_path": "experiments/finite_volume_rounding_sensitivity/results/z2.5_voxel_spacing_aware_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/finite_volume_rounding_sensitivity/results/z2_voxel_spacing_aware_features.csv",
+    "expanded_path": "experiments/finite_volume_rounding_sensitivity/results/z2_voxel_spacing_aware_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/finite_volume_rounding_sensitivity/results/z3.5_voxel_spacing_aware_features.csv",
+    "expanded_path": "experiments/finite_volume_rounding_sensitivity/results/z3.5_voxel_spacing_aware_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/finite_volume_rounding_sensitivity/results/z3_voxel_spacing_aware_features.csv",
+    "expanded_path": "experiments/finite_volume_rounding_sensitivity/results/z3_voxel_spacing_aware_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/finite_volume_rounding_sensitivity/results/z5.5_voxel_spacing_aware_features.csv",
+    "expanded_path": "experiments/finite_volume_rounding_sensitivity/results/z5.5_voxel_spacing_aware_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/finite_volume_rounding_sensitivity/results/z5_voxel_spacing_aware_features.csv",
+    "expanded_path": "experiments/finite_volume_rounding_sensitivity/results/z5_voxel_spacing_aware_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/extraction_metadata.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/extraction_metadata.csv",
+    "columns": [
+      "variant",
+      "method",
+      "weightingNorm",
+      "binWidth",
+      "n_features",
+      "image_spacing_xyz",
+      "mask_spacing_xyz",
+      "radiomics_file",
+      "cmatrices_file",
+      "cshape_file",
+      "image",
+      "mask",
+      "extraction_time_seconds",
+      "peak_memory_mb"
+    ],
+    "rows": 15
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/feature_differences_vs_linear_resample.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/feature_differences_vs_linear_resample.csv",
+    "columns": [
+      "spacing_label",
+      "method",
+      "feature",
+      "family",
+      "short_feature",
+      "reference_value",
+      "comparison_value",
+      "abs_diff",
+      "rel_diff",
+      "changed",
+      "resample_linear",
+      "native_original",
+      "resample_bspline",
+      "resample_nearest",
+      "voxel_spacing_aware"
+    ],
+    "rows": 1125
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/feature_differences_vs_native.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/feature_differences_vs_native.csv",
+    "columns": [
+      "spacing_label",
+      "method",
+      "feature",
+      "family",
+      "short_feature",
+      "reference_value",
+      "comparison_value",
+      "abs_diff",
+      "rel_diff",
+      "changed",
+      "native_original",
+      "resample_bspline",
+      "resample_linear",
+      "resample_nearest",
+      "voxel_spacing_aware"
+    ],
+    "rows": 1125
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/features_all_methods.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/features_all_methods.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value",
+      "spacing_label",
+      "spacing_z",
+      "spacing_y",
+      "spacing_x",
+      "method"
+    ],
+    "rows": 1125
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/mild_z2_native_original_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/mild_z2_native_original_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/mild_z2_resample_bspline_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/mild_z2_resample_bspline_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/mild_z2_resample_linear_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/mild_z2_resample_linear_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/mild_z2_resample_nearest_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/mild_z2_resample_nearest_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/mild_z2_voxel_spacing_aware_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/mild_z2_voxel_spacing_aware_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/moderate_z3_native_original_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/moderate_z3_native_original_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/moderate_z3_resample_bspline_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/moderate_z3_resample_bspline_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/moderate_z3_resample_linear_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/moderate_z3_resample_linear_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/moderate_z3_resample_nearest_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/moderate_z3_resample_nearest_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/moderate_z3_voxel_spacing_aware_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/moderate_z3_voxel_spacing_aware_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/strong_z5_native_original_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/strong_z5_native_original_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/strong_z5_resample_bspline_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/strong_z5_resample_bspline_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/strong_z5_resample_linear_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/strong_z5_resample_linear_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/strong_z5_resample_nearest_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/strong_z5_resample_nearest_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/strong_z5_voxel_spacing_aware_features.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/strong_z5_voxel_spacing_aware_features.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/resampling_baseline_comparison/results/summary_by_family.csv",
+    "expanded_path": "experiments/resampling_baseline_comparison/results/summary_by_family.csv",
+    "columns": [
+      "spacing_label",
+      "method",
+      "family",
+      "n_features",
+      "n_changed_vs_native",
+      "median_abs_diff_vs_native",
+      "median_rel_diff_vs_native",
+      "spearman_corr_with_native",
+      "spearman_corr_with_resample_linear",
+      "pearson_corr_with_resample_linear"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/synthetic_spacing_validation/comparison_backward_compatibility.csv",
+    "expanded_path": "experiments/synthetic_spacing_validation/comparison_backward_compatibility.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "original",
+      "modified_default",
+      "abs_diff",
+      "rel_diff",
+      "changed_strict",
+      "changed_abs_1e_5"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/synthetic_spacing_validation/comparison_backward_compatibility_summary.csv",
+    "expanded_path": "experiments/synthetic_spacing_validation/comparison_backward_compatibility_summary.csv",
+    "columns": [
+      "check",
+      "n_features_compared",
+      "mean_abs_difference",
+      "max_abs_difference",
+      "n_changed_strict",
+      "n_changed_abs_1e_5"
+    ],
+    "rows": 1
+  },
+  {
+    "file": "experiments/synthetic_spacing_validation/comparison_isotropic_sanity.csv",
+    "expanded_path": "experiments/synthetic_spacing_validation/comparison_isotropic_sanity.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "modified_default",
+      "modified_voxelSpacing",
+      "abs_diff",
+      "rel_diff",
+      "changed_strict",
+      "changed_abs_1e_5"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/synthetic_spacing_validation/comparison_isotropic_sanity_summary.csv",
+    "expanded_path": "experiments/synthetic_spacing_validation/comparison_isotropic_sanity_summary.csv",
+    "columns": [
+      "check",
+      "n_features_compared",
+      "mean_abs_difference",
+      "max_abs_difference",
+      "n_changed_strict",
+      "n_changed_abs_1e_5"
+    ],
+    "rows": 1
+  },
+  {
+    "file": "experiments/synthetic_spacing_validation/comparison_voxelSpacing_effect.csv",
+    "expanded_path": "experiments/synthetic_spacing_validation/comparison_voxelSpacing_effect.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "modified_default",
+      "modified_voxelSpacing",
+      "abs_diff",
+      "rel_diff",
+      "changed_strict",
+      "changed_abs_1e_5"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/synthetic_spacing_validation/comparison_voxelSpacing_effect_summary.csv",
+    "expanded_path": "experiments/synthetic_spacing_validation/comparison_voxelSpacing_effect_summary.csv",
+    "columns": [
+      "family",
+      "n_features",
+      "n_changed_strict",
+      "n_changed_abs_1e_5",
+      "median_abs_difference",
+      "median_relative_difference",
+      "max_abs_difference"
+    ],
+    "rows": 5
+  },
+  {
+    "file": "experiments/synthetic_spacing_validation/environment_import_paths.csv",
+    "expanded_path": "experiments/synthetic_spacing_validation/environment_import_paths.csv",
+    "columns": [
+      "variant",
+      "weightingNorm",
+      "radiomics",
+      "_cmatrices",
+      "_cshape",
+      "spacing",
+      "n_features"
+    ],
+    "rows": 5
+  },
+  {
+    "file": "experiments/synthetic_spacing_validation/features_modified_default_anisotropic.csv",
+    "expanded_path": "experiments/synthetic_spacing_validation/features_modified_default_anisotropic.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/synthetic_spacing_validation/features_modified_default_isotropic.csv",
+    "expanded_path": "experiments/synthetic_spacing_validation/features_modified_default_isotropic.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/synthetic_spacing_validation/features_modified_voxelSpacing_anisotropic.csv",
+    "expanded_path": "experiments/synthetic_spacing_validation/features_modified_voxelSpacing_anisotropic.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/synthetic_spacing_validation/features_modified_voxelSpacing_isotropic.csv",
+    "expanded_path": "experiments/synthetic_spacing_validation/features_modified_voxelSpacing_isotropic.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "experiments/synthetic_spacing_validation/features_original_anisotropic.csv",
+    "expanded_path": "experiments/synthetic_spacing_validation/features_original_anisotropic.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "revision_validation/01_reproduction/nearest_equivalence_features.csv.gz",
+    "expanded_path": "revision_validation/01_reproduction/nearest_equivalence_features.csv",
+    "columns": [
+      "spacing",
+      "scheme",
+      "family",
+      "feature",
+      "aware",
+      "nearest",
+      "absolute_difference",
+      "relative_difference",
+      "matrix_equal",
+      "passed"
+    ],
+    "rows": 600
+  },
+  {
+    "file": "revision_validation/01_reproduction/physical_benchmark_integer_nn_equivalence.csv.gz",
+    "expanded_path": "revision_validation/01_reproduction/physical_benchmark_integer_nn_equivalence.csv",
+    "columns": [
+      "object",
+      "feature",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "aware_original",
+      "nearest",
+      "absolute_difference",
+      "passed"
+    ],
+    "rows": 33120
+  },
+  {
+    "file": "revision_validation/02_reference_tests/feature_verification.csv.gz",
+    "expanded_path": "revision_validation/02_reference_tests/feature_verification.csv",
+    "columns": [
+      "case",
+      "spacing",
+      "aware",
+      "distances",
+      "alpha",
+      "feature",
+      "reference",
+      "backend",
+      "absolute_difference",
+      "passed"
+    ],
+    "rows": 4125
+  },
+  {
+    "file": "revision_validation/02_reference_tests/initial_reference_discrepancies.csv.gz",
+    "expanded_path": "revision_validation/02_reference_tests/initial_reference_discrepancies.csv",
+    "columns": [
+      "case",
+      "spacing",
+      "aware",
+      "distances",
+      "alpha",
+      "feature",
+      "reference",
+      "backend",
+      "absolute_difference",
+      "passed"
+    ],
+    "rows": 4125
+  },
+  {
+    "file": "revision_validation/02_reference_tests/matrix_verification.csv.gz",
+    "expanded_path": "revision_validation/02_reference_tests/matrix_verification.csv",
+    "columns": [
+      "case",
+      "family",
+      "direction",
+      "passed"
+    ],
+    "rows": 319
+  },
+  {
+    "file": "revision_validation/02_reference_tests/vectorized_weight_verification.csv.gz",
+    "expanded_path": "revision_validation/02_reference_tests/vectorized_weight_verification.csv",
+    "columns": [
+      "case",
+      "p",
+      "distance",
+      "feature",
+      "loop",
+      "vectorized",
+      "passed"
+    ],
+    "rows": 660
+  },
+  {
+    "file": "revision_validation/03_mathematical_analysis/full_benchmark_glszm_equivalence.csv.gz",
+    "expanded_path": "revision_validation/03_mathematical_analysis/full_benchmark_glszm_equivalence.csv",
+    "columns": [
+      "object",
+      "feature",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "value_original",
+      "value_analytic",
+      "abs_difference",
+      "passed"
+    ],
+    "rows": 43200
+  },
+  {
+    "file": "revision_validation/03_mathematical_analysis/gldm_parent_dependence.csv",
+    "expanded_path": "revision_validation/03_mathematical_analysis/gldm_parent_dependence.csv",
+    "columns": [
+      "case",
+      "q",
+      "distance",
+      "alpha",
+      "subcells",
+      "mean_dependence",
+      "mean_intra_parent",
+      "mean_inter_parent",
+      "intra_fraction"
+    ],
+    "rows": 60
+  },
+  {
+    "file": "revision_validation/03_mathematical_analysis/glrlm_directional_runs.csv.gz",
+    "expanded_path": "revision_validation/03_mathematical_analysis/glrlm_directional_runs.csv",
+    "columns": [
+      "case",
+      "q",
+      "direction",
+      "gray",
+      "run_length",
+      "count"
+    ],
+    "rows": 440
+  },
+  {
+    "file": "revision_validation/03_mathematical_analysis/glszm_analytical_verification.csv.gz",
+    "expanded_path": "revision_validation/03_mathematical_analysis/glszm_analytical_verification.csv",
+    "columns": [
+      "case",
+      "q",
+      "R",
+      "feature",
+      "expanded",
+      "analytical",
+      "abs_diff",
+      "zone_topology_equal",
+      "passed"
+    ],
+    "rows": 1840
+  },
+  {
+    "file": "revision_validation/03_mathematical_analysis/physical_volume_verification.csv.gz",
+    "expanded_path": "revision_validation/03_mathematical_analysis/physical_volume_verification.csv",
+    "columns": [
+      "case",
+      "voxel_volume_mm3",
+      "feature",
+      "physical_definition",
+      "transformed",
+      "absolute_difference",
+      "passed"
+    ],
+    "rows": 1056
+  },
+  {
+    "file": "revision_validation/04_physical_phantoms/full/features.csv.gz",
+    "expanded_path": "revision_validation/04_physical_phantoms/full/features.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "method",
+      "feature",
+      "family",
+      "value"
+    ],
+    "rows": 2405700
+  },
+  {
+    "file": "revision_validation/04_physical_phantoms/full/timings.csv.gz",
+    "expanded_path": "revision_validation/04_physical_phantoms/full/timings.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "method",
+      "seconds",
+      "roi_voxels",
+      "roi_mm3",
+      "gray_levels"
+    ],
+    "rows": 51300
+  },
+  {
+    "file": "revision_validation/04_physical_phantoms/pilot/features.csv.gz",
+    "expanded_path": "revision_validation/04_physical_phantoms/pilot/features.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "method",
+      "feature",
+      "family",
+      "value"
+    ],
+    "rows": 14256
+  },
+  {
+    "file": "revision_validation/04_physical_phantoms/pilot/timings.csv.gz",
+    "expanded_path": "revision_validation/04_physical_phantoms/pilot/timings.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "method",
+      "seconds",
+      "roi_voxels",
+      "roi_mm3",
+      "gray_levels"
+    ],
+    "rows": 304
+  },
+  {
+    "file": "revision_validation/04_physical_phantoms/supplemental/controlled_noise_boundary.csv.gz",
+    "expanded_path": "revision_validation/04_physical_phantoms/supplemental/controlled_noise_boundary.csv",
+    "columns": [
+      "kind",
+      "noise_sigma",
+      "sz",
+      "sy",
+      "sx",
+      "mask",
+      "method",
+      "feature",
+      "value"
+    ],
+    "rows": 64152
+  },
+  {
+    "file": "revision_validation/04_physical_phantoms/supplemental/physical_axis_permutation.csv.gz",
+    "expanded_path": "revision_validation/04_physical_phantoms/supplemental/physical_axis_permutation.csv",
+    "columns": [
+      "kind",
+      "permutation",
+      "feature",
+      "original",
+      "permuted",
+      "absolute_difference",
+      "passed"
+    ],
+    "rows": 1350
+  },
+  {
+    "file": "revision_validation/05_weighting_analysis/directional_weights.csv.gz",
+    "expanded_path": "revision_validation/05_weighting_analysis/directional_weights.csv",
+    "columns": [
+      "ratio",
+      "distance",
+      "p",
+      "offset",
+      "in_plane",
+      "physical_lag_mm",
+      "rho",
+      "weight"
+    ],
+    "rows": 3348
+  },
+  {
+    "file": "revision_validation/05_weighting_analysis/empirical_weight_summary.csv",
+    "expanded_path": "revision_validation/05_weighting_analysis/empirical_weight_summary.csv",
+    "columns": [
+      "method",
+      "family",
+      "mean_delta_normalized_mae",
+      "median_delta_normalized_mae",
+      "improved",
+      "worsened"
+    ],
+    "rows": 12
+  },
+  {
+    "file": "revision_validation/05_weighting_analysis/invariance.csv.gz",
+    "expanded_path": "revision_validation/05_weighting_analysis/invariance.csv",
+    "columns": [
+      "test",
+      "mode",
+      "distance",
+      "condition",
+      "feature",
+      "reference",
+      "value",
+      "absolute_difference",
+      "passed"
+    ],
+    "rows": 4466
+  },
+  {
+    "file": "revision_validation/06_continuity/boundary_jumps.csv.gz",
+    "expanded_path": "revision_validation/06_continuity/boundary_jumps.csv",
+    "columns": [
+      "experiment",
+      "method",
+      "feature",
+      "ratio",
+      "jump",
+      "delta_ratio"
+    ],
+    "rows": 11368
+  },
+  {
+    "file": "revision_validation/06_continuity/continuity_features.csv.gz",
+    "expanded_path": "revision_validation/06_continuity/continuity_features.csv",
+    "columns": [
+      "experiment",
+      "ratio",
+      "q_bankers",
+      "q_half_up",
+      "relative_geometry_error",
+      "half_up_geometry_error",
+      "native_extent_z_mm",
+      "expanded_extent_z_mm",
+      "seconds",
+      "process_high_water_bytes",
+      "method",
+      "feature",
+      "value"
+    ],
+    "rows": 70168
+  },
+  {
+    "file": "revision_validation/07_statistics/all_feature_errors.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/all_feature_errors.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "method",
+      "feature",
+      "family",
+      "value",
+      "reference",
+      "error",
+      "abs_error",
+      "scale",
+      "scale_rule",
+      "normalized_abs_error"
+    ],
+    "rows": 2405700
+  },
+  {
+    "file": "revision_validation/07_statistics/controlled_noise_boundary_errors.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/controlled_noise_boundary_errors.csv",
+    "columns": [
+      "kind",
+      "noise_sigma",
+      "sz",
+      "sy",
+      "sx",
+      "mask",
+      "method",
+      "feature",
+      "value",
+      "reference",
+      "absolute_error",
+      "scale",
+      "normalized_absolute_error",
+      "family"
+    ],
+    "rows": 64152
+  },
+  {
+    "file": "revision_validation/07_statistics/controlled_noise_boundary_summary.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/controlled_noise_boundary_summary.csv",
+    "columns": [
+      "method",
+      "family",
+      "noise_sigma",
+      "mask",
+      "mean_normalized_error",
+      "median_normalized_error"
+    ],
+    "rows": 342
+  },
+  {
+    "file": "revision_validation/07_statistics/improved_worsened_equivalent.csv",
+    "expanded_path": "revision_validation/07_statistics/improved_worsened_equivalent.csv",
+    "columns": [
+      "method",
+      "family",
+      "equivalent",
+      "improved",
+      "worsened"
+    ],
+    "rows": 57
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/acquisition_diagnostics.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/acquisition_diagnostics.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "roi_voxels",
+      "gray_levels",
+      "eligible_slices",
+      "empty_slices",
+      "singleton_slices",
+      "homogeneous_slices",
+      "fallback_slices",
+      "no_neighbor_voxels_2d",
+      "no_neighbor_voxels_3d"
+    ],
+    "rows": 2700
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/additional_extreme_diagnostics.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/additional_extreme_diagnostics.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "method",
+      "feature",
+      "value_recomputed",
+      "n_matrices",
+      "denominator_min",
+      "denominator_max",
+      "zero_denominator_matrices",
+      "nearzero_positive_denominator_matrices",
+      "no_neighbor_voxels",
+      "degenerate",
+      "single_gray_matrices",
+      "fallback_matrices"
+    ],
+    "rows": 3020
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/all_discretizations_family_sensitivity.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/all_discretizations_family_sensitivity.csv",
+    "columns": [
+      "bin_width",
+      "discretization",
+      "method",
+      "n",
+      "mean_NAE",
+      "median_NAE",
+      "q1_NAE",
+      "q3_NAE",
+      "mean_alternative_NAE",
+      "median_alternative_NAE"
+    ],
+    "rows": 78
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/degenerate_case_summary.csv",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/degenerate_case_summary.csv",
+    "columns": [
+      "method",
+      "feature",
+      "n",
+      "degenerate_values",
+      "zero_denominator_values",
+      "nearzero_positive_denominator_values",
+      "fallback_affected_values",
+      "fallback_matrices",
+      "no_neighbor_affected_values",
+      "common_excluded_acquisitions",
+      "common_retained_acquisitions"
+    ],
+    "rows": 65
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/degenerate_observations_primary.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/degenerate_observations_primary.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "method",
+      "feature",
+      "family",
+      "value",
+      "reference",
+      "error",
+      "abs_error",
+      "scale",
+      "scale_rule",
+      "normalized_abs_error",
+      "value_recomputed",
+      "n_matrices",
+      "denominator_min",
+      "denominator_max",
+      "zero_denominator_matrices",
+      "nearzero_positive_denominator_matrices",
+      "no_neighbor_voxels",
+      "degenerate",
+      "single_gray_matrices",
+      "fallback_matrices",
+      "roi_voxels",
+      "gray_levels",
+      "eligible_slices",
+      "empty_slices",
+      "singleton_slices",
+      "homogeneous_slices",
+      "fallback_slices",
+      "no_neighbor_voxels_2d",
+      "no_neighbor_voxels_3d",
+      "alternative_scale",
+      "reason"
+    ],
+    "rows": 125
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/diagnostic_reproduction_checks.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/diagnostic_reproduction_checks.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "method",
+      "feature",
+      "value_recomputed",
+      "n_matrices",
+      "denominator_min",
+      "denominator_max",
+      "zero_denominator_matrices",
+      "nearzero_positive_denominator_matrices",
+      "no_neighbor_voxels",
+      "degenerate",
+      "single_gray_matrices",
+      "fallback_matrices",
+      "value",
+      "absolute_difference",
+      "pass"
+    ],
+    "rows": 66020
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/extreme_observations.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/extreme_observations.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "method",
+      "feature",
+      "family",
+      "value",
+      "reference",
+      "error",
+      "abs_error",
+      "scale",
+      "scale_rule",
+      "normalized_abs_error",
+      "value_recomputed",
+      "n_matrices",
+      "denominator_min",
+      "denominator_max",
+      "zero_denominator_matrices",
+      "nearzero_positive_denominator_matrices",
+      "no_neighbor_voxels",
+      "degenerate",
+      "single_gray_matrices",
+      "fallback_matrices",
+      "roi_voxels",
+      "gray_levels",
+      "eligible_slices",
+      "empty_slices",
+      "singleton_slices",
+      "homogeneous_slices",
+      "fallback_slices",
+      "no_neighbor_voxels_2d",
+      "no_neighbor_voxels_3d",
+      "alternative_scale",
+      "selection_reason"
+    ],
+    "rows": 1810
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/feature_level_error_summary.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/feature_level_error_summary.csv",
+    "columns": [
+      "bin_width",
+      "discretization",
+      "method",
+      "feature",
+      "reference_n_unique_objects",
+      "normalization_denominator",
+      "feature_contribution_pct",
+      "zero_reference_objects",
+      "nearzero_nonzero_reference_objects",
+      "extreme_NAE_gt_100",
+      "diagnosed_observations",
+      "degenerate_observations",
+      "fallback_affected_observations",
+      "raw_min",
+      "raw_max",
+      "raw_median",
+      "raw_q1",
+      "raw_q3",
+      "raw_iqr",
+      "raw_mean",
+      "reference_min",
+      "reference_max",
+      "reference_median",
+      "reference_q1",
+      "reference_q3",
+      "reference_iqr",
+      "reference_mean",
+      "absolute_error_min",
+      "absolute_error_max",
+      "absolute_error_median",
+      "absolute_error_q1",
+      "absolute_error_q3",
+      "absolute_error_iqr",
+      "absolute_error_mean",
+      "NAE_min",
+      "NAE_max",
+      "NAE_median",
+      "NAE_q1",
+      "NAE_q3",
+      "NAE_iqr",
+      "NAE_mean",
+      "n",
+      "raw_MAE",
+      "raw_RMSE",
+      "mean_NAE",
+      "median_NAE",
+      "q1_NAE",
+      "q3_NAE",
+      "iqr_NAE",
+      "mean_alternative_NAE",
+      "median_alternative_NAE"
+    ],
+    "rows": 390
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/matched_dimensionality_comparison.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/matched_dimensionality_comparison.csv",
+    "columns": [
+      "subset",
+      "method",
+      "feature",
+      "n",
+      "n_acquisitions",
+      "common_3d_mean_NAE",
+      "common_3d_median_NAE",
+      "matched_mean_NAE_fixed_scale",
+      "matched_median_NAE_fixed_scale",
+      "matched_q1_NAE_fixed_scale",
+      "matched_q3_NAE_fixed_scale",
+      "matched_mean_NAE_matched_IQR",
+      "matched_raw_MAE",
+      "matched_raw_RMSE",
+      "matched_IQR",
+      "matched_reference_degenerate_objects"
+    ],
+    "rows": 234
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/matched_observation_errors_primary.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/matched_observation_errors_primary.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "method",
+      "feature",
+      "family",
+      "value",
+      "reference",
+      "error",
+      "abs_error",
+      "scale",
+      "scale_rule",
+      "normalized_abs_error",
+      "value_recomputed",
+      "n_matrices",
+      "denominator_min",
+      "denominator_max",
+      "zero_denominator_matrices",
+      "nearzero_positive_denominator_matrices",
+      "no_neighbor_voxels",
+      "degenerate",
+      "single_gray_matrices",
+      "fallback_matrices",
+      "roi_voxels",
+      "gray_levels",
+      "eligible_slices",
+      "empty_slices",
+      "singleton_slices",
+      "homogeneous_slices",
+      "fallback_slices",
+      "no_neighbor_voxels_2d",
+      "no_neighbor_voxels_3d",
+      "alternative_scale",
+      "exclusion_reasons",
+      "paired_eligible",
+      "reference_method",
+      "matched_reference",
+      "matched_reference_degenerate",
+      "matched_abs_error",
+      "matched_NAE_fixed_scale",
+      "matched_IQR",
+      "matched_NAE_matched_IQR",
+      "matched_paired_eligible"
+    ],
+    "rows": 27300
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/matched_reference_excluded_objects.csv",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/matched_reference_excluded_objects.csv",
+    "columns": [
+      "object",
+      "reason"
+    ],
+    "rows": 4
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/matrix_diagnostics.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/matrix_diagnostics.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "method",
+      "feature",
+      "value_recomputed",
+      "n_matrices",
+      "denominator_min",
+      "denominator_max",
+      "zero_denominator_matrices",
+      "nearzero_positive_denominator_matrices",
+      "no_neighbor_voxels",
+      "degenerate",
+      "single_gray_matrices",
+      "fallback_matrices"
+    ],
+    "rows": 66020
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/ngtdm_existing_observations.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/ngtdm_existing_observations.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "method",
+      "feature",
+      "family",
+      "value",
+      "reference",
+      "error",
+      "abs_error",
+      "scale",
+      "scale_rule",
+      "normalized_abs_error"
+    ],
+    "rows": 175500
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/normalization_audit.csv",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/normalization_audit.csv",
+    "columns": [
+      "bin_width",
+      "discretization",
+      "feature",
+      "n_reference_objects",
+      "original_scale",
+      "alternative_scale",
+      "scale_rule",
+      "scale_zero",
+      "scale_nearzero",
+      "scale_over_reference_median_abs",
+      "reference_zero",
+      "reference_nearzero_nonzero",
+      "reference_extreme_ge_1e5",
+      "heterogeneous_class_IQR",
+      "homogeneous_class_IQR",
+      "homogeneous_class_count",
+      "actual_single_gray_reference_count",
+      "all_methods_share_scale",
+      "reference_min",
+      "reference_max",
+      "reference_median",
+      "reference_q1",
+      "reference_q3",
+      "reference_iqr",
+      "reference_mean"
+    ],
+    "rows": 30
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/object_balanced_sensitivity.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/object_balanced_sensitivity.csv",
+    "columns": [
+      "subset",
+      "method",
+      "feature",
+      "n_objects",
+      "n_acquisitions",
+      "object_balanced_common_mean_NAE",
+      "object_balanced_matched_mean_NAE"
+    ],
+    "rows": 234
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/paired_exclusions_matched.csv",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/paired_exclusions_matched.csv",
+    "columns": [
+      "object",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "paired_eligible",
+      "additional_reason"
+    ],
+    "rows": 71
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/paired_exclusions_primary.csv",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/paired_exclusions_primary.csv",
+    "columns": [
+      "object",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "exclusion_reasons"
+    ],
+    "rows": 26
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/sensitivity_analysis.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/sensitivity_analysis.csv",
+    "columns": [
+      "stratum",
+      "level",
+      "method",
+      "feature",
+      "acquisitions",
+      "median_acquisition_mean_NAE",
+      "mean_feature_median_NAE",
+      "n",
+      "raw_MAE",
+      "raw_RMSE",
+      "mean_NAE",
+      "median_NAE",
+      "q1_NAE",
+      "q3_NAE",
+      "iqr_NAE",
+      "mean_alternative_NAE",
+      "median_alternative_NAE",
+      "rank_mean_NAE",
+      "rank_median_NAE",
+      "rank_alternative_mean_NAE"
+    ],
+    "rows": 1404
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/slice_diagnostics.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/slice_diagnostics.csv",
+    "columns": [
+      "object",
+      "kind",
+      "seed",
+      "rep",
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "z",
+      "roi_voxels",
+      "gray_levels",
+      "coarseness_denominator",
+      "no_neighbor_voxels"
+    ],
+    "rows": 34200
+  },
+  {
+    "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/valid_neighbor_counterfactual.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/ngtdm_extreme_value_audit/valid_neighbor_counterfactual.csv",
+    "columns": [
+      "object",
+      "sz",
+      "sy",
+      "sx",
+      "bin_width",
+      "discretization",
+      "method",
+      "feature",
+      "original_value",
+      "valid_neighbor_value",
+      "removed_centers",
+      "omitted_empty_valid_slices",
+      "original_NAE",
+      "valid_neighbor_NAE"
+    ],
+    "rows": 240
+  },
+  {
+    "file": "revision_validation/07_statistics/normalization_scales.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/normalization_scales.csv",
+    "columns": [
+      "feature",
+      "bin_width",
+      "discretization",
+      "q1",
+      "q3",
+      "median_abs",
+      "scale",
+      "scale_rule"
+    ],
+    "rows": 450
+  },
+  {
+    "file": "revision_validation/07_statistics/paired_bootstrap_feature_effects.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/paired_bootstrap_feature_effects.csv",
+    "columns": [
+      "feature",
+      "family",
+      "method",
+      "n_objects",
+      "mae",
+      "native_mae",
+      "delta_mae",
+      "delta_normalized_mae",
+      "ci_low",
+      "ci_high",
+      "criterion_tolerance",
+      "status"
+    ],
+    "rows": 891
+  },
+  {
+    "file": "revision_validation/07_statistics/paired_object_effects.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/paired_object_effects.csv",
+    "columns": [
+      "object",
+      "feature",
+      "family",
+      "method",
+      "mae",
+      "normalized_mae",
+      "bias",
+      "native_mae",
+      "native_normalized_mae",
+      "delta_mae",
+      "delta_normalized_mae"
+    ],
+    "rows": 26730
+  },
+  {
+    "file": "revision_validation/07_statistics/per_feature_spacing_agreement.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/per_feature_spacing_agreement.csv",
+    "columns": [
+      "feature",
+      "method",
+      "sz",
+      "sy",
+      "sx",
+      "bin_width",
+      "discretization",
+      "n",
+      "bias",
+      "mae",
+      "rmse",
+      "ccc",
+      "icc_a1",
+      "spearman",
+      "normalized_mae"
+    ],
+    "rows": 80190
+  },
+  {
+    "file": "revision_validation/07_statistics/sensitivity_discretization.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/sensitivity_discretization.csv",
+    "columns": [
+      "method",
+      "family",
+      "bin_width",
+      "discretization",
+      "mean_normalized_abs_error",
+      "median_normalized_abs_error",
+      "n_values"
+    ],
+    "rows": 342
+  },
+  {
+    "file": "revision_validation/07_statistics/sensitivity_family.csv",
+    "expanded_path": "revision_validation/07_statistics/sensitivity_family.csv",
+    "columns": [
+      "method",
+      "family",
+      "mean_normalized_abs_error",
+      "median_normalized_abs_error",
+      "n_values"
+    ],
+    "rows": 57
+  },
+  {
+    "file": "revision_validation/07_statistics/sensitivity_object_type.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/sensitivity_object_type.csv",
+    "columns": [
+      "method",
+      "family",
+      "kind",
+      "mean_normalized_abs_error",
+      "median_normalized_abs_error",
+      "n_values"
+    ],
+    "rows": 570
+  },
+  {
+    "file": "revision_validation/07_statistics/sensitivity_replicate.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/sensitivity_replicate.csv",
+    "columns": [
+      "method",
+      "family",
+      "rep",
+      "mean_normalized_abs_error",
+      "median_normalized_abs_error",
+      "n_values"
+    ],
+    "rows": 171
+  },
+  {
+    "file": "revision_validation/07_statistics/sensitivity_thickness.csv.gz",
+    "expanded_path": "revision_validation/07_statistics/sensitivity_thickness.csv",
+    "columns": [
+      "method",
+      "family",
+      "sz",
+      "sy",
+      "sx",
+      "mean_normalized_abs_error",
+      "median_normalized_abs_error",
+      "n_values"
+    ],
+    "rows": 798
+  },
+  {
+    "file": "revision_validation/09_profiling/fixed_expansion_profiling.csv",
+    "expanded_path": "revision_validation/09_profiling/fixed_expansion_profiling.csv",
+    "columns": [
+      "status",
+      "wall_seconds",
+      "process_peak_rss_bytes",
+      "baseline_high_water_bytes",
+      "native_roi_voxels",
+      "input",
+      "method",
+      "family",
+      "repetition",
+      "experiment",
+      "expanded_voxels",
+      "expanded_roi",
+      "expansion_factor",
+      "estimated_bytes",
+      "budget_bytes",
+      "allowed",
+      "native_voxels"
+    ],
+    "rows": 45
+  },
+  {
+    "file": "revision_validation/09_profiling/process_profiling.csv.gz",
+    "expanded_path": "revision_validation/09_profiling/process_profiling.csv",
+    "columns": [
+      "status",
+      "wall_seconds",
+      "process_peak_rss_bytes",
+      "baseline_high_water_bytes",
+      "native_roi_voxels",
+      "input",
+      "method",
+      "family",
+      "repetition",
+      "expanded_voxels",
+      "expanded_roi",
+      "expansion_factor",
+      "estimated_bytes",
+      "budget_bytes",
+      "allowed",
+      "native_voxels"
+    ],
+    "rows": 348
+  },
+  {
+    "file": "revision_validation/10_figures/data/04_nearest_equivalence.csv",
+    "expanded_path": "revision_validation/10_figures/data/04_nearest_equivalence.csv",
+    "columns": [
+      "family",
+      "sum",
+      "count"
+    ],
+    "rows": 5
+  },
+  {
+    "file": "revision_validation/10_figures/data/05_per_feature_agreement.csv.gz",
+    "expanded_path": "revision_validation/10_figures/data/05_per_feature_agreement.csv",
+    "columns": [
+      "feature",
+      "family",
+      "method",
+      "n_objects",
+      "mae",
+      "native_mae",
+      "delta_mae",
+      "delta_normalized_mae",
+      "ci_low",
+      "ci_high",
+      "criterion_tolerance",
+      "status"
+    ],
+    "rows": 891
+  },
+  {
+    "file": "revision_validation/10_figures/data/06_family_error_distributions.csv.gz",
+    "expanded_path": "revision_validation/10_figures/data/06_family_error_distributions.csv",
+    "columns": [
+      "object",
+      "feature",
+      "family",
+      "method",
+      "mae",
+      "normalized_mae",
+      "bias",
+      "native_mae",
+      "native_normalized_mae",
+      "delta_mae",
+      "delta_normalized_mae"
+    ],
+    "rows": 26730
+  },
+  {
+    "file": "revision_validation/10_figures/data/07_thickness_stability.csv.gz",
+    "expanded_path": "revision_validation/10_figures/data/07_thickness_stability.csv",
+    "columns": [
+      "method",
+      "family",
+      "sz",
+      "sy",
+      "sx",
+      "mean_normalized_abs_error",
+      "median_normalized_abs_error",
+      "n_values"
+    ],
+    "rows": 399
+  },
+  {
+    "file": "revision_validation/10_figures/data/08_absolute_resolution.csv.gz",
+    "expanded_path": "revision_validation/10_figures/data/08_absolute_resolution.csv",
+    "columns": [
+      "feature",
+      "method",
+      "sz",
+      "sy",
+      "sx",
+      "bin_width",
+      "discretization",
+      "n",
+      "bias",
+      "mae",
+      "rmse",
+      "ccc",
+      "icc_a1",
+      "spearman",
+      "normalized_mae"
+    ],
+    "rows": 2673
+  },
+  {
+    "file": "revision_validation/10_figures/data/09_rounding_discontinuities.csv.gz",
+    "expanded_path": "revision_validation/10_figures/data/09_rounding_discontinuities.csv",
+    "columns": [
+      "experiment",
+      "ratio",
+      "q_bankers",
+      "q_half_up",
+      "relative_geometry_error",
+      "half_up_geometry_error",
+      "native_extent_z_mm",
+      "expanded_extent_z_mm",
+      "seconds",
+      "process_high_water_bytes",
+      "method",
+      "feature",
+      "value"
+    ],
+    "rows": 70168
+  },
+  {
+    "file": "revision_validation/10_figures/data/10_weighting_behavior.csv.gz",
+    "expanded_path": "revision_validation/10_figures/data/10_weighting_behavior.csv",
+    "columns": [
+      "ratio",
+      "distance",
+      "p",
+      "offset",
+      "in_plane",
+      "physical_lag_mm",
+      "rho",
+      "weight"
+    ],
+    "rows": 3348
+  },
+  {
+    "file": "revision_validation/10_figures/data/11_intra_parent_dependence.csv",
+    "expanded_path": "revision_validation/10_figures/data/11_intra_parent_dependence.csv",
+    "columns": [
+      "case",
+      "q",
+      "distance",
+      "alpha",
+      "subcells",
+      "mean_dependence",
+      "mean_intra_parent",
+      "mean_inter_parent",
+      "intra_fraction"
+    ],
+    "rows": 60
+  },
+  {
+    "file": "revision_validation/10_figures/data/12_glszm_equivalence.csv.gz",
+    "expanded_path": "revision_validation/10_figures/data/12_glszm_equivalence.csv",
+    "columns": [
+      "case",
+      "q",
+      "R",
+      "feature",
+      "expanded",
+      "analytical",
+      "abs_diff",
+      "zone_topology_equal",
+      "passed"
+    ],
+    "rows": 1840
+  },
+  {
+    "file": "revision_validation/10_figures/data/13_runtime_expansion.csv",
+    "expanded_path": "revision_validation/10_figures/data/13_runtime_expansion.csv",
+    "columns": [
+      "status",
+      "wall_seconds",
+      "process_peak_rss_bytes",
+      "baseline_high_water_bytes",
+      "native_roi_voxels",
+      "input",
+      "method",
+      "family",
+      "repetition",
+      "experiment",
+      "expanded_voxels",
+      "expanded_roi",
+      "expansion_factor",
+      "estimated_bytes",
+      "budget_bytes",
+      "allowed",
+      "native_voxels"
+    ],
+    "rows": 45
+  },
+  {
+    "file": "revision_validation/10_figures/data/14_peak_memory_expansion.csv",
+    "expanded_path": "revision_validation/10_figures/data/14_peak_memory_expansion.csv",
+    "columns": [
+      "status",
+      "wall_seconds",
+      "process_peak_rss_bytes",
+      "baseline_high_water_bytes",
+      "native_roi_voxels",
+      "input",
+      "method",
+      "family",
+      "repetition",
+      "experiment",
+      "expanded_voxels",
+      "expanded_roi",
+      "expansion_factor",
+      "estimated_bytes",
+      "budget_bytes",
+      "allowed",
+      "native_voxels"
+    ],
+    "rows": 45
+  },
+  {
+    "file": "revision_validation/11_tables/improved_worsened_equivalent.csv",
+    "expanded_path": "revision_validation/11_tables/improved_worsened_equivalent.csv",
+    "columns": [
+      "method",
+      "family",
+      "equivalent",
+      "improved",
+      "worsened"
+    ],
+    "rows": 57
+  },
+  {
+    "file": "revision_validation/11_tables/improved_worsened_equivalent.csv",
+    "expanded_path": "revision_validation/11_tables/method_outcomes.csv",
+    "columns": [
+      "method",
+      "family",
+      "equivalent",
+      "improved",
+      "worsened"
+    ],
+    "rows": 57
+  },
+  {
+    "file": "revision_validation/11_tables/nearest_equivalence.csv",
+    "expanded_path": "revision_validation/11_tables/nearest_equivalence.csv",
+    "columns": [
+      "family",
+      "sum",
+      "count"
+    ],
+    "rows": 5
+  },
+  {
+    "file": "revision_validation/11_tables/normalization_scales.csv.gz",
+    "expanded_path": "revision_validation/11_tables/normalization_scales.csv",
+    "columns": [
+      "feature",
+      "bin_width",
+      "discretization",
+      "q1",
+      "q3",
+      "median_abs",
+      "scale",
+      "scale_rule"
+    ],
+    "rows": 450
+  },
+  {
+    "file": "revision_validation/11_tables/paired_bootstrap_feature_effects.csv.gz",
+    "expanded_path": "revision_validation/11_tables/paired_bootstrap_feature_effects.csv",
+    "columns": [
+      "feature",
+      "family",
+      "method",
+      "n_objects",
+      "mae",
+      "native_mae",
+      "delta_mae",
+      "delta_normalized_mae",
+      "ci_low",
+      "ci_high",
+      "criterion_tolerance",
+      "status"
+    ],
+    "rows": 891
+  },
+  {
+    "file": "revision_validation/07_statistics/per_feature_spacing_agreement.csv.gz",
+    "expanded_path": "revision_validation/11_tables/per_feature_spacing_agreement.csv",
+    "columns": [
+      "feature",
+      "method",
+      "sz",
+      "sy",
+      "sx",
+      "bin_width",
+      "discretization",
+      "n",
+      "bias",
+      "mae",
+      "rmse",
+      "ccc",
+      "icc_a1",
+      "spearman",
+      "normalized_mae"
+    ],
+    "rows": 80190
+  },
+  {
+    "file": "revision_validation/11_tables/profiling.csv",
+    "expanded_path": "revision_validation/11_tables/profiling.csv",
+    "columns": [
+      "method",
+      "median_seconds",
+      "max_rss_bytes"
+    ],
+    "rows": 3
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/alternative_weighting_verified.csv",
+    "expanded_path": "revision_validation/13_final_results_consolidation/alternative_weighting_verified.csv",
+    "columns": [
+      "family",
+      "method",
+      "n_values",
+      "mean_NAE",
+      "median_NAE",
+      "q1_NAE",
+      "q3_NAE",
+      "equivalent",
+      "improved",
+      "worsened"
+    ],
+    "rows": 12
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/bootstrap_family_summary.csv",
+    "expanded_path": "revision_validation/13_final_results_consolidation/bootstrap_family_summary.csv",
+    "columns": [
+      "family",
+      "n_features",
+      "n_objects",
+      "n_geometries",
+      "native_mean_NAE",
+      "aware_mean_NAE",
+      "delta_NAE",
+      "improved",
+      "worsened",
+      "equivalent",
+      "CI_below_zero",
+      "CI_above_zero",
+      "CI_includes_zero",
+      "family_CI"
+    ],
+    "rows": 5
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/bootstrap_reproduction_checks.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/bootstrap_reproduction_checks.csv",
+    "columns": [
+      "feature",
+      "family",
+      "method",
+      "recomputed_ci_low_raw",
+      "recomputed_ci_high_raw",
+      "archived_ci_low_raw",
+      "archived_ci_high_raw",
+      "pass_check"
+    ],
+    "rows": 891
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/class_discretization_feature_details.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/class_discretization_feature_details.csv",
+    "columns": [
+      "kind",
+      "bin_width",
+      "discretization",
+      "family",
+      "feature",
+      "method",
+      "n_values",
+      "n_objects",
+      "mean_NAE",
+      "median_NAE",
+      "raw_MAE",
+      "scale",
+      "native_mean_NAE",
+      "native_median_NAE",
+      "native_raw_MAE",
+      "delta_NAE",
+      "delta_raw_MAE",
+      "classification",
+      "relative_change_percent",
+      "n_geometries_per_object"
+    ],
+    "rows": 9000
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/discretization_family_summary.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/discretization_family_summary.csv",
+    "columns": [
+      "bin_width",
+      "discretization",
+      "family",
+      "method",
+      "n_values",
+      "n_objects",
+      "mean_NAE",
+      "median_NAE",
+      "q1_NAE",
+      "q3_NAE",
+      "n_features",
+      "features_improved",
+      "features_worsened",
+      "features_equivalent",
+      "native_mean_NAE",
+      "native_median_NAE",
+      "delta_NAE",
+      "relative_change_percent",
+      "n_geometries_per_object",
+      "fallback_affected_values",
+      "nearzero_denominator_values",
+      "diagnosed_values",
+      "fallback_error_share_pct",
+      "nearzero_error_share_pct",
+      "coarseness_error_share_pct",
+      "fallback_dominated",
+      "roundoff_dominated",
+      "analysis"
+    ],
+    "rows": 330
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/discretization_feature_consistency.csv",
+    "expanded_path": "revision_validation/13_final_results_consolidation/discretization_feature_consistency.csv",
+    "columns": [
+      "family",
+      "feature",
+      "n_configurations",
+      "improved_configurations",
+      "worsened_configurations",
+      "equivalent_configurations",
+      "pattern",
+      "min_delta_NAE",
+      "max_delta_NAE"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/discretization_feature_summary.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/discretization_feature_summary.csv",
+    "columns": [
+      "bin_width",
+      "discretization",
+      "family",
+      "feature",
+      "method",
+      "n_values",
+      "n_objects",
+      "mean_NAE",
+      "median_NAE",
+      "raw_MAE",
+      "scale",
+      "native_mean_NAE",
+      "native_median_NAE",
+      "native_raw_MAE",
+      "delta_NAE",
+      "delta_raw_MAE",
+      "classification",
+      "relative_change_percent",
+      "n_geometries_per_object"
+    ],
+    "rows": 5154
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/feature_level_bootstrap_all75.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/feature_level_bootstrap_all75.csv",
+    "columns": [
+      "family",
+      "feature",
+      "native_mean_NAE",
+      "aware_mean_NAE",
+      "delta_NAE",
+      "absolute_magnitude_delta_NAE",
+      "delta_raw_MAE",
+      "relative_change_percent",
+      "ci95_low_NAE",
+      "ci95_high_NAE",
+      "ci_excludes_zero",
+      "ci_relation",
+      "original_classification",
+      "recovered_classification",
+      "n_objects",
+      "n_geometries_per_object",
+      "n_acquisitions",
+      "normalization_scale",
+      "raw_equivalence_tolerance",
+      "NAE_equivalence_tolerance",
+      "native_error_negligible",
+      "bootstrap_resamples"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/feature_level_bootstrap_glcm24.csv",
+    "expanded_path": "revision_validation/13_final_results_consolidation/feature_level_bootstrap_glcm24.csv",
+    "columns": [
+      "family",
+      "feature",
+      "native_mean_NAE",
+      "aware_mean_NAE",
+      "delta_NAE",
+      "absolute_magnitude_delta_NAE",
+      "delta_raw_MAE",
+      "relative_change_percent",
+      "ci95_low_NAE",
+      "ci95_high_NAE",
+      "ci_excludes_zero",
+      "ci_relation",
+      "original_classification",
+      "recovered_classification",
+      "n_objects",
+      "n_geometries_per_object",
+      "n_acquisitions",
+      "normalization_scale",
+      "raw_equivalence_tolerance",
+      "NAE_equivalence_tolerance",
+      "native_error_negligible",
+      "bootstrap_resamples"
+    ],
+    "rows": 24
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/glcm_geometry_discretization_feature_effects.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/glcm_geometry_discretization_feature_effects.csv",
+    "columns": [
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "family",
+      "feature",
+      "method",
+      "n_values",
+      "n_objects",
+      "mean_NAE",
+      "median_NAE",
+      "raw_MAE",
+      "scale",
+      "native_mean_NAE",
+      "native_median_NAE",
+      "native_raw_MAE",
+      "delta_NAE",
+      "delta_raw_MAE",
+      "classification",
+      "relative_change_percent",
+      "n_geometries_per_object"
+    ],
+    "rows": 4032
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/glcm_geometry_discretization_summary.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/glcm_geometry_discretization_summary.csv",
+    "columns": [
+      "bin_width",
+      "discretization",
+      "sz",
+      "sy",
+      "sx",
+      "method",
+      "mean_NAE",
+      "native_mean_NAE",
+      "delta_NAE",
+      "features_improved",
+      "features_worsened",
+      "features_equivalent"
+    ],
+    "rows": 168
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/glszm_physical_volume_family_summary.csv",
+    "expanded_path": "revision_validation/13_final_results_consolidation/glszm_physical_volume_family_summary.csv",
+    "columns": [
+      "method",
+      "n_objects",
+      "n_values",
+      "mean_NAE",
+      "median_NAE",
+      "q1_NAE",
+      "q3_NAE",
+      "n_geometries",
+      "n_features",
+      "iqr_NAE",
+      "reference_definition",
+      "between_definitions_caution"
+    ],
+    "rows": 7
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/glszm_physical_volume_feature_results.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/glszm_physical_volume_feature_results.csv",
+    "columns": [
+      "family",
+      "feature",
+      "method",
+      "n_values",
+      "n_objects",
+      "mean_NAE",
+      "median_NAE",
+      "q1_NAE",
+      "q3_NAE",
+      "raw_MAE",
+      "scale",
+      "raw_RMSE",
+      "iqr_NAE",
+      "native_mean_NAE",
+      "native_raw_MAE",
+      "FV_mean_NAE",
+      "size_scaling_power",
+      "FV_scaling",
+      "physical_scaling",
+      "conventional_size_units",
+      "physical_size_units",
+      "gray_level_units",
+      "definition_comparable_to_conventional",
+      "reference_definition",
+      "invariant",
+      "operational_delta_vs_native_NAE",
+      "operational_delta_vs_FV_NAE",
+      "archived_numerical_classification_vs_native",
+      "comparable_definitions",
+      "paired_delta_NAE_comparable_definitions",
+      "classification_where_comparable",
+      "ci_low",
+      "ci_high",
+      "status",
+      "archived_operational_ci_low_NAE",
+      "archived_operational_ci_high_NAE",
+      "comparable_ci_low_NAE",
+      "comparable_ci_high_NAE",
+      "n_geometries",
+      "reference_units_note"
+    ],
+    "rows": 112
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/glszm_physical_volume_units.csv",
+    "expanded_path": "revision_validation/13_final_results_consolidation/glszm_physical_volume_units.csv",
+    "columns": [
+      "feature",
+      "size_scaling_power",
+      "FV_scaling",
+      "physical_scaling",
+      "conventional_size_units",
+      "physical_size_units",
+      "gray_level_units",
+      "definition_comparable_to_conventional",
+      "reference_definition",
+      "invariant"
+    ],
+    "rows": 16
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/manuscript_numerical_verification.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/manuscript_numerical_verification.csv",
+    "columns": [
+      "task5_item",
+      "numerical_statement",
+      "exact_value",
+      "source_file",
+      "relevant_columns",
+      "filtering_conditions",
+      "aggregation_procedure",
+      "numerical_tolerance",
+      "verification_status",
+      "discrepancy_or_qualification"
+    ],
+    "rows": 102
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/matched_target_family_errors.csv",
+    "expanded_path": "revision_validation/13_final_results_consolidation/matched_target_family_errors.csv",
+    "columns": [
+      "method",
+      "strategy",
+      "family",
+      "n_objects",
+      "n_values",
+      "mean_NAE",
+      "median_NAE",
+      "n_geometries_per_object",
+      "native_mean_NAE",
+      "delta_vs_native_NAE",
+      "paired_h_minus_fixed_NAE"
+    ],
+    "rows": 48
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/matched_target_feature_errors.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/matched_target_feature_errors.csv",
+    "columns": [
+      "method",
+      "strategy",
+      "family",
+      "feature",
+      "n_objects",
+      "mean_NAE",
+      "median_NAE",
+      "raw_MAE",
+      "n_geometries_per_object",
+      "native_mean_NAE",
+      "delta_vs_native_NAE",
+      "paired_h_minus_fixed_NAE"
+    ],
+    "rows": 760
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/matched_target_geometry_audit.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/matched_target_geometry_audit.csv",
+    "columns": [
+      "cohort",
+      "object",
+      "kind",
+      "method",
+      "source_file",
+      "acquisition_spacing_zyx_mm",
+      "native_shape_zyx",
+      "native_FOV_zyx_mm",
+      "resampling_input_origin_zyx_mm",
+      "h_mm",
+      "nominal_target_mm",
+      "integer_spacing_ratios",
+      "repeat_factors_zyx",
+      "output_shape_zyx",
+      "output_spacing_zyx_mm",
+      "output_FOV_zyx_mm",
+      "output_origin_zyx_mm",
+      "origin_alignment_note",
+      "native_roi_voxels",
+      "output_roi_voxels",
+      "output_roi_count_status",
+      "mask_interpolation",
+      "discretization",
+      "bin_width",
+      "reference_definition",
+      "geometry_evidence",
+      "finite_volume_axis_relative_error"
+    ],
+    "rows": 2136
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/matched_target_observations.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/matched_target_observations.csv",
+    "columns": [
+      "cohort",
+      "object",
+      "kind",
+      "method",
+      "strategy",
+      "feature",
+      "family",
+      "sz",
+      "sy",
+      "sx",
+      "h",
+      "target_spacing",
+      "bin_width",
+      "discretization",
+      "noise_sigma",
+      "mask",
+      "value",
+      "reference",
+      "scale",
+      "abs_error",
+      "normalized_abs_error",
+      "source_file"
+    ],
+    "rows": 2280
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/matched_target_subset_summary.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/matched_target_subset_summary.csv",
+    "columns": [
+      "cohort",
+      "stratum_axis",
+      "stratum",
+      "method",
+      "family",
+      "n_objects",
+      "n_geometries",
+      "n_acquisitions",
+      "mean_NAE",
+      "median_NAE",
+      "status"
+    ],
+    "rows": 264
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/phantom_class_discretization_interaction.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/phantom_class_discretization_interaction.csv",
+    "columns": [
+      "kind",
+      "bin_width",
+      "discretization",
+      "family",
+      "method",
+      "n_values",
+      "n_objects",
+      "mean_NAE",
+      "median_NAE",
+      "q1_NAE",
+      "q3_NAE",
+      "n_features",
+      "features_improved",
+      "features_worsened",
+      "features_equivalent",
+      "native_mean_NAE",
+      "native_median_NAE",
+      "delta_NAE",
+      "relative_change_percent",
+      "n_geometries_per_object",
+      "fallback_affected_values",
+      "nearzero_denominator_values",
+      "diagnosed_values",
+      "fallback_error_share_pct",
+      "nearzero_error_share_pct",
+      "coarseness_error_share_pct",
+      "fallback_dominated",
+      "roundoff_dominated",
+      "analysis"
+    ],
+    "rows": 600
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/phantom_class_family_summary.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/phantom_class_family_summary.csv",
+    "columns": [
+      "kind",
+      "family",
+      "method",
+      "n_values",
+      "n_objects",
+      "mean_NAE",
+      "median_NAE",
+      "q1_NAE",
+      "q3_NAE",
+      "n_features",
+      "features_improved",
+      "features_worsened",
+      "features_equivalent",
+      "native_mean_NAE",
+      "native_median_NAE",
+      "delta_NAE",
+      "relative_change_percent",
+      "n_geometries_per_object",
+      "fallback_affected_values",
+      "nearzero_denominator_values",
+      "diagnosed_values",
+      "fallback_error_share_pct",
+      "nearzero_error_share_pct",
+      "coarseness_error_share_pct",
+      "fallback_dominated",
+      "roundoff_dominated",
+      "analysis"
+    ],
+    "rows": 550
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/phantom_class_feature_summary.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/phantom_class_feature_summary.csv",
+    "columns": [
+      "kind",
+      "family",
+      "feature",
+      "method",
+      "n_values",
+      "n_objects",
+      "mean_NAE",
+      "median_NAE",
+      "raw_MAE",
+      "scale",
+      "native_mean_NAE",
+      "native_median_NAE",
+      "native_raw_MAE",
+      "delta_NAE",
+      "delta_raw_MAE",
+      "classification",
+      "relative_change_percent",
+      "n_geometries_per_object"
+    ],
+    "rows": 8590
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/phantom_structure_definitions.csv",
+    "expanded_path": "revision_validation/13_final_results_consolidation/phantom_structure_definitions.csv",
+    "columns": [
+      "kind",
+      "texture_structure",
+      "generation_definition"
+    ],
+    "rows": 10
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/physical_volume_continuity_derived.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/physical_volume_continuity_derived.csv",
+    "columns": [
+      "experiment",
+      "ratio",
+      "feature",
+      "value",
+      "original_FV_value",
+      "size_scaling_power",
+      "derived_physical_volume_value"
+    ],
+    "rows": 5728
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/physical_volume_continuity_summary.csv",
+    "expanded_path": "revision_validation/13_final_results_consolidation/physical_volume_continuity_summary.csv",
+    "columns": [
+      "experiment",
+      "feature",
+      "n_boundary_pairs",
+      "max_relative_jump_FV",
+      "max_relative_jump_physical",
+      "calculation"
+    ],
+    "rows": 32
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/physical_volume_primary_transformation_checks.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/physical_volume_primary_transformation_checks.csv",
+    "columns": [
+      "object",
+      "feature",
+      "sz",
+      "sy",
+      "sx",
+      "value",
+      "native_value",
+      "size_scaling_power",
+      "transformation_absolute_difference"
+    ],
+    "rows": 6720
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/profiling_aggregation_verified.csv.gz",
+    "expanded_path": "revision_validation/13_final_results_consolidation/profiling_aggregation_verified.csv",
+    "columns": [
+      "experiment",
+      "input",
+      "method",
+      "family",
+      "n_repetitions",
+      "expansion_factor",
+      "runtime_mean_seconds",
+      "runtime_median_seconds",
+      "runtime_min_seconds",
+      "runtime_max_seconds",
+      "RSS_max_bytes",
+      "RSS_median_bytes",
+      "RSS_max_MiB"
+    ],
+    "rows": 131
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/raw_source_reconciliation.csv",
+    "expanded_path": "revision_validation/13_final_results_consolidation/raw_source_reconciliation.csv",
+    "columns": [
+      "chunk",
+      "n",
+      "raw_values_within_tolerance",
+      "max_raw_absolute_difference",
+      "max_raw_relative_difference",
+      "error_and_normalization_verified"
+    ],
+    "rows": 25
+  },
+  {
+    "file": "revision_validation/13_final_results_consolidation/verified_family_comparison.csv",
+    "expanded_path": "revision_validation/13_final_results_consolidation/verified_family_comparison.csv",
+    "columns": [
+      "family",
+      "method",
+      "n_values",
+      "mean_NAE",
+      "median_NAE",
+      "q1_NAE",
+      "q3_NAE"
+    ],
+    "rows": 57
+  },
+  {
+    "file": "revision_validation/01_reproduction/default_compatibility/comparison_backward_compatibility.csv",
+    "expanded_path": "revision_validation/01_reproduction/default_compatibility/comparison_backward_compatibility.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "original",
+      "modified_default",
+      "abs_diff",
+      "rel_diff",
+      "changed"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "revision_validation/01_reproduction/default_compatibility/comparison_backward_compatibility_summary.csv",
+    "expanded_path": "revision_validation/01_reproduction/default_compatibility/comparison_backward_compatibility_summary.csv",
+    "columns": [
+      "check",
+      "n_features_compared",
+      "mean_abs_difference",
+      "max_abs_difference",
+      "n_changed_strict",
+      "n_changed_abs_1e_5"
+    ],
+    "rows": 1
+  },
+  {
+    "file": "revision_validation/01_reproduction/default_compatibility/features_modified_default_anisotropic.csv",
+    "expanded_path": "revision_validation/01_reproduction/default_compatibility/features_modified_default_anisotropic.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  },
+  {
+    "file": "revision_validation/01_reproduction/default_compatibility/features_original_anisotropic.csv",
+    "expanded_path": "revision_validation/01_reproduction/default_compatibility/features_original_anisotropic.csv",
+    "columns": [
+      "feature",
+      "family",
+      "short_feature",
+      "value"
+    ],
+    "rows": 75
+  }
+]

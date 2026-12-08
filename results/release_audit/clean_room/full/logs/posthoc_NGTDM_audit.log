@@ -1,0 +1,426 @@
+Post hoc NGTDM: diagnose
+sphere 101 2100
+sphere 202 4200
+sphere 303 6300
+ellipsoid 101 8400
+ellipsoid 202 10500
+ellipsoid 303 12600
+heterogeneous_sphere 101 14700
+heterogeneous_sphere 202 16800
+heterogeneous_sphere 303 18900
+multiscale_sinusoid 101 21000
+multiscale_sinusoid 202 23100
+multiscale_sinusoid 303 25200
+oriented_sinusoid 101 27300
+oriented_sinusoid 202 29400
+oriented_sinusoid 303 31500
+gaussian_field 101 33600
+gaussian_field 202 35700
+gaussian_field 303 37800
+multiscale_stochastic 101 39900
+multiscale_stochastic 202 42000
+multiscale_stochastic 303 44100
+heterogeneous_core 101 46200
+heterogeneous_core 202 48300
+heterogeneous_core 303 50400
+necrotic_core 101 52500
+necrotic_core 202 54600
+necrotic_core 303 56700
+irregular_lesion 101 58800
+irregular_lesion 202 60900
+irregular_lesion 303 63000
+COMPLETE 63000
+Post hoc NGTDM: diagnose_additional_extremes
+ellipsoid 101 additional 305
+ellipsoid 202 additional 375
+gaussian_field 101 additional 480
+gaussian_field 202 additional 550
+gaussian_field 303 additional 600
+heterogeneous_core 101 additional 705
+heterogeneous_core 202 additional 775
+heterogeneous_core 303 additional 805
+heterogeneous_sphere 101 additional 910
+heterogeneous_sphere 202 additional 980
+irregular_lesion 101 additional 1085
+irregular_lesion 202 additional 1155
+multiscale_sinusoid 101 additional 1260
+multiscale_sinusoid 202 additional 1330
+multiscale_sinusoid 303 additional 1380
+multiscale_stochastic 101 additional 1485
+multiscale_stochastic 202 additional 1555
+multiscale_stochastic 303 additional 1565
+necrotic_core 101 additional 1635
+necrotic_core 202 additional 1705
+necrotic_core 303 additional 1775
+oriented_sinusoid 101 additional 1880
+oriented_sinusoid 202 additional 1950
+sphere 101 additional 2285
+sphere 202 additional 3020
+Added 3020 TOTAL 66020
+Post hoc NGTDM: analyze
+{
+  "existing_rows": 175500,
+  "diagnostic_recomputed_rows": 66020,
+  "reproduction_pass": 66020,
+  "max_absolute_reproduction_difference": 5.684341886080802e-14,
+  "primary_acquisitions": 420,
+  "primary_common_excluded_acquisitions": 26,
+  "primary_common_retained_acquisitions": 394,
+  "matched_common_retained_acquisitions": 349,
+  "matched_reference_bad_objects": [
+    "ellipsoid_101",
+    "multiscale_stochastic_101",
+    "necrotic_core_101",
+    "sphere_101"
+  ],
+  "all_config_singleton_slices": 0,
+  "all_config_no_neighbor_voxels_2d": 96,
+  "all_config_no_neighbor_voxels_3d": 0,
+  "preserved_input_files": 33
+}
+        method     mean_NAE  median_NAE  mean_alternative_NAE
+aware_original 2.744283e+00    0.610815          1.491459e+00
+       bspline 5.097535e-01    0.259225          3.435276e-01
+        linear 4.989061e-01    0.253341          3.317104e-01
+        native 2.561783e+00    0.599817          1.384532e+00
+       nearest 4.642831e-01    0.181309          3.039756e-01
+     pooled25d 4.053171e+05    0.640575          1.655441e+05
+       slice2d 2.621961e+06    1.685858          1.070889e+06
+    weight_0.0 2.561783e+00    0.599817          1.384532e+00
+    weight_0.5 2.631723e+00    0.612453          1.425716e+00
+    weight_1.0 2.744283e+00    0.610815          1.491459e+00
+    weight_2.0 2.963354e+00    0.609527          1.615404e+00
+    weight_4.0 3.966940e+00    0.624820          2.056754e+00
+    weight_exp 2.991158e+00    0.612172          1.625490e+00
+        method  mean_NAE  median_NAE
+aware_original  2.822458    0.618918
+       bspline  0.510090    0.253994
+        linear  0.506417    0.256271
+        native  2.632160    0.601491
+       nearest  0.438053    0.180216
+     pooled25d  3.100967    0.642784
+       slice2d 14.895322    1.738124
+    weight_0.0  2.632160    0.601491
+    weight_0.5  2.708767    0.616170
+    weight_1.0  2.822458    0.618918
+    weight_2.0  3.000581    0.616399
+    weight_4.0  3.081895    0.626236
+    weight_exp  2.994659    0.615460
+Post hoc NGTDM: verify_fixtures
+[
+  {
+    "name": "two_adjacent_gray_levels",
+    "status": "PASS",
+    "slice2d": {
+      "Coarseness": 1.0,
+      "Contrast": 0.25,
+      "Busyness": 1.0,
+      "Complexity": 1.0,
+      "Strength": 1.0
+    },
+    "pooled25d": {
+      "Coarseness": 1.0,
+      "Contrast": 0.25,
+      "Busyness": 1.0,
+      "Complexity": 1.0,
+      "Strength": 1.0
+    },
+    "roi_weighted_slice": {
+      "Coarseness": 1.0,
+      "Contrast": 0.25,
+      "Busyness": 1.0,
+      "Complexity": 1.0,
+      "Strength": 1.0
+    },
+    "independent_pooled_matrix": [
+      [
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        2.0
+      ]
+    ]
+  },
+  {
+    "name": "duplicate_independent_slices",
+    "status": "PASS",
+    "slice2d": {
+      "Coarseness": 1.0,
+      "Contrast": 0.25,
+      "Busyness": 1.0,
+      "Complexity": 1.0,
+      "Strength": 1.0
+    },
+    "pooled25d": {
+      "Coarseness": 0.5,
+      "Contrast": 0.25,
+      "Busyness": 2.0,
+      "Complexity": 1.0,
+      "Strength": 0.5
+    },
+    "roi_weighted_slice": {
+      "Coarseness": 1.0,
+      "Contrast": 0.25,
+      "Busyness": 1.0,
+      "Complexity": 1.0,
+      "Strength": 1.0
+    },
+    "independent_pooled_matrix": [
+      [
+        2.0,
+        2.0,
+        1.0
+      ],
+      [
+        2.0,
+        2.0,
+        2.0
+      ]
+    ]
+  },
+  {
+    "name": "homogeneous_and_heterogeneous_slice",
+    "status": "PASS",
+    "slice2d": {
+      "Coarseness": 500000.5,
+      "Contrast": 0.125,
+      "Busyness": 0.5,
+      "Complexity": 0.5,
+      "Strength": 0.5
+    },
+    "pooled25d": {
+      "Coarseness": 1.0,
+      "Contrast": 0.09375,
+      "Busyness": 2.0,
+      "Complexity": 0.5,
+      "Strength": 1.0
+    },
+    "roi_weighted_slice": {
+      "Coarseness": 500000.5,
+      "Contrast": 0.125,
+      "Busyness": 0.5,
+      "Complexity": 0.5,
+      "Strength": 0.5
+    },
+    "independent_pooled_matrix": [
+      [
+        3.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        2.0
+      ]
+    ]
+  },
+  {
+    "name": "all_homogeneous",
+    "status": "PASS",
+    "slice2d": {
+      "Coarseness": 1000000.0,
+      "Contrast": 0.0,
+      "Busyness": 0.0,
+      "Complexity": 0.0,
+      "Strength": 0.0
+    },
+    "pooled25d": {
+      "Coarseness": 1000000.0,
+      "Contrast": 0.0,
+      "Busyness": 0.0,
+      "Complexity": 0.0,
+      "Strength": 0.0
+    },
+    "roi_weighted_slice": {
+      "Coarseness": 1000000.0,
+      "Contrast": 0.0,
+      "Busyness": 0.0,
+      "Complexity": 0.0,
+      "Strength": 0.0
+    },
+    "independent_pooled_matrix": [
+      [
+        8.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "name": "unequal_slice_sizes",
+    "status": "PASS",
+    "slice2d": {
+      "Coarseness": 1.3,
+      "Contrast": 0.16015625,
+      "Busyness": 0.625,
+      "Complexity": 0.65625,
+      "Strength": 1.1666666666666665
+    },
+    "pooled25d": {
+      "Coarseness": 0.6000000000000001,
+      "Contrast": 0.12962962962962962,
+      "Busyness": 0.8333333333333333,
+      "Complexity": 0.5555555555555555,
+      "Strength": 0.5714285714285714
+    },
+    "roi_weighted_slice": {
+      "Coarseness": 1.4000000000000001,
+      "Contrast": 0.13020833333333334,
+      "Busyness": 0.5,
+      "Complexity": 0.5416666666666666,
+      "Strength": 1.222222222222222
+    },
+    "independent_pooled_matrix": [
+      [
+        2.0,
+        2.0,
+        1.0
+      ],
+      [
+        4.0,
+        1.5,
+        2.0
+      ]
+    ]
+  },
+  {
+    "name": "two_disconnected_centers",
+    "status": "PASS_known_IBSI_deviation",
+    "matrix": [
+      [
+        1.0,
+        0.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0,
+        2.0
+      ]
+    ],
+    "ibsi_valid_center_count": 0,
+    "implementation_center_count": 2,
+    "values": {
+      "Coarseness": 1000000.0,
+      "Contrast": 0.0,
+      "Busyness": 0.0,
+      "Complexity": 0.0,
+      "Strength": 0.0
+    }
+  },
+  {
+    "name": "singleton_slice",
+    "status": "PASS_known_eligibility_difference",
+    "eligible_slice_count": 1,
+    "pooled_center_count": 3,
+    "no_neighbor_count": 1,
+    "pooled_values": {
+      "Coarseness": 1.5,
+      "Contrast": 0.14814814814814817,
+      "Busyness": 0.24999999999999997,
+      "Complexity": 1.6666666666666667,
+      "Strength": 3.9999999999999996
+    }
+  },
+  {
+    "name": "nearzero_positive",
+    "status": "PASS",
+    "matrix": [
+      [
+        1.0,
+        1e-14,
+        1.0
+      ],
+      [
+        1.0,
+        1e-14,
+        2.0
+      ]
+    ],
+    "denominators": {
+      "Coarseness": 1e-14,
+      "Contrast": 2,
+      "Busyness": 1.0,
+      "Complexity": 2.0,
+      "Strength": 2e-14
+    },
+    "values": {
+      "Coarseness": 100000000000000.0,
+      "Contrast": 2.5e-15,
+      "Busyness": 1e-14,
+      "Complexity": 1e-14,
+      "Strength": 100000000000000.0
+    }
+  },
+  {
+    "name": "nonhomogeneous_zero_busyness",
+    "status": "PASS",
+    "matrix": [
+      [
+        2.0,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        1.0,
+        2.0
+      ]
+    ],
+    "denominators": {
+      "Coarseness": 1.0,
+      "Contrast": 2,
+      "Busyness": 0.0,
+      "Complexity": 3.0,
+      "Strength": 2.0
+    },
+    "values": {
+      "Coarseness": 1.0,
+      "Contrast": 0.14814814814814814,
+      "Busyness": 0.0,
+      "Complexity": 0.6666666666666666,
+      "Strength": 1.0
+    }
+  },
+  {
+    "name": "empty_matrix",
+    "status": "PASS",
+    "matrix": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "denominators": {
+      "Coarseness": 0.0,
+      "Contrast": 0,
+      "Busyness": 0.0,
+      "Complexity": 0.0,
+      "Strength": 0.0
+    },
+    "values": {
+      "Coarseness": 1000000.0,
+      "Contrast": 0.0,
+      "Busyness": 0.0,
+      "Complexity": 0.0,
+      "Strength": 0.0
+    }
+  },
+  {
+    "name": "empty_ROI_adapter",
+    "status": "PASS_rejected",
+    "exception_type": "ValueError",
+    "message": "min() arg is an empty sequence"
+  }
+]
+ALL 11 FIXTURES PASS
+Post hoc NGTDM: isolated_sensitivity
+Targeted counterfactual rows 240
+Post hoc NGTDM: extra_summaries
+Supplemental summaries complete

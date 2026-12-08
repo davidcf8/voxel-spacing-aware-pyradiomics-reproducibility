@@ -1,0 +1,8 @@
+{
+  "verification_statements": 102,
+  "isotropic_exact_comparisons": 40500,
+  "independent_feature_comparisons": 4125,
+  "independent_matrix_checks": 319,
+  "axis_max_error_fraction": 0.3333333333333332,
+  "R25_median_runtime_ratio": 11.522382075619232
+}

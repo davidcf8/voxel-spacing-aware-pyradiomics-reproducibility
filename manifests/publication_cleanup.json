@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-07",
+  "previous_candidate_version": "2.0.0-rc1",
+  "prepared_version": "2.0.0",
+  "prior_source_archive_sha256": "218b1c425397f762cb08c488ca2e1a699198ebaf2faeec36f78ad0726f0929ad",
+  "source_archive_sha256": "4e22beec018b9cee1f7ed59f54eb739cc1320f8d309b58321baf900c9c70e240",
+  "removed_files": [
+    "revision_validation/02_reference_tests/pytest_cache/CACHEDIR.TAG",
+    "revision_validation/02_reference_tests/pytest_cache/README.md",
+    "revision_validation/02_reference_tests/pytest_cache/.gitignore",
+    "revision_validation/02_reference_tests/pytest_cache/v/cache/nodeids",
+    "revision_validation/src/real_image_pipeline.py"
+  ],
+  "excluded_upstream_images": [
+    {
+      "file": "data/brain1_image.nrrd",
+      "bytes": 2023786,
+      "sha256": "fffdb111ee8b428ede7256707393c927a7d5be912f0604cf3c6f1bd5fc9644cf"
+    },
+    {
+      "file": "data/brain1_label.nrrd",
+      "bytes": 7517,
+      "sha256": "ae6d8e6b84f7e99d68c210ee2fa6aaaefa0b2df0a84f55efca4feebe2b216059"
+    },
+    {
+      "file": "data/brain2_image.nrrd",
+      "bytes": 1737246,
+      "sha256": "d35a1c6a3e1eb72bae97c5515472fbe057fb38ee8e1e199215d1c3c6f292332e"
+    },
+    {
+      "file": "data/brain2_label.nrrd",
+      "bytes": 6394,
+      "sha256": "15189c024936ecc337649b9a10c475117c7c40df0d53c22163f9a2023ed741a5"
+    },
+    {
+      "file": "data/breast1_image.nrrd",
+      "bytes": 78730,
+      "sha256": "0e8b668f3ce9b9aacff20dc3c216866f43069ff96b269fb45b76f5e205a431e2"
+    },
+    {
+      "file": "data/breast1_label.nrrd",
+      "bytes": 710,
+      "sha256": "07085bb0e36a956de5bd1c1c1b5f8bdf2ce80952125b13cbd352412c108c8950"
+    },
+    {
+      "file": "data/lung1_image.nrrd",
+      "bytes": 12548518,
+      "sha256": "379fa48bf34cfa961e6f5ec19c0c38757a30b9aa884212ef28dc29b5061c64ed"
+    },
+    {
+      "file": "data/lung1_label.nrrd",
+      "bytes": 24999,
+      "sha256": "e9d9a88054d7bc1d3034193ff907ce6b8c6ba28a7bc3a16f23728982d1b6b50a"
+    },
+    {
+      "file": "data/lung2_image.nrrd",
+      "bytes": 17817709,
+      "sha256": "aa2b94eec79127ed786798ac8dc3c013010e1692d5787bebfae1a1e9685a4651"
+    },
+    {
+      "file": "data/lung2_label.nrrd",
+      "bytes": 33427,
+      "sha256": "cef52738dc51aab69a48fe30639da956d2b911b1c2920439c091fab84727657a"
+    },
+    {
+      "file": "data/prostate_phantom_subvolume-label.nrrd",
+      "bytes": 3453,
+      "sha256": "6d6381cb6b227e996fed73b54239a177985681fd56a7c39a2e46e8d471727b22"
+    },
+    {
+      "file": "data/prostate_phantom_subvolume.nrrd",
+      "bytes": 88863,
+      "sha256": "4fb08fc0593a0e06d49bd8f7cb7cb6fc7ca68e9fc3cac0daa3ae26efa1516eba"
+    }
+  ],
+  "hidden_metadata_replacements": {
+    ".gitignore": "GITIGNORE.template",
+    ".zenodo.json": "ZENODO_METADATA.json"
+  },
+  "scientific_implementation_changed": false,
+  "scientific_result_values_changed": false
+}

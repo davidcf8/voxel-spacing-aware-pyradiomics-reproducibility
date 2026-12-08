@@ -1,0 +1,41 @@
+{
+  "title": "Voxel-Spacing-Aware PyRadiomics Reproducibility Repository",
+  "upload_type": "software",
+  "version": "2.0.0",
+  "description": "Revised scientific reproducibility release preserving the original spacing-aware implementation, with independent verification, digital phantom evaluation, archived numerical results and reproduction workflows. Prepared for manual publication; related DOI identifies the previous archived version.",
+  "creators": [
+    {
+      "name": "Corral Fontecha, David"
+    },
+    {
+      "name": "Miranda Bautista, Juan"
+    },
+    {
+      "name": "Menéndez Fernández-Miranda, Pablo"
+    },
+    {
+      "name": "Trapote Fernández, Andrea"
+    },
+    {
+      "name": "Lloret Iglesias, Lara"
+    },
+    {
+      "name": "Vega, José A."
+    }
+  ],
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "radiomics",
+    "PyRadiomics",
+    "voxel spacing",
+    "digital phantoms",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22813444",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    }
+  ]
+}

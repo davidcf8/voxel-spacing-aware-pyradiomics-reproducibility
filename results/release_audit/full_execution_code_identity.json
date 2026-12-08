@@ -1,0 +1,171 @@
+{
+  "scientific_files_checked": [
+    {
+      "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/src/analyze.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/src/diagnose.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/src/diagnose_additional_extremes.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/src/extra_summaries.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/src/isolated_sensitivity.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/07_statistics/ngtdm_extreme_value_audit/src/verify_fixtures.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/13_final_results_consolidation/analysis_scripts/bootstrap.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/13_final_results_consolidation/analysis_scripts/common.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/13_final_results_consolidation/analysis_scripts/delivery.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/13_final_results_consolidation/analysis_scripts/glszm_volume.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/13_final_results_consolidation/analysis_scripts/numerical_audit.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/13_final_results_consolidation/analysis_scripts/run_analyses.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/13_final_results_consolidation/analysis_scripts/stratification.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/13_final_results_consolidation/analysis_scripts/target_spacing.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/configs/execution_scope.json",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/configs/full.json",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/configs/full_freeze.json",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/configs/pilot.json",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/configs/pilot_draft.json",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/configs/requirements-lock.txt",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/configs/upstream_archive.json",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/benchmark.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/continuity_weighting.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/make_figures.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/mathematical_analysis.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/phantoms.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/profile_expansion.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/profile_methods.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/real_image_pipeline.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/rebuild_and_reproduce.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/reference_numpy.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/regression.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/run_tests.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/runtime.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/statistics_analysis.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/supplemental.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/supplemental_analysis.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/validate_benchmark.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/verify_reference.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/src/workflow.py",
+      "passed": true
+    },
+    {
+      "file": "revision_validation/tests/test_reference.py",
+      "passed": true
+    }
+  ],
+  "full_run_fingerprint": "eba3b431ae533bb1078a92fd6240aceebc33a77c1c9518dd7acf00657f587018",
+  "reconciled": true,
+  "only_subsequent_release_script_change": "Figure helper: optional measurement provenance label and exponential legend text; final helper executed separately on archived and newly generated results. No extraction/statistics/verification computation changed."
+}

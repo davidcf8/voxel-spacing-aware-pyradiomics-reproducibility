@@ -1,0 +1,29 @@
+{
+  "version": "3.1.1.dev111+g8ed579383.d20260712",
+  "platform": "macOS-14.6.1-arm64-arm-64bit",
+  "architecture": "arm64",
+  "python": "3.10.9 (main, Jan 11 2023, 09:18:18) [Clang 14.0.6 ]",
+  "modules": {
+    "radiomics": {
+      "path_relative_to_build": "radiomics/__init__.py",
+      "sha256": "821b1db816f57469675b1ad52c780d00919b19eee7938604967385a0510c49fc"
+    },
+    "_cmatrices": {
+      "path_relative_to_build": "radiomics/_cmatrices.cpython-310-darwin.so",
+      "sha256": "8d462c9809cc1f7e42f2a780097a684c0884540ebd3f0215b54dc4b88b20ef45"
+    },
+    "_cshape": {
+      "path_relative_to_build": "radiomics/_cshape.cpython-310-darwin.so",
+      "sha256": "3e0a82442d0dcf987a3eac7381dea83e6184fe94f6aec451b397bbb5d85420b6"
+    }
+  },
+  "dependencies": {
+    "numpy": "2.2.6",
+    "SimpleITK": "2.5.5",
+    "PyWavelets": "1.8.0",
+    "pykwalify": "1.8.0",
+    "pytest": "8.4.2",
+    "setuptools": "83.0.0"
+  },
+  "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.4)\nTarget: arm64-apple-darwin23.6.0\nThread model: posix\nInstalledDir: SYSTEM_COMPILER_LOCATION_REDACTED
+}

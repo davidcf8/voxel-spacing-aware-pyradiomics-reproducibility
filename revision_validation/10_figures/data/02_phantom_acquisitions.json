@@ -1,0 +1,83 @@
+[
+  {
+    "kind": "sphere",
+    "spacing_zyx": [
+      1,
+      1,
+      1
+    ],
+    "seed": 202
+  },
+  {
+    "kind": "sphere",
+    "spacing_zyx": [
+      3,
+      1,
+      1
+    ],
+    "seed": 202
+  },
+  {
+    "kind": "sphere",
+    "spacing_zyx": [
+      7,
+      1,
+      1
+    ],
+    "seed": 202
+  },
+  {
+    "kind": "oriented_sinusoid",
+    "spacing_zyx": [
+      1,
+      1,
+      1
+    ],
+    "seed": 202
+  },
+  {
+    "kind": "oriented_sinusoid",
+    "spacing_zyx": [
+      3,
+      1,
+      1
+    ],
+    "seed": 202
+  },
+  {
+    "kind": "oriented_sinusoid",
+    "spacing_zyx": [
+      7,
+      1,
+      1
+    ],
+    "seed": 202
+  },
+  {
+    "kind": "necrotic_core",
+    "spacing_zyx": [
+      1,
+      1,
+      1
+    ],
+    "seed": 202
+  },
+  {
+    "kind": "necrotic_core",
+    "spacing_zyx": [
+      3,
+      1,
+      1
+    ],
+    "seed": 202
+  },
+  {
+    "kind": "necrotic_core",
+    "spacing_zyx": [
+      7,
+      1,
+      1
+    ],
+    "seed": 202
+  }
+]

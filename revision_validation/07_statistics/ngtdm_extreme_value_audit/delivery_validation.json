@@ -1,0 +1,16 @@
+{
+  "required_outputs": true,
+  "summary_le_150_words": true,
+  "feature_contributions_sum_100": true,
+  "175500_existing_finite_values": true,
+  "normalization_identity": true,
+  "all_extreme_nae_cases_diagnosed": true,
+  "all_65_primary_means_and_RMSE_reconciled": true,
+  "same_394_cases_all_13_methods": true,
+  "same_349_matched_cases_all_13_methods": true,
+  "11_fixtures_pass": true,
+  "43_original_source_and_table_hashes_unchanged": true,
+  "66020_reproductions_pass": true,
+  "17_roundoff_coarseness_observations": true,
+  "no_unexpected_duplicate_diagnostics": true
+}

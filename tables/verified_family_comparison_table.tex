@@ -1,0 +1,32 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Verified primary comparator means (NAE) and NGTDM medians. Each applicable feature has 30 objects and 14 nonreference geometries, common bins of width 25. Family sizes are 24, 16, 14, 16 and 5 features, respectively. All conventional interpolators target 1 mm. Missing cells indicate methods not evaluated for that family. Physical-volume GLSZM uses its own dimensional definition and numerically identical 1-mm$^3$ reference. Slice-wise 2D and pooled 2.5D NGTDM means are dominated by finite Coarseness fallbacks; they do not measure ordinary physical texture instability. Weight variants were prespecified, not optimized.}
+\label{tab:fvfinal-all-comparators}
+\begin{tabular}{p{0.27\linewidth}rrrrrr}
+\toprule
+Method & GLCM & GLRLM & GLDM & GLSZM & NGTDM & NGTDM med. \\
+\midrule
+Native & 0.719 & 1.356 & 1.537 & 1.226 & 2.562 & 0.600 \\
+Spacing-aware & 0.523 & 1.523 & 1.521 & 2.833 & 2.744 & 0.611 \\
+NN (1 mm) & 0.405 & 0.793 & 0.657 & 1.005 & 0.464 & 0.181 \\
+Linear (1 mm) & 0.558 & 0.950 & 0.685 & 0.915 & 0.499 & 0.253 \\
+B-spline (1 mm) & 0.482 & 0.867 & 0.659 & 0.853 & 0.510 & 0.259 \\
+Slice-wise 2D & 0.762 & 1.757 & 3.420 & 1.511 & $2.62\times10^{6}$ & 1.686 \\
+Pooled 2.5D & 0.598 & 1.725 & 3.524 & 1.898 & $4.05\times10^{5}$ & 0.641 \\
+Euclidean merge & 0.600 & 8.901 & --- & --- & --- & --- \\
+Manhattan merge & 0.686 & 11.688 & --- & --- & --- & --- \\
+Infinity merge & 0.545 & 7.820 & --- & --- & --- & --- \\
+Unweighted merge & 0.705 & 5.567 & --- & --- & --- & --- \\
+Analytical FV GLSZM & --- & --- & --- & 2.833 & --- & --- \\
+Physical-volume GLSZM & --- & --- & --- & 3.914 & --- & --- \\
+Weight p=0 & 0.719 & --- & --- & --- & 2.562 & 0.600 \\
+Weight p=0.5 & 0.609 & --- & --- & --- & 2.632 & 0.612 \\
+Weight p=1 & 0.523 & --- & --- & --- & 2.744 & 0.611 \\
+Weight p=2 & 0.484 & --- & --- & --- & 2.963 & 0.610 \\
+Weight p=4 & 0.521 & --- & --- & --- & 3.967 & 0.625 \\
+Exponential weight & 0.506 & --- & --- & --- & 2.991 & 0.612 \\
+\bottomrule
+\end{tabular}
+\end{table}

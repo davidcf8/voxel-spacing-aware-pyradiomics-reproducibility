@@ -1,0 +1,42 @@
+build_A
+backend_A
+build_B
+backend_B
+Fetching official regression fixture brain1_image.nrrd
+Fetching official regression fixture brain1_label.nrrd
+Fetching official regression fixture brain1_label_2D.nrrd
+Fetching official regression fixture brain2_image.nrrd
+Fetching official regression fixture brain2_label.nrrd
+Fetching official regression fixture brain2_label_2D.nrrd
+Fetching official regression fixture breast1_image.nrrd
+Fetching official regression fixture breast1_label.nrrd
+Fetching official regression fixture breast1_label_2D.nrrd
+Fetching official regression fixture lung1_image.nrrd
+Fetching official regression fixture lung1_label.nrrd
+Fetching official regression fixture lung1_label_2D.nrrd
+Fetching official regression fixture lung2_image.nrrd
+Fetching official regression fixture lung2_label.nrrd
+Fetching official regression fixture lung2_label_2D.nrrd
+Fetching official regression fixture test_wavelet_64x64x64_image.nrrd
+Fetching official regression fixture test_wavelet_64x64x64_label.nrrd
+Fetching official regression fixture test_wavelet_37x37x37_image.nrrd
+Fetching official regression fixture test_wavelet_37x37x37_label.nrrd
+fresh_default_isotropic_compatibility
+regression_A
+regression_B
+verify_reference
+mathematical_analysis
+supplemental_analysis
+run_tests
+NGTDM_independent_fixtures
+software_comparison
+Traceback (most recent call last):
+  File "RELEASE_ROOT/scripts/release.py", line 157, in <module>
+    if __name__=='__main__':main()
+  File "RELEASE_ROOT/scripts/release.py", line 151, in main
+    elif a.level=='software':software(run,base)
+  File "RELEASE_ROOT/scripts/release.py", line 120, in software
+    command(run,[sys.executable,ROOT/'scripts/compare_software.py',base],'software_comparison')
+  File "RELEASE_ROOT/scripts/release.py", line 24, in command
+    if code:raise RuntimeError(f'{label} failed ({code}); see {log}')
+RuntimeError: software_comparison failed (1); see RELEASE_ROOT/.runs/software/logs/software_comparison.log

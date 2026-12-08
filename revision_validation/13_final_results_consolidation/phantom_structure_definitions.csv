@@ -1,0 +1,11 @@
+kind,texture_structure,generation_definition
+sphere,homogeneous latent intensity,spherical mask; boundary partial-volume and replicate noise
+ellipsoid,homogeneous latent intensity,ellipsoidal mask; boundary partial-volume and replicate noise
+heterogeneous_sphere,correlated stochastic + directional sinusoid,Gaussian-filtered random field plus x-axis sinusoid
+multiscale_sinusoid,explicit directional multiscale periodic,"sum of oriented and y+z, z sinusoids"
+oriented_sinusoid,explicit directional periodic,sinusoid along cos(theta)*x+sin(theta)*z
+gaussian_field,isotropically filtered stochastic,Gaussian-smoothed random field; one finite realization
+multiscale_stochastic,isotropically filtered multiscale stochastic,two smoothing scales of common random field
+heterogeneous_core,correlated stochastic + central intensity offset,central half-radius core offset
+necrotic_core,correlated stochastic + low-intensity core,synthetic low-intensity central region; no biological inference
+irregular_lesion,correlated stochastic + direction-dependent irregular mask,angular and axial shape modulation; no biological inference

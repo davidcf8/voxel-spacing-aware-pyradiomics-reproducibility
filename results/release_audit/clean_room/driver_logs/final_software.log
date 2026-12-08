@@ -1,0 +1,14 @@
+build_A
+backend_A
+build_B
+backend_B
+fresh_default_isotropic_compatibility
+regression_A
+regression_B
+verify_reference
+mathematical_analysis
+supplemental_analysis
+run_tests
+NGTDM_independent_fixtures
+software_comparison
+PASS: software outputs: RELEASE_ROOT/.runs/software-final

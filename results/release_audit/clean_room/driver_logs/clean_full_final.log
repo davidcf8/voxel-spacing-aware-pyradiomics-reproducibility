@@ -1,0 +1,46 @@
+build_A
+backend_A
+build_B
+backend_B
+Fetching official regression fixture brain1_image.nrrd
+Fetching official regression fixture brain1_label.nrrd
+Fetching official regression fixture brain1_label_2D.nrrd
+Fetching official regression fixture brain2_image.nrrd
+Fetching official regression fixture brain2_label.nrrd
+Fetching official regression fixture brain2_label_2D.nrrd
+Fetching official regression fixture breast1_image.nrrd
+Fetching official regression fixture breast1_label.nrrd
+Fetching official regression fixture breast1_label_2D.nrrd
+Fetching official regression fixture lung1_image.nrrd
+Fetching official regression fixture lung1_label.nrrd
+Fetching official regression fixture lung1_label_2D.nrrd
+Fetching official regression fixture lung2_image.nrrd
+Fetching official regression fixture lung2_label.nrrd
+Fetching official regression fixture lung2_label_2D.nrrd
+Fetching official regression fixture test_wavelet_64x64x64_image.nrrd
+Fetching official regression fixture test_wavelet_64x64x64_label.nrrd
+Fetching official regression fixture test_wavelet_37x37x37_image.nrrd
+Fetching official regression fixture test_wavelet_37x37x37_label.nrrd
+regression_A
+regression_B
+verify_reference
+mathematical_analysis
+benchmark_pilot
+benchmark_full
+continuity_weighting
+supplemental
+profile_methods
+profile_expansion
+statistics_analysis
+supplemental_analysis
+validate_benchmark
+run_tests
+make_figures
+posthoc_NGTDM_audit
+consolidation_common
+consolidation_bootstrap
+consolidation_run_analyses
+consolidation_numerical_audit
+consolidation_delivery
+complete_reproduction_comparison
+PASS: full outputs: RELEASE_ROOT/.runs/full-final

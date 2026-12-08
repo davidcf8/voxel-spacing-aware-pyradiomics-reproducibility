@@ -1,0 +1,7 @@
+COMMAND: RELEASE_ROOT/.runs/full/revision_validation/13_final_results_consolidation/analysis_scripts/numerical_audit.py
+Traceback (most recent call last):
+  File "RELEASE_ROOT/.runs/full/revision_validation/13_final_results_consolidation/analysis_scripts/numerical_audit.py", line 52, in <module>
+    if __name__=='__main__':log('COMMAND: '+' '.join(sys.argv));run(ingest())
+  File "RELEASE_ROOT/.runs/full/revision_validation/13_final_results_consolidation/analysis_scripts/numerical_audit.py", line 8, in run
+    p=source(f'01_reproduction/regression_{name}.xml');root=ET.parse(p).getroot();suites=list(root.iter('testsuite'));n=sum(int(s.attrib.get('tests',0)) for s in suites);fail=sum(int(s.attrib.get('failures',0))+int(s.attrib.get('errors',0)) for s in suites);skip=sum(int(s.attrib.get('skipped',0)) for s in suites);assert (n,fail,skip)==(3563,0,0)
+AssertionError

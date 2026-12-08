@@ -1,0 +1,7 @@
+{
+  "scenario": "A",
+  "python": "LOCAL_WORKSPACE/work/release_v2/clean_env/bin/python",
+  "radiomics": "LOCAL_WORKSPACE/work/release_cleanup/isolated/.runs/publication-software-final/revision_validation/01_reproduction/archive_copy/.repro_build/pyradiomics_upstream_original/radiomics/__init__.py",
+  "cmatrices": "LOCAL_WORKSPACE/work/release_cleanup/isolated/.runs/publication-software-final/revision_validation/01_reproduction/archive_copy/.repro_build/pyradiomics_upstream_original/radiomics/_cmatrices.cpython-310-darwin.so",
+  "settings": "upstream test defaults; spacing-aware disabled"
+}

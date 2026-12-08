@@ -1,0 +1,16 @@
+{
+  "files": 4642,
+  "bytes": 261608897,
+  "issues": [],
+  "broken_links": [],
+  "syntax_checked": {
+    "python": 74,
+    "json": 3864,
+    "jsonl": 10,
+    "xml": 24
+  },
+  "unchanged_scientific_files": 464,
+  "changed_scientific_files": [],
+  "source_catalog_hash_mismatches": [],
+  "scope_note": "Inspection before adding this report and regenerating the integrity manifest. Final package counts and sizes are recorded in the external archive attestation."
+}

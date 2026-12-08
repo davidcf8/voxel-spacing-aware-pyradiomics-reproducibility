@@ -1,0 +1,3 @@
+LOCAL_WORKSPACE/work/release_cleanup/isolated/scripts/reproduce_subset.py:21: UserWarning: You are merging on int and float columns where the float values are not equal to their int representation.
+  r=pd.concat(reference);keys=['object','sz','sy','sx','bin_width','discretization','method','feature'];m=d.merge(r[keys+['value']],on=keys,validate='one_to_one',suffixes=('_new','_archived'));assert len(m)==len(d)
+Subset: 5346 values; 5346 within rtol=1e-8, atol=1e-10

@@ -1,0 +1,13 @@
+
+
+## Auditoría dirigida de extremos NGTDM — 2026-12-02
+
+- Entrega nueva en `07_statistics/ngtdm_extreme_value_audit/`; nueve archivos solicitados, datos y exclusiones auditables, scripts, logs y paquete ZIP. No se reescribió el manuscrito; resumen específico de 128 palabras.
+- Reutilizados 175500 valores NGTDM existentes. Reconstrucción dirigida NGTDM: 66020/66020 valores coinciden y once fixtures pasan. No se repitió el benchmark completo ni se modificó la implementación.
+- Common/25: Coarseness explica 99,999914% del error agregado slice2d y 99,999743% del pooled25d. Fallback 10^6 en 25/420 y 1/420 observaciones, respectivamente. IQR de referencia 0,0011748677615949, no nulo; ninguna referencia nativa cero/casi cero.
+- Filtro común de degeneración: 26/420 adquisiciones excluidas para TODOS los métodos; 394 conservadas. Medias NAE familiares 2D/2.5D bajan de 2621961/405317 a 14,8953/3,10097. Exclusiones y motivos exportados, original íntegro.
+- Referencias emparejadas: cuatro objetos con referencia 2D degenerada; sensibilidad común conserva 349 adquisiciones. En las mismas 349, media 2D 15,07548 → 9,644362 al emparejar dimensión y conservar escala.
+- Discrepancia real de elegibilidad IBSI: 16 centros aislados 2D en cuatro geometrías (96 al repetir seis discretizaciones), contados por C; contrafactual localizado exportado. No se declara conformidad IBSI completa.
+- Common/50: 17 observaciones ponderadas con denominador Coarseness positivo ≤10^-12, máximo 1,9580867945089113×10^13 por redondeo, incluyendo aware_original. Hallazgo conservado y separado del fallback exacto.
+- Conclusión: informar por característica, con mediana/IQR, MAE/RMSE y degeneración; conservar agregados originales identificados en suplemento. Nearest mantiene ventaja principal; no se sostiene superioridad NGTDM agregada de aware_original frente a native.
+- Verificación final: catorce controles de entrega pasan; hashes de 43 fuentes/tablas originales sin cambios. Errores iniciales de instrumental archivados. No se corrigió el código original.

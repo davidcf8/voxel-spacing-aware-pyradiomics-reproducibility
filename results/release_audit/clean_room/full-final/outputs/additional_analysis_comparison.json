@@ -1,0 +1,326 @@
+{
+  "scope": "Existing non-timing verification, mathematical, weighting, continuity and post hoc NGTDM tables",
+  "rtol": 1e-08,
+  "atol": 1e-10,
+  "seconds": 1.921889833000023,
+  "checks": [
+    {
+      "file": "01_reproduction/nearest_equivalence_features.csv",
+      "archived_rows": 600,
+      "new_rows": 600,
+      "ignored_columns": [],
+      "new_sha256": "568c5ea5f77e2e5ada8b2beccedc90d2ce079e2b10c57a0f60161e086aeef08a",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "01_reproduction/physical_benchmark_integer_nn_equivalence.csv",
+      "archived_rows": 33120,
+      "new_rows": 33120,
+      "ignored_columns": [],
+      "new_sha256": "9b3d921bd8b81a6746f63dc21280215003c47aabfd121b67e39c63a4bd371df9",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "02_reference_tests/feature_verification.csv",
+      "archived_rows": 4125,
+      "new_rows": 4125,
+      "ignored_columns": [],
+      "new_sha256": "061aef46da5555f6cfd11787c8e5da08f6fd33a10de4b2c71be33a30b4fc1f35",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "02_reference_tests/matrix_verification.csv",
+      "archived_rows": 319,
+      "new_rows": 319,
+      "ignored_columns": [],
+      "new_sha256": "7fef9483f431a1a9a64a287f14c0d57f7ee1e84f553aaf054668e7a3a9b3f389",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "02_reference_tests/vectorized_weight_verification.csv",
+      "archived_rows": 660,
+      "new_rows": 660,
+      "ignored_columns": [],
+      "new_sha256": "905283058b59f76df321d2c79e5c583deb2e7b75ce3e28a7cb6a9d67e595cc2a",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "03_mathematical_analysis/full_benchmark_glszm_equivalence.csv",
+      "archived_rows": 43200,
+      "new_rows": 43200,
+      "ignored_columns": [],
+      "new_sha256": "0ec7d1bd9b475bcf5d5bb4f5daaf6747c0b0f5ecf7ae98faafcde5755aca12f3",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "03_mathematical_analysis/gldm_parent_dependence.csv",
+      "archived_rows": 60,
+      "new_rows": 60,
+      "ignored_columns": [],
+      "new_sha256": "65d47d61ffcd78e551d3c8e380180e406e2586175efad07fea774325699066fd",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "03_mathematical_analysis/glrlm_directional_runs.csv",
+      "archived_rows": 440,
+      "new_rows": 440,
+      "ignored_columns": [],
+      "new_sha256": "f13183a736785bbc0e09d955b47867edb50c7331e59369833370539616d72c55",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "03_mathematical_analysis/glszm_analytical_verification.csv",
+      "archived_rows": 1840,
+      "new_rows": 1840,
+      "ignored_columns": [],
+      "new_sha256": "0beabfb5bc3d314d544fdb05b2f8953fec80ff0ed3d19d88c2cd719538701e25",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "03_mathematical_analysis/physical_volume_verification.csv",
+      "archived_rows": 1056,
+      "new_rows": 1056,
+      "ignored_columns": [],
+      "new_sha256": "897fb39551898964a68e767540da6fc3aaa07c9524e7de809de47e3a587bdef8",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "05_weighting_analysis/directional_weights.csv",
+      "archived_rows": 3348,
+      "new_rows": 3348,
+      "ignored_columns": [],
+      "new_sha256": "e8df59051c1459cca7600f90eff12481f98f6570cd96ffda6a30b7d2a8a4d869",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "05_weighting_analysis/empirical_weight_summary.csv",
+      "archived_rows": 12,
+      "new_rows": 12,
+      "ignored_columns": [],
+      "new_sha256": "8a6398dd2a9ed81c538bf0a3201018572ea0f243b3e30468c75e2ed81c855956",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "05_weighting_analysis/invariance.csv",
+      "archived_rows": 4466,
+      "new_rows": 4466,
+      "ignored_columns": [],
+      "new_sha256": "7681f4c778aee7de268b305ddcfe2ba43b9b80941ba354112c6ff2601c4846ed",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "06_continuity/boundary_jumps.csv",
+      "archived_rows": 11368,
+      "new_rows": 11368,
+      "ignored_columns": [],
+      "new_sha256": "b1e9e2109b30f4e43c1b80137062ae7e75a2787723b27b964d35bbb9b3292e67",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "06_continuity/continuity_features.csv",
+      "archived_rows": 70168,
+      "new_rows": 70168,
+      "ignored_columns": [
+        "process_high_water_bytes",
+        "seconds"
+      ],
+      "new_sha256": "71e2ce7ee8398646d731a02d3cb834a29400714958aa2088f2c2e6a6a9e87d63",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/acquisition_diagnostics.csv",
+      "archived_rows": 2700,
+      "new_rows": 2700,
+      "ignored_columns": [],
+      "new_sha256": "b14683d30e3635da213f8dd8d104ace754b2d3e3e9fa28c485678b35f29af68f",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/additional_extreme_diagnostics.csv",
+      "archived_rows": 3020,
+      "new_rows": 3020,
+      "ignored_columns": [],
+      "new_sha256": "874048671599ec55334a6b067ef88ec5c510230b14e09bbd53da8a002d0a6a14",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/all_discretizations_family_sensitivity.csv",
+      "archived_rows": 78,
+      "new_rows": 78,
+      "ignored_columns": [],
+      "new_sha256": "0539d4c5bff9a036c345f6596f70d755800e85b46f95ab519585df176c3fa623",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/degenerate_case_summary.csv",
+      "archived_rows": 65,
+      "new_rows": 65,
+      "ignored_columns": [],
+      "new_sha256": "bf835a4a60d402f31964940a3c4ee621c677f34329344d9aa0a5480fe7153eda",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/degenerate_observations_primary.csv",
+      "archived_rows": 125,
+      "new_rows": 125,
+      "ignored_columns": [],
+      "new_sha256": "f6aa7a7586f509a3a9e20ce7f915efd1801e397e42629c412e1e8b2e99ce7db4",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/diagnostic_reproduction_checks.csv",
+      "archived_rows": 66020,
+      "new_rows": 66020,
+      "ignored_columns": [],
+      "new_sha256": "940a6bbac391612715bfbff0f1bf0984f7a3dcf2ad2189bd67025ccd52bf5c25",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/extreme_observations.csv",
+      "archived_rows": 1810,
+      "new_rows": 1810,
+      "ignored_columns": [],
+      "new_sha256": "30321d4e66a4762fa4e786c21cf897b3fe08e4c6d9590f6f1d6642bc2b848599",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/feature_level_error_summary.csv",
+      "archived_rows": 390,
+      "new_rows": 390,
+      "ignored_columns": [],
+      "new_sha256": "48ef61f1d14b987df8a1df55f82006c782e5c38f51bcb3ad8e9732314701e379",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/matched_dimensionality_comparison.csv",
+      "archived_rows": 234,
+      "new_rows": 234,
+      "ignored_columns": [],
+      "new_sha256": "6479c12f9f6ba4dd6c62a15646e25a4e63ca63a3494ab18d7412517ecb7a131f",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/matched_observation_errors_primary.csv",
+      "archived_rows": 27300,
+      "new_rows": 27300,
+      "ignored_columns": [],
+      "new_sha256": "c4c0cb2844dfc491ad4425c3472aac68e3f0e719317016f6ff72dfb323c79165",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/matched_reference_excluded_objects.csv",
+      "archived_rows": 4,
+      "new_rows": 4,
+      "ignored_columns": [],
+      "new_sha256": "fa255827742324994d1aa6b0bfbbc52a9cc393f8f8c2a313b8fe4f280efcc532",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/matrix_diagnostics.csv",
+      "archived_rows": 66020,
+      "new_rows": 66020,
+      "ignored_columns": [],
+      "new_sha256": "dfee7cbfaceb88fe53982fb3578906e52843d7b56aba148eb58ec3534a04bcb7",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/ngtdm_existing_observations.csv",
+      "archived_rows": 175500,
+      "new_rows": 175500,
+      "ignored_columns": [],
+      "new_sha256": "1276674458572eb98b42ca6f4ea6686a4654f83169d2899073bd7054d76b2228",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/normalization_audit.csv",
+      "archived_rows": 30,
+      "new_rows": 30,
+      "ignored_columns": [],
+      "new_sha256": "401bc8b8a58e65382b3045798dd142ac2b3d339dfa5409805f76be92f0cca703",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/object_balanced_sensitivity.csv",
+      "archived_rows": 234,
+      "new_rows": 234,
+      "ignored_columns": [],
+      "new_sha256": "da75834d81a3da029a0506f087d1eb121ce0286612ac21a05b7d9fd71785c139",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/paired_exclusions_matched.csv",
+      "archived_rows": 71,
+      "new_rows": 71,
+      "ignored_columns": [],
+      "new_sha256": "236df1e9d11952978d79efa5a38e038937a15b0e897ca5065bd0353d3106bcb1",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/paired_exclusions_primary.csv",
+      "archived_rows": 26,
+      "new_rows": 26,
+      "ignored_columns": [],
+      "new_sha256": "76959c5180e45384526ede28ac39cfed136bb7751c3bf5f0cbffd227947a2571",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/sensitivity_analysis.csv",
+      "archived_rows": 1404,
+      "new_rows": 1404,
+      "ignored_columns": [],
+      "new_sha256": "f50a8f6bc18e376805dd75c53eabe98189756ef73bd8baf97793a048ed7e081a",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/slice_diagnostics.csv",
+      "archived_rows": 34200,
+      "new_rows": 34200,
+      "ignored_columns": [],
+      "new_sha256": "0a1d0fff28778c3442c62283f33783c860ebc6ec9a54803b73b408964a6e5056",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    },
+    {
+      "file": "07_statistics/ngtdm_extreme_value_audit/valid_neighbor_counterfactual.csv",
+      "archived_rows": 240,
+      "new_rows": 240,
+      "ignored_columns": [],
+      "new_sha256": "61490c7cb8ac12c072b187b1390ea07ad0ddc40133e27a3c6e9b86b03b0bcd6b",
+      "passed": true,
+      "maximum_absolute_numeric_difference": 0.0
+    }
+  ]
+}

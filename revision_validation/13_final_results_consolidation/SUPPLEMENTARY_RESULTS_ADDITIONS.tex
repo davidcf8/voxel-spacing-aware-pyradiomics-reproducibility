@@ -1,0 +1,230 @@
+\subsection{Paired uncertainty of feature-level reference error}
+In the primary analysis (30 objects, 14 nonreference geometries, common bins of width 25), the original spacing-aware implementation reduced mean error in 41 of 75 features, increased it in 23 and was numerically equivalent in 11. The archived 1000-resample paired object bootstrap was reproduced; its raw-error confidence limits were converted to normalized absolute error (NAE) using the same feature scales. Across all features, 28 pointwise intervals were below zero, 20 above zero and 27 included zero. No multiplicity-adjusted inference is claimed.
+
+For GLCM, 22 of 24 mean errors decreased, but only 17 pointwise intervals lay below zero; none lay above and seven included zero (Tables~\ref{tab:fvfinal-bootstrap-glcm} and~\ref{tab:fvfinal-bootstrap-family}). InverseVariance and JointEnergy had increased means with intervals including zero. Contrast, DifferenceAverage, Idm, Idmn and Id accounted for 64.17\% of the summed negative feature effects, indicating concentration of the largest gains rather than uniform improvement.
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Primary paired GLCM results: 30 objects (10 classes, three realizations each), 14 nonreference geometries per object, common bins of width 25. NAE denotes absolute error divided by the IQR of 30 native 3D isotropic 1-mm references. $\Delta$ is aware minus native mean NAE; I/W/E denotes improved/worsened/equivalent under the original raw-error tolerance. Percent change is omitted if native error is numerically negligible. Pointwise percentile confidence intervals (CI) use 1000 object-level paired bootstrap resamples; they are not multiplicity adjusted.}
+\label{tab:fvfinal-bootstrap-glcm}
+\begin{tabular}{p{0.25\linewidth}rrrrrl}
+\toprule
+Feature & Native & Aware & $\Delta$ & Change (\%) & 95\% CI & I/W/E \\
+\midrule
+Autocorrelation & 0.597 & 0.566 & -0.030 & -5.1 & [-0.045, -0.018] & I \\
+Cluster Prominence & 0.257 & 0.216 & -0.042 & -16.2 & [-0.060, -0.025] & I \\
+Cluster Shade & 0.534 & 0.496 & -0.038 & -7.1 & [-0.118, 0.020] & I \\
+Cluster Tendency & 0.190 & 0.159 & -0.031 & -16.2 & [-0.043, -0.019] & I \\
+Contrast & 1.858 & 1.075 & -0.782 & -42.1 & [-1.007, -0.600] & I \\
+Correlation & 0.403 & 0.263 & -0.140 & -34.8 & [-0.179, -0.099] & I \\
+Difference Average & 1.843 & 1.128 & -0.715 & -38.8 & [-0.882, -0.558] & I \\
+Difference Entropy & 1.131 & 0.778 & -0.353 & -31.2 & [-0.470, -0.221] & I \\
+Difference Variance & 1.248 & 0.775 & -0.473 & -37.9 & [-0.613, -0.347] & I \\
+Id & 1.450 & 0.963 & -0.487 & -33.6 & [-0.633, -0.347] & I \\
+Idm & 1.584 & 1.018 & -0.567 & -35.8 & [-0.712, -0.418] & I \\
+Idmn & 1.243 & 0.741 & -0.502 & -40.4 & [-0.591, -0.427] & I \\
+Idn & 1.023 & 0.635 & -0.388 & -37.9 & [-0.456, -0.327] & I \\
+Imc1 & 0.391 & 0.344 & -0.047 & -12.0 & [-0.092, -0.006] & I \\
+Imc2 & 0.328 & 0.273 & -0.055 & -16.8 & [-0.087, -0.022] & I \\
+Inverse Variance & 0.745 & 0.791 & 0.046 & 6.2 & [-0.030, 0.113] & W \\
+Joint Average & 0.410 & 0.408 & -0.003 & -0.6 & [-0.014, 0.008] & I \\
+Joint Energy & 0.285 & 0.285 & $4.24\times10^{-4}$ & 0.1 & [-0.009, 0.010] & W \\
+Joint Entropy & 0.180 & 0.178 & -0.002 & -1.0 & [-0.013, 0.009] & I \\
+MCC & 0.392 & 0.317 & -0.075 & -19.1 & [-0.116, -0.032] & I \\
+Maximum Probability & 0.440 & 0.440 & $-5.90\times10^{-5}$ & -0.0 & [-0.023, 0.027] & I \\
+Sum Average & 0.410 & 0.408 & -0.003 & -0.6 & [-0.014, 0.008] & I \\
+Sum Entropy & 0.173 & 0.150 & -0.023 & -13.4 & [-0.032, -0.013] & I \\
+Sum Squares & 0.138 & 0.135 & -0.003 & -2.0 & [-0.006, $-4.35\times10^{-5}$] & I \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Primary feature classifications and pointwise uncertainty by family. Each feature uses 30 paired objects and 14 acquisition geometries per object; 1000 bootstrap resamples preserve the object clusters. I/W/E refers to the original numerical tolerance, not statistical significance. These are counts of feature intervals, not a family-level confidence interval.}
+\label{tab:fvfinal-bootstrap-family}
+\begin{tabular}{lrrrrr}
+\toprule
+Family & Features & I/W/E & CI below 0 & CI above 0 & CI includes 0 \\
+\midrule
+GLCM & 24 & 22/2/0 & 17 & 0 & 7 \\
+GLDM & 14 & 9/2/3 & 5 & 2 & 7 \\
+GLRLM & 16 & 6/10/0 & 4 & 9 & 3 \\
+GLSZM & 16 & 1/7/8 & 1 & 7 & 8 \\
+NGTDM & 5 & 3/2/0 & 1 & 2 & 2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Target-spacing and lattice sensitivity}
+The 33,120 equivalent GLRLM/GLDM/GLSZM comparisons involved 30 objects, four aligned integer-ratio geometries with $h=1$ mm, six discretizations and 46 features. They do not establish equivalence for arbitrary target spacings. In the primary $h=1$ subset (210 acquisitions), GLCM mean NAE decreased from 0.715426 natively to 0.479127 with spacing awareness. Infinity matrix merging reached 0.405773, illustrating that comparator rankings depend on the acquisition subset.
+
+A separate archived sensitivity evaluated three additional objects at $(5,0.9,0.7)$ mm with all three interpolators targeting either 1 mm or $h=0.7$ mm (Table~\ref{tab:fvfinal-matched-target}). GLCM mean NAE increased from 0.674826 to 1.069199 for nearest neighbor (NN), from 0.869850 to 1.285904 for linear and from 0.607801 to 1.047266 for B-spline interpolation. Spacing-aware GLCM was 0.574774, versus 1.031440 natively. B-spline at $h$ nevertheless retained lower errors than the original method for GLRLM, GLDM and NGTDM. These are conditional comparisons from one realization per class, not an estimate of target-spacing effects across the primary population.
+
+Nominal target matching did not match represented support: finite-volume repetition produced $(42,36,46)$ subcells, whereas resampling to $h$ produced $(43,46,46)$ voxels. Mask interpolation, alignment, rounding and discretization remained potential contributors. Resampled ROI voxel counts were not archived. Thus the available results cannot isolate a causal contribution of target spacing alone.
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Post hoc recovery of the archived target-spacing sensitivity: three objects (oriented sinusoid, Gaussian field and necrotic core; one realization each, seed 4517), one acquisition at $(5,0.9,0.7)$ mm, no added noise, object ROI, common bins of width 25. Entries are mean NAE, using each object\textquotesingle s native 1-mm reference and the full primary reference-population scales. All three interpolators were evaluated at 1 mm and $h=0.7$ mm; masks used nearest-neighbor interpolation. Matrix-merging options exist only for GLCM/GLRLM. Nominal target matching does not align the rounded finite-volume lattice with the resampled lattice.}
+\label{tab:fvfinal-matched-target}
+\begin{tabular}{p{0.32\linewidth}rrrrr}
+\toprule
+Strategy & GLCM & GLRLM & GLDM & GLSZM & NGTDM \\
+\midrule
+Native & 1.031 & 0.995 & 1.154 & 0.721 & 0.949 \\
+Spacing-aware & 0.575 & 2.517 & 2.199 & 5.413 & 1.299 \\
+NN (1 mm) & 0.675 & 1.259 & 1.122 & 1.449 & 0.410 \\
+Linear (1 mm) & 0.870 & 1.195 & 1.164 & 1.206 & 0.568 \\
+B-spline (1 mm) & 0.608 & 0.802 & 0.974 & 0.932 & 0.472 \\
+NN (h=0.7 mm) & 1.069 & 3.291 & 2.886 & 9.706 & 1.577 \\
+Linear (h=0.7 mm) & 1.286 & 2.868 & 2.315 & 8.366 & 1.351 \\
+B-spline (h=0.7 mm) & 1.047 & 2.260 & 2.042 & 6.464 & 0.963 \\
+Euclidean merge & 1.147 & 11.545 & --- & --- & --- \\
+Manhattan merge & 1.235 & 13.486 & --- & --- & --- \\
+Infinity merge & 1.098 & 11.370 & --- & --- & --- \\
+Unweighted merge & 1.026 & 3.073 & --- & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Exploratory physical-volume GLSZM}
+The analytical finite-volume transformation agreed in 1840 small-scale and 43,200 benchmark comparisons; the distinct physical-volume transformation passed 1056 checks. These validations establish the transformations, not improved reference agreement. In the primary analysis, mean NAE was 1.225660 for native GLSZM, 2.832896 for both original and analytical finite-volume GLSZM, and 3.913886 for the physical-volume definition (Table~\ref{tab:fvfinal-physical-volume}). The physical-volume median was lower than the finite-volume median (0.660658 versus 0.732963), despite its higher mean.
+
+Eight features were invariant. Four volume-squared features had lower standardized errors than finite-volume GLSZM, while three inverse-volume-squared features and ZonePercentage had higher errors. Physical-volume results use their own isotropic reference, which is numerically equal to the conventional reference at a voxel volume of 1 mm$^3$; this equality does not imply dimensional equivalence at other volumes. Algebraic scaling of the archived fixed-array continuity series removes repeat-factor discontinuities, but does not establish improved acquisition-level agreement. The physical-volume definition remains an exploratory supplementary result, separate from the equivalent analytical optimization.
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Primary GLSZM mean NAE: 30 objects, 14 nonreference geometries, common bins of width 25. FV denotes original finite-volume GLSZM; its analytical equivalent gives the same reported values. PV denotes the exploratory physical-volume definition, assessed against its own 1-mm$^3$-voxel reference; this is numerically identical to the conventional reference only at that voxel volume. Units describe the size-dependent factor; gray-level factors are unchanged. ``same denotes eight invariant features. The table compares standardized errors under the stated reference convention, not dimensionally interchangeable raw descriptors. Conventional resampling targets 1 mm.}
+\label{tab:fvfinal-physical-volume}
+\begin{tabular}{p{0.29\linewidth}lrrrrrr}
+\toprule
+Feature & PV unit & Native & FV=anal. & PV & NN & Linear & B-spline \\
+\midrule
+Gray Level Non Uniformity & same & 1.499 & 1.499 & 1.499 & 0.868 & 0.686 & 0.702 \\
+Gray Level Non Uniformity Normalized & same & 0.434 & 0.434 & 0.434 & 0.432 & 0.709 & 0.611 \\
+Gray Level Variance & same & 0.377 & 0.377 & 0.377 & 0.343 & 0.380 & 0.401 \\
+High Gray Level Zone Emphasis & same & 0.466 & 0.466 & 0.466 & 0.448 & 1.060 & 0.939 \\
+Large Area Emphasis & mm$^{6}$ & 1.960 & 6.869 & 1.193 & 1.175 & 0.949 & 0.734 \\
+Large Area High Gray Level Emphasis & mm$^{6}$ & 3.607 & 12.120 & 1.996 & 1.953 & 1.410 & 1.202 \\
+Large Area Low Gray Level Emphasis & mm$^{6}$ & 1.916 & 6.986 & 1.262 & 1.255 & 1.163 & 0.823 \\
+Low Gray Level Zone Emphasis & same & 0.555 & 0.555 & 0.555 & 0.542 & 2.033 & 2.147 \\
+Size Zone Non Uniformity & same & 1.420 & 1.420 & 1.420 & 0.933 & 0.750 & 0.810 \\
+Size Zone Non Uniformity Normalized & same & 0.531 & 0.531 & 0.531 & 0.623 & 0.543 & 0.539 \\
+Small Area Emphasis & mm$^{-6}$ & 0.598 & 1.708 & 16.705 & 1.640 & 0.668 & 0.677 \\
+Small Area High Gray Level Emphasis & mm$^{-6}$ & 0.730 & 1.890 & 17.252 & 1.837 & 1.001 & 1.021 \\
+Small Area Low Gray Level Emphasis & mm$^{-6}$ & 0.621 & 1.646 & 15.723 & 1.572 & 1.100 & 1.120 \\
+Zone Entropy & same & 0.397 & 0.397 & 0.397 & 0.417 & 0.443 & 0.368 \\
+Zone Percentage & mm$^{-3}$ & 2.360 & 1.229 & 1.772 & 1.030 & 0.828 & 0.845 \\
+Zone Variance & mm$^{6}$ & 2.140 & 7.199 & 1.041 & 1.009 & 0.916 & 0.719 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Phantom-class and discretization sensitivity}
+GLCM mean NAE decreased in nine of ten classes under the primary configuration (Table~\ref{tab:fvfinal-phantom-class}); multiscale stochastic texture showed a small increase of 0.004043. Benefits were not confined to explicitly directional sinusoids: Gaussian-field and heterogeneous-core patterns also improved. Only three realizations were available per class, and texture parameters, noise and geometry varied jointly. Class summaries therefore use the common 30-object reference scale and remain descriptive.
+
+The GLCM family effect was favorable in all six discretization configurations (Table~\ref{tab:fvfinal-discretization}). Eighteen descriptors improved in all six; the numbers of improved descriptors were 23, 22 and 20 at bin widths 10, 25 and 50, respectively, in both schemes. Effects were conditional: sphere and ellipsoid changed from favorable at widths 10/25 to unfavorable at 50, while multiscale stochastic texture showed the reverse sign pattern. GLRLM and GLSZM had increased primary mean errors in every class; the largest increases occurred for multiscale stochastic texture (GLRLM) and sphere (GLSZM). Full comparator results are retained in Table~\ref{tab:fvfinal-all-comparators}.
+
+All original NGTDM observations were retained. Coarseness fallbacks dominate the extreme 2D/2.5D family means, and common-bin width 50 additionally exposes inversion of roundoff-level positive denominators in weighted Coarseness. Means and medians are reported together; these numerical conventions are not interpreted as physical texture instability. The previous common/25 degeneracy exclusion was not transferred to other discretizations. No clinical or classification conclusions are drawn.
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Descriptive primary class sensitivity: three objects and 14 nonreference geometries per class (42 acquisitions), common bins of width 25. N/A denotes native/aware mean NAE; $\Delta$ is aware minus native. Every class uses the same feature scales derived from all 30 native isotropic references. Class-level results are exploratory; radius, noise and texture parameters vary jointly across realizations. No observations are excluded.}
+\label{tab:fvfinal-phantom-class}
+\begin{tabular}{p{0.25\linewidth}rrrrrrr}
+\toprule
+Class & GLCM N & GLCM A & $\Delta$ GLCM & $\Delta$ GLRLM & $\Delta$ GLDM & $\Delta$ GLSZM & $\Delta$ NGTDM \\
+\midrule
+sphere & 0.645 & 0.530 & -0.115 & 0.153 & -0.052 & 2.688 & 0.108 \\
+ellipsoid & 0.593 & 0.471 & -0.122 & 0.170 & 0.003 & 2.300 & 0.069 \\
+heterogeneous sphere & 0.695 & 0.489 & -0.206 & 0.056 & -0.193 & 1.585 & 0.212 \\
+multiscale sinusoid & 0.752 & 0.506 & -0.245 & 0.292 & 0.125 & 1.220 & 0.119 \\
+oriented sinusoid & 0.778 & 0.575 & -0.203 & 0.050 & -0.007 & 1.206 & 0.080 \\
+gaussian field & 0.709 & 0.474 & -0.236 & 0.094 & -0.079 & 1.517 & 0.274 \\
+multiscale stochastic & 0.453 & 0.457 & 0.004 & 0.606 & 0.416 & 1.096 & 0.294 \\
+heterogeneous core & 0.974 & 0.599 & -0.375 & 0.061 & -0.265 & 1.434 & 0.244 \\
+necrotic core & 0.875 & 0.631 & -0.244 & 0.147 & -0.083 & 1.673 & 0.196 \\
+irregular lesion & 0.716 & 0.495 & -0.222 & 0.037 & -0.022 & 1.354 & 0.230 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Descriptive discretization sensitivity using 30 objects and the same 14 nonreference geometries per configuration (420 acquisitions). C/V denotes common/conventional gray-level origins and the number denotes bin width. N/A denotes native/aware NAE. I/W/E counts feature mean-error classifications under the original tolerance. Scales use the 30 native references for each configuration; effect directions are comparable, but NAE magnitudes across configurations have different denominators. $\dagger$: NGTDM means at width 50 are dominated by Coarseness degeneracy; common/50 aware values additionally contain inversion of roundoff-level positive denominators. Medians and original observations are retained.}
+\label{tab:fvfinal-discretization}
+\begin{tabular}{lrrrrrr}
+\toprule
+Family & Bins & Mean N & Mean A & Median N & Median A & I/W/E \\
+\midrule
+GLCM & C10 & 0.742 & 0.544 & 0.303 & 0.263 & 23/1/0 \\
+GLCM & C25 & 0.719 & 0.523 & 0.292 & 0.248 & 22/2/0 \\
+GLCM & C50 & 0.527 & 0.424 & 0.274 & 0.232 & 20/4/0 \\
+GLCM & V10 & 0.730 & 0.537 & 0.310 & 0.265 & 23/1/0 \\
+GLCM & V25 & 0.679 & 0.496 & 0.265 & 0.221 & 22/2/0 \\
+GLCM & V50 & 0.559 & 0.458 & 0.264 & 0.224 & 20/4/0 \\
+GLRLM & C10 & 1.100 & 1.336 & 0.357 & 0.422 & 3/13/0 \\
+GLRLM & C25 & 1.356 & 1.523 & 0.598 & 0.516 & 6/10/0 \\
+GLRLM & C50 & 0.881 & 0.876 & 0.409 & 0.303 & 8/8/0 \\
+GLRLM & V10 & 1.335 & 1.607 & 0.439 & 0.465 & 3/13/0 \\
+GLRLM & V25 & 1.271 & 1.433 & 0.520 & 0.441 & 6/10/0 \\
+GLRLM & V50 & 0.919 & 0.970 & 0.384 & 0.290 & 8/8/0 \\
+GLDM & C10 & 1.286 & 1.400 & 0.533 & 0.546 & 5/6/3 \\
+GLDM & C25 & 1.537 & 1.521 & 0.632 & 0.554 & 9/2/3 \\
+GLDM & C50 & 1.440 & 1.363 & 0.572 & 0.449 & 7/4/3 \\
+GLDM & V10 & 1.248 & 1.371 & 0.486 & 0.501 & 5/6/3 \\
+GLDM & V25 & 1.350 & 1.450 & 0.507 & 0.434 & 8/3/3 \\
+GLDM & V50 & 1.395 & 1.418 & 0.541 & 0.432 & 6/5/3 \\
+GLSZM & C10 & 1.440 & 2.985 & 0.560 & 0.735 & 1/7/8 \\
+GLSZM & C25 & 1.226 & 2.833 & 0.537 & 0.733 & 1/7/8 \\
+GLSZM & C50 & 1.440 & 2.974 & 0.562 & 0.711 & 1/7/8 \\
+GLSZM & V10 & 1.355 & 2.539 & 0.445 & 0.613 & 1/7/8 \\
+GLSZM & V25 & 1.056 & 2.282 & 0.436 & 0.569 & 1/7/8 \\
+GLSZM & V50 & 1.478 & 3.040 & 0.510 & 0.623 & 1/7/8 \\
+NGTDM & C10 & 1.842 & 1.949 & 0.484 & 0.474 & 2/3/0 \\
+NGTDM & C25 & 2.562 & 2.744 & 0.600 & 0.611 & 3/2/0 \\
+NGTDM & C50 & $2.14\times10^{6}$$^{\dagger}$ & $6.47\times10^{12}$$^{\dagger}$ & 0.853 & 0.843 & 3/2/0 \\
+NGTDM & V10 & 1.803 & 1.909 & 0.443 & 0.435 & 2/3/0 \\
+NGTDM & V25 & 2.406 & 2.590 & 0.532 & 0.518 & 3/2/0 \\
+NGTDM & V50 & $2.14\times10^{6}$$^{\dagger}$ & $2.14\times10^{6}$$^{\dagger}$ & 0.790 & 0.803 & 3/2/0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Verified primary comparator means (NAE) and NGTDM medians. Each applicable feature has 30 objects and 14 nonreference geometries, common bins of width 25. Family sizes are 24, 16, 14, 16 and 5 features, respectively. All conventional interpolators target 1 mm. Missing cells indicate methods not evaluated for that family. Physical-volume GLSZM uses its own dimensional definition and numerically identical 1-mm$^3$ reference. Slice-wise 2D and pooled 2.5D NGTDM means are dominated by finite Coarseness fallbacks; they do not measure ordinary physical texture instability. Weight variants were prespecified, not optimized.}
+\label{tab:fvfinal-all-comparators}
+\begin{tabular}{p{0.27\linewidth}rrrrrr}
+\toprule
+Method & GLCM & GLRLM & GLDM & GLSZM & NGTDM & NGTDM med. \\
+\midrule
+Native & 0.719 & 1.356 & 1.537 & 1.226 & 2.562 & 0.600 \\
+Spacing-aware & 0.523 & 1.523 & 1.521 & 2.833 & 2.744 & 0.611 \\
+NN (1 mm) & 0.405 & 0.793 & 0.657 & 1.005 & 0.464 & 0.181 \\
+Linear (1 mm) & 0.558 & 0.950 & 0.685 & 0.915 & 0.499 & 0.253 \\
+B-spline (1 mm) & 0.482 & 0.867 & 0.659 & 0.853 & 0.510 & 0.259 \\
+Slice-wise 2D & 0.762 & 1.757 & 3.420 & 1.511 & $2.62\times10^{6}$ & 1.686 \\
+Pooled 2.5D & 0.598 & 1.725 & 3.524 & 1.898 & $4.05\times10^{5}$ & 0.641 \\
+Euclidean merge & 0.600 & 8.901 & --- & --- & --- & --- \\
+Manhattan merge & 0.686 & 11.688 & --- & --- & --- & --- \\
+Infinity merge & 0.545 & 7.820 & --- & --- & --- & --- \\
+Unweighted merge & 0.705 & 5.567 & --- & --- & --- & --- \\
+Analytical FV GLSZM & --- & --- & --- & 2.833 & --- & --- \\
+Physical-volume GLSZM & --- & --- & --- & 3.914 & --- & --- \\
+Weight p=0 & 0.719 & --- & --- & --- & 2.562 & 0.600 \\
+Weight p=0.5 & 0.609 & --- & --- & --- & 2.632 & 0.612 \\
+Weight p=1 & 0.523 & --- & --- & --- & 2.744 & 0.611 \\
+Weight p=2 & 0.484 & --- & --- & --- & 2.963 & 0.610 \\
+Weight p=4 & 0.521 & --- & --- & --- & 3.967 & 0.625 \\
+Exponential weight & 0.506 & --- & --- & --- & 2.991 & 0.612 \\
+\bottomrule
+\end{tabular}
+\end{table}

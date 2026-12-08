@@ -1,0 +1,14 @@
+{
+  "acquisitions": 2700,
+  "objects": 30,
+  "geometries": 15,
+  "discretization_settings": 6,
+  "feature_values": 2405700,
+  "nonfinite_values": 0,
+  "duplicate_keys": 0,
+  "integer_NN_comparisons": 33120,
+  "integer_NN_passed": 33120,
+  "analytical_GLSZM_comparisons": 43200,
+  "analytical_GLSZM_passed": 43200,
+  "config_sha256": "2238176987299d42988d9756bff3be1f9568beed8768622c28509b487bfbaee4"
+}

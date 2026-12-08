@@ -1,0 +1,9 @@
+{"stage": "integrity", "files_checked": 4720, "mismatches": []}
+{"stage": "archived_schemas", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/scripts/check_schemas.py"], "returncode": 0, "seconds": 9.14919287498924}
+{"stage": "raw_reconciliation", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/.runs/review/revision_validation/13_final_results_consolidation/analysis_scripts/common.py"], "returncode": 0, "seconds": 5.899656999972649}
+{"stage": "paired_bootstrap", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/.runs/review/revision_validation/13_final_results_consolidation/analysis_scripts/bootstrap.py"], "returncode": 0, "seconds": 1.1150571659964044}
+{"stage": "four_analyses", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/.runs/review/revision_validation/13_final_results_consolidation/analysis_scripts/run_analyses.py"], "returncode": 0, "seconds": 3.68055175000336}
+{"stage": "numerical_audit", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/.runs/review/revision_validation/13_final_results_consolidation/analysis_scripts/numerical_audit.py"], "returncode": 0, "seconds": 1.0553197500121314}
+{"stage": "booktabs_tables", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/.runs/review/revision_validation/13_final_results_consolidation/analysis_scripts/delivery.py"], "returncode": 0, "seconds": 0.2636539170052856}
+{"stage": "manuscript_claims", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/scripts/verify_claims.py", "RELEASE_ROOT/.runs/review/revision_validation"], "returncode": 0, "seconds": 0.332955083984416}
+{"stage": "figures_from_archived_results", "command": ["CLEAN_ENV/bin/python", "RELEASE_ROOT/scripts/figures_from_archive.py", "RELEASE_ROOT/.runs/review/revision_validation"], "returncode": 0, "seconds": 17.812482791981893}

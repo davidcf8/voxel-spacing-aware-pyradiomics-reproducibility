@@ -1,0 +1,30 @@
+{
+  "status": "ok",
+  "wall_seconds": 0.004133333015488461,
+  "process_peak_rss_bytes": 140001280,
+  "baseline_high_water_bytes": 138543104,
+  "native_shape": [
+    40,
+    40,
+    40
+  ],
+  "native_roi_voxels": 17256,
+  "spacing_zyx": [
+    3,
+    2,
+    1
+  ],
+  "guard": {
+    "expanded_voxels": 384000,
+    "expanded_roi": 103536,
+    "expansion_factor": 6,
+    "estimated_bytes": 176324096,
+    "budget_bytes": 2147483648,
+    "allowed": true
+  },
+  "input": 3,
+  "method": "analytical_glszm",
+  "family": "glszm",
+  "repetition": 2,
+  "experiment": "fixed_array_expansion"
+}

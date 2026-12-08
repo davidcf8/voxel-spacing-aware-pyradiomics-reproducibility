@@ -1,0 +1,13 @@
+{
+  "kind": "multiscale_stochastic",
+  "seed": 202,
+  "rep": 1,
+  "radius_mm": 10.0,
+  "correlation_mm": 2.0,
+  "period_mm": 6.0,
+  "contrast": 30.0,
+  "orientation_rad": 0.5235987755982988,
+  "noise_sigma": 2,
+  "latent_spacing_mm": 0.25,
+  "domain_mm": 40.0
+}

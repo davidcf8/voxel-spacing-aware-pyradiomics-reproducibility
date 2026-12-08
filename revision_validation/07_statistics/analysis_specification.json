@@ -1,0 +1,10 @@
+{
+  "reference": "same object native 3D descriptors at isotropic 1mm acquisition",
+  "normalization": "IQR of 30 reference objects; if IQR<=1e-12 use median absolute reference; if still<=1e-12 report unnormalized only",
+  "ICC": "ICC(A,1), two-way absolute agreement single measurement, objects rows and two methods columns; undefined zero denominator recorded NaN",
+  "CCC": "Lin population-moment concordance coefficient",
+  "bootstrap": "1000 paired cluster resamples of 30 objects; grid errors averaged within object first; fixed seed20261201",
+  "confidence_intervals": "pointwise descriptive 95% intervals, not simultaneous; no significance declarations or p-values; no multiplicity-adjusted inference claimed",
+  "primary": "common bins width25; 14 non-unit geometries; all 75features; physical-volume features separate dimensional descriptors",
+  "limitations": "Three realizations per phantom class; synthetic operational reference; class, radius, correlation, orientation and noise jointly varied in main experiment; separate controlled supplement for noise and boundaries."
+}

@@ -1,0 +1,8 @@
+
+Fontconfig error: No writable cache directories
+	LOCAL_FONTCONFIG_CACHE
+	LOCAL_PATH_REDACTED
+	LOCAL_PATH_REDACTED
+2026-12-07 01:38:02.560 system_profiler[64759:3182330] XType: Using static font registry.
+Matplotlib is building the font cache; this may take a moment.
+Five release figures generated; no feature extraction; 2D/2.5D extremes retained

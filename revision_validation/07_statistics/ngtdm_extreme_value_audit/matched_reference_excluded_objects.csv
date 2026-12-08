@@ -1,0 +1,5 @@
+object,reason
+ellipsoid_101,at least one matched isotropic reference matrix has zero/near-zero denominator or no valid neighbor
+multiscale_stochastic_101,at least one matched isotropic reference matrix has zero/near-zero denominator or no valid neighbor
+necrotic_core_101,at least one matched isotropic reference matrix has zero/near-zero denominator or no valid neighbor
+sphere_101,at least one matched isotropic reference matrix has zero/near-zero denominator or no valid neighbor

@@ -1,0 +1,8 @@
+{
+  "schema_url": "https://raw.githubusercontent.com/citation-file-format/citation-file-format/1.2.0/schema.json",
+  "schema_sha256": "0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b",
+  "cff_sha256": "a1bfe96a00f74fc8c042f4691d2d7db424ce1665f966c0f5ca8d8c89f42452b5",
+  "passed": true,
+  "validator": "jsonschema 4.26.0; PyYAML 6.0.3",
+  "initial_issue_resolved": "Reference authors required by CFF; original archived author list supplied"
+}

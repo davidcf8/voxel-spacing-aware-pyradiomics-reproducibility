@@ -1,0 +1,116 @@
+[
+  {
+    "file": "brain1_image.nrrd",
+    "sha256": "fffdb111ee8b428ede7256707393c927a7d5be912f0604cf3c6f1bd5fc9644cf",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/brain1_image.nrrd",
+    "source": "local historical fixture"
+  },
+  {
+    "file": "brain1_label.nrrd",
+    "sha256": "ae6d8e6b84f7e99d68c210ee2fa6aaaefa0b2df0a84f55efca4feebe2b216059",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/brain1_label.nrrd",
+    "source": "local historical fixture"
+  },
+  {
+    "file": "brain1_label_2D.nrrd",
+    "sha256": "90787c09b013fc589525d554d1ce161a1cba3b4a45f61ec82fff70e5d85e9a7b",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/brain1_label_2D.nrrd",
+    "source": "official release"
+  },
+  {
+    "file": "brain2_image.nrrd",
+    "sha256": "d35a1c6a3e1eb72bae97c5515472fbe057fb38ee8e1e199215d1c3c6f292332e",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/brain2_image.nrrd",
+    "source": "local historical fixture"
+  },
+  {
+    "file": "brain2_label.nrrd",
+    "sha256": "15189c024936ecc337649b9a10c475117c7c40df0d53c22163f9a2023ed741a5",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/brain2_label.nrrd",
+    "source": "local historical fixture"
+  },
+  {
+    "file": "brain2_label_2D.nrrd",
+    "sha256": "722dee869d4d1d9e5f4a7d872ca574d536c9753e248e183b36b4c01136eb9a77",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/brain2_label_2D.nrrd",
+    "source": "official release"
+  },
+  {
+    "file": "breast1_image.nrrd",
+    "sha256": "0e8b668f3ce9b9aacff20dc3c216866f43069ff96b269fb45b76f5e205a431e2",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/breast1_image.nrrd",
+    "source": "local historical fixture"
+  },
+  {
+    "file": "breast1_label.nrrd",
+    "sha256": "07085bb0e36a956de5bd1c1c1b5f8bdf2ce80952125b13cbd352412c108c8950",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/breast1_label.nrrd",
+    "source": "local historical fixture"
+  },
+  {
+    "file": "breast1_label_2D.nrrd",
+    "sha256": "f79c1322f9541f8f5d163f6df5793701ea99ec6e1638eb8af25d6f83e5f57c25",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/breast1_label_2D.nrrd",
+    "source": "official release"
+  },
+  {
+    "file": "lung1_image.nrrd",
+    "sha256": "379fa48bf34cfa961e6f5ec19c0c38757a30b9aa884212ef28dc29b5061c64ed",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/lung1_image.nrrd",
+    "source": "local historical fixture"
+  },
+  {
+    "file": "lung1_label.nrrd",
+    "sha256": "e9d9a88054d7bc1d3034193ff907ce6b8c6ba28a7bc3a16f23728982d1b6b50a",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/lung1_label.nrrd",
+    "source": "local historical fixture"
+  },
+  {
+    "file": "lung1_label_2D.nrrd",
+    "sha256": "478ab3f7cf702cd28dfe8cf9a7fb2285a0308efd299c6bd53ae3bd684bff47c3",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/lung1_label_2D.nrrd",
+    "source": "official release"
+  },
+  {
+    "file": "lung2_image.nrrd",
+    "sha256": "aa2b94eec79127ed786798ac8dc3c013010e1692d5787bebfae1a1e9685a4651",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/lung2_image.nrrd",
+    "source": "local historical fixture"
+  },
+  {
+    "file": "lung2_label.nrrd",
+    "sha256": "cef52738dc51aab69a48fe30639da956d2b911b1c2920439c091fab84727657a",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/lung2_label.nrrd",
+    "source": "local historical fixture"
+  },
+  {
+    "file": "lung2_label_2D.nrrd",
+    "sha256": "29a3d6cec488a6cb3dc0ecc5718d10b02d4305b59f5a1bdcc79304aa5bbe8fb8",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/lung2_label_2D.nrrd",
+    "source": "official release"
+  },
+  {
+    "file": "test_wavelet_64x64x64_image.nrrd",
+    "sha256": "7e6d20ebcd41b2f5e2715da399813681564e0a753cb3c07e409172e099aab0f1",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/test_wavelet_64x64x64_image.nrrd",
+    "source": "official release"
+  },
+  {
+    "file": "test_wavelet_64x64x64_label.nrrd",
+    "sha256": "00c412adf053a7f68ab37fc6678a8de6e672e31b26ec99886f800ce48898f607",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/test_wavelet_64x64x64_label.nrrd",
+    "source": "official release"
+  },
+  {
+    "file": "test_wavelet_37x37x37_image.nrrd",
+    "sha256": "9a91f4dd1380741e074a203f90ae858238bb8b7b983520b94a1a7e33ead6c0dd",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/test_wavelet_37x37x37_image.nrrd",
+    "source": "official release"
+  },
+  {
+    "file": "test_wavelet_37x37x37_label.nrrd",
+    "sha256": "efa1a041242fd615baa86281870a350aebb6345951ec69d356fb5c4156fd6f51",
+    "official_url": "https://github.com/Radiomics/pyradiomics/releases/download/v1.0/test_wavelet_37x37x37_label.nrrd",
+    "source": "official release"
+  }
+]

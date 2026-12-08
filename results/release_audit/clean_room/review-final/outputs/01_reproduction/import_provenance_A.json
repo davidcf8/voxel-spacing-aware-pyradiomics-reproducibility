@@ -1,0 +1,11 @@
+{
+  "scenario": "A",
+  "python": "LOCAL_PATH_REDACTED",
+  "radiomics": "LOCAL_PATH_REDACTED",
+  "cmatrices": "LOCAL_PATH_REDACTED",
+  "settings": "upstream test defaults; spacing-aware disabled",
+  "sha256": {
+    "radiomics": "821b1db816f57469675b1ad52c780d00919b19eee7938604967385a0510c49fc",
+    "cmatrices": "c0400268eb70577c10bf6ad2c7ef7d7cecad8e02f90895ffa9021ccee4b6ec4c"
+  }
+}

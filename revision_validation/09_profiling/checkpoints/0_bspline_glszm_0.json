@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "wall_seconds": 0.014766417007194832,
+  "process_peak_rss_bytes": 141524992,
+  "baseline_high_water_bytes": 138608640,
+  "native_shape": [
+    32,
+    32,
+    32
+  ],
+  "native_roi_voxels": 4224,
+  "spacing_zyx": [
+    1,
+    1,
+    1
+  ],
+  "guard": {
+    "expanded_voxels": 32768,
+    "expanded_roi": 4224,
+    "expansion_factor": 1,
+    "estimated_bytes": 136888320,
+    "budget_bytes": 2147483648,
+    "allowed": true
+  },
+  "input": 0,
+  "method": "bspline",
+  "family": "glszm",
+  "repetition": 0
+}

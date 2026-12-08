@@ -1,0 +1,6 @@
+family,n_features,n_objects,n_geometries,native_mean_NAE,aware_mean_NAE,delta_NAE,improved,worsened,equivalent,CI_below_zero,CI_above_zero,CI_includes_zero,family_CI
+glcm,24,30,14,0.7189397314269064,0.5226011638565343,-0.19633856757037202,22,2,0,17,0,7,not archived; feature intervals not averaged
+gldm,14,30,14,1.5368667531790317,1.5211858202117192,-0.015680932967312638,9,2,3,5,2,7,not archived; feature intervals not averaged
+glrlm,16,30,14,1.356023474077825,1.5225648672499243,0.1665413931720993,6,10,0,4,9,3,not archived; feature intervals not averaged
+glszm,16,30,14,1.2256601622197392,2.832895824831417,1.6072356626116777,1,7,8,1,7,8,not archived; feature intervals not averaged
+ngtdm,5,30,14,2.5617831074274027,2.744283298440293,0.18250019101289108,3,2,0,1,2,2,not archived; feature intervals not averaged

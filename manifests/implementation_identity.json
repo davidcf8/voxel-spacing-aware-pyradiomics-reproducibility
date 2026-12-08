@@ -1,0 +1,158 @@
+[
+  {
+    "file": "featureextractor.py",
+    "published_sha256": "7ace5bc5f35baed8952326da4d2fe95afd0a7e71c08a8b3da56c65fb929d47f7",
+    "evaluated_sha256": "7ace5bc5f35baed8952326da4d2fe95afd0a7e71c08a8b3da56c65fb929d47f7",
+    "identical": true
+  },
+  {
+    "file": "glcm.py",
+    "published_sha256": "362ee91ede7e587749c84a6fc265574a6ff715808c9253e0bb557bf2586ee83e",
+    "evaluated_sha256": "362ee91ede7e587749c84a6fc265574a6ff715808c9253e0bb557bf2586ee83e",
+    "identical": true
+  },
+  {
+    "file": "shape2D.py",
+    "published_sha256": "579883893b90368d61ec95b2a8210c92cf51119bce0f12c38bf65e92dd863848",
+    "evaluated_sha256": "579883893b90368d61ec95b2a8210c92cf51119bce0f12c38bf65e92dd863848",
+    "identical": true
+  },
+  {
+    "file": "gldm.py",
+    "published_sha256": "5c1cc6b9263e33eeb141dc9395d79504e6fe6dc8241c78c3c721eb460f654649",
+    "evaluated_sha256": "5c1cc6b9263e33eeb141dc9395d79504e6fe6dc8241c78c3c721eb460f654649",
+    "identical": true
+  },
+  {
+    "file": "firstorder.py",
+    "published_sha256": "f7581d301e43867d918352e62a145406c9ec894caf4ce6b03aa95362a2256e41",
+    "evaluated_sha256": "f7581d301e43867d918352e62a145406c9ec894caf4ce6b03aa95362a2256e41",
+    "identical": true
+  },
+  {
+    "file": "__init__.py",
+    "published_sha256": "821b1db816f57469675b1ad52c780d00919b19eee7938604967385a0510c49fc",
+    "evaluated_sha256": "821b1db816f57469675b1ad52c780d00919b19eee7938604967385a0510c49fc",
+    "identical": true
+  },
+  {
+    "file": "ngtdm.py",
+    "published_sha256": "dc79588b2bdf8a44af730adef0574e36170e348daa79924d69dce45859acbfd8",
+    "evaluated_sha256": "dc79588b2bdf8a44af730adef0574e36170e348daa79924d69dce45859acbfd8",
+    "identical": true
+  },
+  {
+    "file": "spacing_utils.py",
+    "published_sha256": "69e63b09e8c56390cdea4e7ca2aa0843e30d71766979f32ed3fda25f6f85bfe7",
+    "evaluated_sha256": "69e63b09e8c56390cdea4e7ca2aa0843e30d71766979f32ed3fda25f6f85bfe7",
+    "identical": true
+  },
+  {
+    "file": "glrlm.py",
+    "published_sha256": "aa17f87a34e80008822697f754d80fa6298bf9b6626570cb7832eb9d7943edae",
+    "evaluated_sha256": "aa17f87a34e80008822697f754d80fa6298bf9b6626570cb7832eb9d7943edae",
+    "identical": true
+  },
+  {
+    "file": "glszm.py",
+    "published_sha256": "60dee643a0a0536fb7b05c3209eac58529f96efb983da3eda01c326ec790fa01",
+    "evaluated_sha256": "60dee643a0a0536fb7b05c3209eac58529f96efb983da3eda01c326ec790fa01",
+    "identical": true
+  },
+  {
+    "file": "imageoperations.py",
+    "published_sha256": "dc30e57110b98174d237f82e248013cfc88a246eef6916940ca2fefec5b7d35a",
+    "evaluated_sha256": "dc30e57110b98174d237f82e248013cfc88a246eef6916940ca2fefec5b7d35a",
+    "identical": true
+  },
+  {
+    "file": "shape.py",
+    "published_sha256": "3b49536cd871ac02fe67267da76044a24daf9f7b02984f1bed1fca50d70ce58f",
+    "evaluated_sha256": "3b49536cd871ac02fe67267da76044a24daf9f7b02984f1bed1fca50d70ce58f",
+    "identical": true
+  },
+  {
+    "file": "generalinfo.py",
+    "published_sha256": "4f8dbe221930c29163ee7d2e2c5d38937b19313387aafb78cd32ca5e00d6915a",
+    "evaluated_sha256": "4f8dbe221930c29163ee7d2e2c5d38937b19313387aafb78cd32ca5e00d6915a",
+    "identical": true
+  },
+  {
+    "file": "base.py",
+    "published_sha256": "e8057f68a101e937330dc3094cb426eccb844969b4c52877884f2fe9614daa91",
+    "evaluated_sha256": "e8057f68a101e937330dc3094cb426eccb844969b4c52877884f2fe9614daa91",
+    "identical": true
+  },
+  {
+    "file": "schemas/paramSchema.yaml",
+    "published_sha256": "d0c7fe031215f03ddd8a55c419fb66601c194df03b4c552e2b555c74782a43e8",
+    "evaluated_sha256": "d0c7fe031215f03ddd8a55c419fb66601c194df03b4c552e2b555c74782a43e8",
+    "identical": true
+  },
+  {
+    "file": "schemas/schemaFuncs.py",
+    "published_sha256": "7530231e061458da79cbb9d277c2102ba53aa618ad1563a4ba76fb16f3e9efdd",
+    "evaluated_sha256": "7530231e061458da79cbb9d277c2102ba53aa618ad1563a4ba76fb16f3e9efdd",
+    "identical": true
+  },
+  {
+    "file": "scripts/__init__.py",
+    "published_sha256": "3275e6507a32ef248dc6985efe236a9ccb4a2abb8fd7edfd71cd10f42f553ec5",
+    "evaluated_sha256": "3275e6507a32ef248dc6985efe236a9ccb4a2abb8fd7edfd71cd10f42f553ec5",
+    "identical": true
+  },
+  {
+    "file": "scripts/voxel.py",
+    "published_sha256": "a67e28dfe420a321ed1e67f154a9de278da09b4298d965c539c5aa9eb00b7dea",
+    "evaluated_sha256": "a67e28dfe420a321ed1e67f154a9de278da09b4298d965c539c5aa9eb00b7dea",
+    "identical": true
+  },
+  {
+    "file": "scripts/segment.py",
+    "published_sha256": "de73741b54856911d5bc048bcc80f08c863bad776641748d3c294c4e07a38e96",
+    "evaluated_sha256": "de73741b54856911d5bc048bcc80f08c863bad776641748d3c294c4e07a38e96",
+    "identical": true
+  },
+  {
+    "file": "src/cshape.c",
+    "published_sha256": "aae593ed7e6c80aadb80ba5f9726c3ed8275a10a3d439f82f73fe92ae90125ae",
+    "evaluated_sha256": "aae593ed7e6c80aadb80ba5f9726c3ed8275a10a3d439f82f73fe92ae90125ae",
+    "identical": true
+  },
+  {
+    "file": "src/_cmatrices.c",
+    "published_sha256": "4aa65cfd24e1ecb710ddcaa48f136e3f8ae08d31dc02436466d020ea36f62551",
+    "evaluated_sha256": "4aa65cfd24e1ecb710ddcaa48f136e3f8ae08d31dc02436466d020ea36f62551",
+    "identical": true
+  },
+  {
+    "file": "src/cmatrices.c",
+    "published_sha256": "375535a5db552b05e4117b8a2193d98fab60efb6965c5a7af505e2ee9da87ad9",
+    "evaluated_sha256": "375535a5db552b05e4117b8a2193d98fab60efb6965c5a7af505e2ee9da87ad9",
+    "identical": true
+  },
+  {
+    "file": "src/CMakeLists.txt",
+    "published_sha256": "ab8b705e5eaec7f4e9f372c512c5f0b0d8a670eb22bfe9d151304909f8525b8c",
+    "evaluated_sha256": "ab8b705e5eaec7f4e9f372c512c5f0b0d8a670eb22bfe9d151304909f8525b8c",
+    "identical": true
+  },
+  {
+    "file": "src/_cshape.c",
+    "published_sha256": "eb9607dfeee4014d47315ee00a50e9276b83a1313f6e0dfa96169a4e3f2d653e",
+    "evaluated_sha256": "eb9607dfeee4014d47315ee00a50e9276b83a1313f6e0dfa96169a4e3f2d653e",
+    "identical": true
+  },
+  {
+    "file": "src/cshape.h",
+    "published_sha256": "56df4f74e3b88884aab17d4073ce7129a4c98c61eeb3ea62cbda419fb72ca800",
+    "evaluated_sha256": "56df4f74e3b88884aab17d4073ce7129a4c98c61eeb3ea62cbda419fb72ca800",
+    "identical": true
+  },
+  {
+    "file": "src/cmatrices.h",
+    "published_sha256": "2558ee8ba7255412b027bd4378f830689cbabf6ae10ec9135bb0bd1fc6340048",
+    "evaluated_sha256": "2558ee8ba7255412b027bd4378f830689cbabf6ae10ec9135bb0bd1fc6340048",
+    "identical": true
+  }
+]

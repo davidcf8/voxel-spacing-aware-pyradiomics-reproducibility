@@ -1,0 +1,56 @@
+{
+  "publication-software-final": {
+    "stages": 22,
+    "logged_seconds": 92.25929487502435,
+    "nonzero_exits": []
+  },
+  "regression_count_A": {
+    "stage": "regression_count_A",
+    "actual": {
+      "tests": 3563,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "expected": {
+      "tests": 3563,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "passed": true
+  },
+  "regression_count_B": {
+    "stage": "regression_count_B",
+    "actual": {
+      "tests": 3563,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "expected": {
+      "tests": 3563,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "passed": true
+  },
+  "publication-review": {
+    "stages": 9,
+    "logged_seconds": 39.58689700003015,
+    "nonzero_exits": []
+  },
+  "claims": {
+    "total": 110,
+    "passed": 110
+  },
+  "execution_scope": "New isolated source/build/run directories; previously created pinned full/reviewer virtual environments reused. This cleanup is not represented as a new environment installation or a second full 2700-configuration feature-extraction run.",
+  "figure_visual_check": "Regenerated figures 4 and 5 visually inspected; boxplots and four-panel equivalence/runtime/RSS presentation match the final manuscript conventions. No assertion of byte-identical embedded PDF artwork.",
+  "quickstart_features": 75,
+  "subset": {
+    "values": 5346,
+    "passed": 5346
+  },
+  "retained_synthetic_helper": "The existing thick_slice numerical fixture is byte-identical as a function; only its module and the test import changed. No clinical reader or execution wrapper is distributed."
+}

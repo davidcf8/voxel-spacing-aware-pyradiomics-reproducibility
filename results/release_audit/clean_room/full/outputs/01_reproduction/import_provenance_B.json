@@ -1,0 +1,7 @@
+{
+  "scenario": "B",
+  "python": "CLEAN_ENV/bin/python",
+  "radiomics": "RELEASE_ROOT/.runs/full/revision_validation/01_reproduction/archive_copy/.repro_build/pyradiomics_paper_overlay/radiomics/__init__.py",
+  "cmatrices": "RELEASE_ROOT/.runs/full/revision_validation/01_reproduction/archive_copy/.repro_build/pyradiomics_paper_overlay/radiomics/_cmatrices.cpython-310-darwin.so",
+  "settings": "upstream test defaults; spacing-aware disabled"
+}

@@ -1,0 +1,9 @@
+{
+  "cff_valid": true,
+  "version": "2.0.0-rc1",
+  "zenodo_json_parsed": true,
+  "author_counts_match": true,
+  "previous_doi_only": true,
+  "new_doi_assigned": false,
+  "record_scope": "Historical rc1 preparation evidence. Publication cleanup and current metadata/figure checks are recorded separately in publication_cleanup/ and the root final audit."
+}

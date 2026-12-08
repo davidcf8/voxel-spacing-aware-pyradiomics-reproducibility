@@ -1,0 +1,5 @@
+{
+  "sandbox_attempt": "Host process inspection was denied by sandbox before supervised build execution completed; verification retried with authorized local process inspection.",
+  "initial_unit_attempt": "39 passed, 1 failed because an existing synthetic test imported the removed clinical module. The unchanged numerical helper was extracted into synthetic_averaging; the existing test assertions were retained and all 40 passed on the next full software run.",
+  "fixtures": "19 official fixtures downloaded afresh and SHA-256 verified inside each clean run; none copied into the distributed archive."
+}

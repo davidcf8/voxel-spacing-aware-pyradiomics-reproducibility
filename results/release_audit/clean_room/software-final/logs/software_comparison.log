@@ -1,0 +1,64 @@
+[
+  {
+    "check": "regression_A",
+    "expected": {
+      "tests": 3563,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "actual": {
+      "tests": 3563,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "passed": true
+  },
+  {
+    "check": "regression_B",
+    "expected": {
+      "tests": 3563,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "actual": {
+      "tests": 3563,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "passed": true
+  },
+  {
+    "check": "feature_verification.csv",
+    "expected_rows": 4125,
+    "actual_rows": 4125,
+    "passed": true
+  },
+  {
+    "check": "matrix_verification.csv",
+    "expected_rows": 319,
+    "actual_rows": 319,
+    "passed": true
+  },
+  {
+    "check": "03_mathematical_analysis/glszm_analytical_verification.csv",
+    "expected_rows": 1840,
+    "actual_rows": 1840,
+    "passed": true
+  },
+  {
+    "check": "03_mathematical_analysis/physical_volume_verification.csv",
+    "expected_rows": 1056,
+    "actual_rows": 1056,
+    "passed": true
+  },
+  {
+    "check": "01_reproduction/nearest_equivalence_features.csv",
+    "expected_rows": 600,
+    "actual_rows": 600,
+    "passed": true
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "existing_rows": 175500,
+  "diagnostic_recomputed_rows": 66020,
+  "reproduction_pass": 66020,
+  "max_absolute_reproduction_difference": 5.684341886080802e-14,
+  "primary_acquisitions": 420,
+  "primary_common_excluded_acquisitions": 26,
+  "primary_common_retained_acquisitions": 394,
+  "matched_common_retained_acquisitions": 349,
+  "matched_reference_bad_objects": [
+    "ellipsoid_101",
+    "multiscale_stochastic_101",
+    "necrotic_core_101",
+    "sphere_101"
+  ],
+  "all_config_singleton_slices": 0,
+  "all_config_no_neighbor_voxels_2d": 96,
+  "all_config_no_neighbor_voxels_3d": 0,
+  "preserved_input_files": 33
+}

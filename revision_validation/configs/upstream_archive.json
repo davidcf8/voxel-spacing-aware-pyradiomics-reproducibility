@@ -1,0 +1,5 @@
+{
+  "commit": "8ed579383b44806651c463d5e691f3b2b57522ab",
+  "sha256": "e6fa3fa2c1c10bfcb48fd08889b3c270e37296864bb75d310bf805d72436edb3",
+  "creation": "git archive --format=tar.gz exact commit; no dirty working-tree files included"
+}

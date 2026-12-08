@@ -1,0 +1,14 @@
+{
+  "profiling_provenance": "Historical macOS measurements",
+  "dpi": 300,
+  "formats": [
+    "pdf",
+    "svg",
+    "png"
+  ],
+  "style": "DejaVu Sans; vector text",
+  "phantom_seed": 202,
+  "phantom_replicate": 1,
+  "primary": "common/25; 30 objects; 14 nonreference geometries; 1 mm native reference",
+  "figures_status": "Scientific topics cross-checked against the supplied final 24-page manuscript. Figure 4 uses object/feature boxplots and Figure 5 uses four panels with median/range profiling. Repository renderings are not claimed byte-identical to embedded PDF artwork."
+}

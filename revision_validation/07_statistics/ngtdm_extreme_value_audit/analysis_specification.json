@@ -1,0 +1,8 @@
+{
+  "scope": "NGTDM-only matrix diagnostics; all 2700 configurations for native, slice2d and pooled25d; all 13 NGTDM methods for primary binWidth25 common including 1mm reference. No full benchmark rerun.",
+  "extreme_nae_threshold": 100,
+  "nearzero_denominator_threshold": 1e-12,
+  "nearzero_reference_absolute_threshold": 1e-12,
+  "alternative_scale": "median absolute native 3D isotropic reference, same 30 objects and common to all methods",
+  "exclusion": "Primary acquisition excluded identically for all methods and all five features if any primary method matrix has zero or positive <=1e-12 formula denominator, no valid neighbors, or if any native 3D reference does. Matched-dimensional sensitivity additionally excludes affected 2D/2.5D isotropic reference objects. No clipping. Contrast/Busyness/Strength prescribed zero conventions are flagged as degeneracy, not automatically software errors."
+}

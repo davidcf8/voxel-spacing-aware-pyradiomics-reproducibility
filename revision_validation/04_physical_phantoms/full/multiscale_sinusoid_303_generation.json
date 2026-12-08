@@ -1,0 +1,13 @@
+{
+  "kind": "multiscale_sinusoid",
+  "seed": 303,
+  "rep": 2,
+  "radius_mm": 11.0,
+  "correlation_mm": 4.0,
+  "period_mm": 9.0,
+  "contrast": 40.0,
+  "orientation_rad": 1.0471975511965976,
+  "noise_sigma": 5,
+  "latent_spacing_mm": 0.25,
+  "domain_mm": 40.0
+}

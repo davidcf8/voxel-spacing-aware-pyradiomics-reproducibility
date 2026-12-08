@@ -1,0 +1,43 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Descriptive discretization sensitivity using 30 objects and the same 14 nonreference geometries per configuration (420 acquisitions). C/V denotes common/conventional gray-level origins and the number denotes bin width. N/A denotes native/aware NAE. I/W/E counts feature mean-error classifications under the original tolerance. Scales use the 30 native references for each configuration; effect directions are comparable, but NAE magnitudes across configurations have different denominators. $\dagger$: NGTDM means at width 50 are dominated by Coarseness degeneracy; common/50 aware values additionally contain inversion of roundoff-level positive denominators. Medians and original observations are retained.}
+\label{tab:fvfinal-discretization}
+\begin{tabular}{lrrrrrr}
+\toprule
+Family & Bins & Mean N & Mean A & Median N & Median A & I/W/E \\
+\midrule
+GLCM & C10 & 0.742 & 0.544 & 0.303 & 0.263 & 23/1/0 \\
+GLCM & C25 & 0.719 & 0.523 & 0.292 & 0.248 & 22/2/0 \\
+GLCM & C50 & 0.527 & 0.424 & 0.274 & 0.232 & 20/4/0 \\
+GLCM & V10 & 0.730 & 0.537 & 0.310 & 0.265 & 23/1/0 \\
+GLCM & V25 & 0.679 & 0.496 & 0.265 & 0.221 & 22/2/0 \\
+GLCM & V50 & 0.559 & 0.458 & 0.264 & 0.224 & 20/4/0 \\
+GLRLM & C10 & 1.100 & 1.336 & 0.357 & 0.422 & 3/13/0 \\
+GLRLM & C25 & 1.356 & 1.523 & 0.598 & 0.516 & 6/10/0 \\
+GLRLM & C50 & 0.881 & 0.876 & 0.409 & 0.303 & 8/8/0 \\
+GLRLM & V10 & 1.335 & 1.607 & 0.439 & 0.465 & 3/13/0 \\
+GLRLM & V25 & 1.271 & 1.433 & 0.520 & 0.441 & 6/10/0 \\
+GLRLM & V50 & 0.919 & 0.970 & 0.384 & 0.290 & 8/8/0 \\
+GLDM & C10 & 1.286 & 1.400 & 0.533 & 0.546 & 5/6/3 \\
+GLDM & C25 & 1.537 & 1.521 & 0.632 & 0.554 & 9/2/3 \\
+GLDM & C50 & 1.440 & 1.363 & 0.572 & 0.449 & 7/4/3 \\
+GLDM & V10 & 1.248 & 1.371 & 0.486 & 0.501 & 5/6/3 \\
+GLDM & V25 & 1.350 & 1.450 & 0.507 & 0.434 & 8/3/3 \\
+GLDM & V50 & 1.395 & 1.418 & 0.541 & 0.432 & 6/5/3 \\
+GLSZM & C10 & 1.440 & 2.985 & 0.560 & 0.735 & 1/7/8 \\
+GLSZM & C25 & 1.226 & 2.833 & 0.537 & 0.733 & 1/7/8 \\
+GLSZM & C50 & 1.440 & 2.974 & 0.562 & 0.711 & 1/7/8 \\
+GLSZM & V10 & 1.355 & 2.539 & 0.445 & 0.613 & 1/7/8 \\
+GLSZM & V25 & 1.056 & 2.282 & 0.436 & 0.569 & 1/7/8 \\
+GLSZM & V50 & 1.478 & 3.040 & 0.510 & 0.623 & 1/7/8 \\
+NGTDM & C10 & 1.842 & 1.949 & 0.484 & 0.474 & 2/3/0 \\
+NGTDM & C25 & 2.562 & 2.744 & 0.600 & 0.611 & 3/2/0 \\
+NGTDM & C50 & $2.14\times10^{6}$$^{\dagger}$ & $6.47\times10^{12}$$^{\dagger}$ & 0.853 & 0.843 & 3/2/0 \\
+NGTDM & V10 & 1.803 & 1.909 & 0.443 & 0.435 & 2/3/0 \\
+NGTDM & V25 & 2.406 & 2.590 & 0.532 & 0.518 & 3/2/0 \\
+NGTDM & V50 & $2.14\times10^{6}$$^{\dagger}$ & $2.14\times10^{6}$$^{\dagger}$ & 0.790 & 0.803 & 3/2/0 \\
+\bottomrule
+\end{tabular}
+\end{table}

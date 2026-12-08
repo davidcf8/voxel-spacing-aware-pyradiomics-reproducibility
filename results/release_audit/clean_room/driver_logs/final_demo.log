@@ -1,0 +1,6 @@
+build_A
+backend_A
+build_B
+backend_B
+demo
+PASS: demo outputs: RELEASE_ROOT/.runs/demo-final

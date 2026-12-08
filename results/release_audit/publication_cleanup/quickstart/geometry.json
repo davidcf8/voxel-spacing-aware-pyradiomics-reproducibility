@@ -1,0 +1,30 @@
+{
+  "spacing_zyx_mm": [
+    5.0,
+    1.0,
+    1.0
+  ],
+  "shape_zyx": [
+    20,
+    40,
+    40
+  ],
+  "h_mm": 1.0,
+  "repeat_factors": [
+    5,
+    1,
+    1
+  ],
+  "nominal_expanded_shape": [
+    100,
+    40,
+    40
+  ],
+  "axis_support_error": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "n_features": 75,
+  "warning": "Native directional matrices retained by GLCM; NGTDM uses weighted native neighbors; three finite-volume families replicate labels and mask. Direction cosines are not used in spacing weights."
+}

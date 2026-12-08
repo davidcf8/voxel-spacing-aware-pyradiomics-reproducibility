@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Primary GLSZM mean NAE: 30 objects, 14 nonreference geometries, common bins of width 25. FV denotes original finite-volume GLSZM; its analytical equivalent gives the same reported values. PV denotes the exploratory physical-volume definition, assessed against its own 1-mm$^3$-voxel reference; this is numerically identical to the conventional reference only at that voxel volume. Units describe the size-dependent factor; gray-level factors are unchanged. ``same denotes eight invariant features. The table compares standardized errors under the stated reference convention, not dimensionally interchangeable raw descriptors. Conventional resampling targets 1 mm.}
+\label{tab:fvfinal-physical-volume}
+\begin{tabular}{p{0.29\linewidth}lrrrrrr}
+\toprule
+Feature & PV unit & Native & FV=anal. & PV & NN & Linear & B-spline \\
+\midrule
+Gray Level Non Uniformity & same & 1.499 & 1.499 & 1.499 & 0.868 & 0.686 & 0.702 \\
+Gray Level Non Uniformity Normalized & same & 0.434 & 0.434 & 0.434 & 0.432 & 0.709 & 0.611 \\
+Gray Level Variance & same & 0.377 & 0.377 & 0.377 & 0.343 & 0.380 & 0.401 \\
+High Gray Level Zone Emphasis & same & 0.466 & 0.466 & 0.466 & 0.448 & 1.060 & 0.939 \\
+Large Area Emphasis & mm$^{6}$ & 1.960 & 6.869 & 1.193 & 1.175 & 0.949 & 0.734 \\
+Large Area High Gray Level Emphasis & mm$^{6}$ & 3.607 & 12.120 & 1.996 & 1.953 & 1.410 & 1.202 \\
+Large Area Low Gray Level Emphasis & mm$^{6}$ & 1.916 & 6.986 & 1.262 & 1.255 & 1.163 & 0.823 \\
+Low Gray Level Zone Emphasis & same & 0.555 & 0.555 & 0.555 & 0.542 & 2.033 & 2.147 \\
+Size Zone Non Uniformity & same & 1.420 & 1.420 & 1.420 & 0.933 & 0.750 & 0.810 \\
+Size Zone Non Uniformity Normalized & same & 0.531 & 0.531 & 0.531 & 0.623 & 0.543 & 0.539 \\
+Small Area Emphasis & mm$^{-6}$ & 0.598 & 1.708 & 16.705 & 1.640 & 0.668 & 0.677 \\
+Small Area High Gray Level Emphasis & mm$^{-6}$ & 0.730 & 1.890 & 17.252 & 1.837 & 1.001 & 1.021 \\
+Small Area Low Gray Level Emphasis & mm$^{-6}$ & 0.621 & 1.646 & 15.723 & 1.572 & 1.100 & 1.120 \\
+Zone Entropy & same & 0.397 & 0.397 & 0.397 & 0.417 & 0.443 & 0.368 \\
+Zone Percentage & mm$^{-3}$ & 2.360 & 1.229 & 1.772 & 1.030 & 0.828 & 0.845 \\
+Zone Variance & mm$^{6}$ & 2.140 & 7.199 & 1.041 & 1.009 & 0.916 & 0.719 \\
+\bottomrule
+\end{tabular}
+\end{table}

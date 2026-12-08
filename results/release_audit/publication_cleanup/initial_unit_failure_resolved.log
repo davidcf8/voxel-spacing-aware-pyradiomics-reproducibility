@@ -1,0 +1,13 @@
+..................................F.....                                 [100%]
+=================================== FAILURES ===================================
+_________________________ test_real_average_synthetic __________________________
+
+    def test_real_average_synthetic():
+>    from real_image_pipeline import thick_slice
+E    ModuleNotFoundError: No module named 'real_image_pipeline'
+
+.runs/publication-software/revision_validation/tests/test_reference.py:49: ModuleNotFoundError
+- generated xml file: LOCAL_WORKSPACE/work/release_cleanup/isolated/.runs/publication-software/revision_validation/02_reference_tests/pytest.xml -
+=========================== short test summary info ============================
+FAILED .runs/publication-software/revision_validation/tests/test_reference.py::test_real_average_synthetic
+1 failed, 39 passed in 0.98s

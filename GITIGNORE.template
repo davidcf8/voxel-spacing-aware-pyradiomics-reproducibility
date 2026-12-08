@@ -1,0 +1,29 @@
+# Copy to .gitignore in a Git working tree; this archive deliberately has no dotfiles.
+.venv/
+venv/
+.runs/
+__pycache__/
+.pytest_cache/
+pytest_cache/
+pytest_cache_*/
+*.py[cod]
+*.so
+*.dylib
+*.dll
+*.o
+*.a
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+__MACOSX/
+.repro_build/
+.repro_env/
+.repro_pyradiomics/
+reproduced_results/
+results/rerun/
+results/reproduction_environment.json
+# Scientific .tex tables and sanitized .log evidence are deliberately retained.

@@ -1,0 +1,37 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Primary paired GLCM results: 30 objects (10 classes, three realizations each), 14 nonreference geometries per object, common bins of width 25. NAE denotes absolute error divided by the IQR of 30 native 3D isotropic 1-mm references. $\Delta$ is aware minus native mean NAE; I/W/E denotes improved/worsened/equivalent under the original raw-error tolerance. Percent change is omitted if native error is numerically negligible. Pointwise percentile confidence intervals (CI) use 1000 object-level paired bootstrap resamples; they are not multiplicity adjusted.}
+\label{tab:fvfinal-bootstrap-glcm}
+\begin{tabular}{p{0.25\linewidth}rrrrrl}
+\toprule
+Feature & Native & Aware & $\Delta$ & Change (\%) & 95\% CI & I/W/E \\
+\midrule
+Autocorrelation & 0.597 & 0.566 & -0.030 & -5.1 & [-0.045, -0.018] & I \\
+Cluster Prominence & 0.257 & 0.216 & -0.042 & -16.2 & [-0.060, -0.025] & I \\
+Cluster Shade & 0.534 & 0.496 & -0.038 & -7.1 & [-0.118, 0.020] & I \\
+Cluster Tendency & 0.190 & 0.159 & -0.031 & -16.2 & [-0.043, -0.019] & I \\
+Contrast & 1.858 & 1.075 & -0.782 & -42.1 & [-1.007, -0.600] & I \\
+Correlation & 0.403 & 0.263 & -0.140 & -34.8 & [-0.179, -0.099] & I \\
+Difference Average & 1.843 & 1.128 & -0.715 & -38.8 & [-0.882, -0.558] & I \\
+Difference Entropy & 1.131 & 0.778 & -0.353 & -31.2 & [-0.470, -0.221] & I \\
+Difference Variance & 1.248 & 0.775 & -0.473 & -37.9 & [-0.613, -0.347] & I \\
+Id & 1.450 & 0.963 & -0.487 & -33.6 & [-0.633, -0.347] & I \\
+Idm & 1.584 & 1.018 & -0.567 & -35.8 & [-0.712, -0.418] & I \\
+Idmn & 1.243 & 0.741 & -0.502 & -40.4 & [-0.591, -0.427] & I \\
+Idn & 1.023 & 0.635 & -0.388 & -37.9 & [-0.456, -0.327] & I \\
+Imc1 & 0.391 & 0.344 & -0.047 & -12.0 & [-0.092, -0.006] & I \\
+Imc2 & 0.328 & 0.273 & -0.055 & -16.8 & [-0.087, -0.022] & I \\
+Inverse Variance & 0.745 & 0.791 & 0.046 & 6.2 & [-0.030, 0.113] & W \\
+Joint Average & 0.410 & 0.408 & -0.003 & -0.6 & [-0.014, 0.008] & I \\
+Joint Energy & 0.285 & 0.285 & $4.24\times10^{-4}$ & 0.1 & [-0.009, 0.010] & W \\
+Joint Entropy & 0.180 & 0.178 & -0.002 & -1.0 & [-0.013, 0.009] & I \\
+MCC & 0.392 & 0.317 & -0.075 & -19.1 & [-0.116, -0.032] & I \\
+Maximum Probability & 0.440 & 0.440 & $-5.90\times10^{-5}$ & -0.0 & [-0.023, 0.027] & I \\
+Sum Average & 0.410 & 0.408 & -0.003 & -0.6 & [-0.014, 0.008] & I \\
+Sum Entropy & 0.173 & 0.150 & -0.023 & -13.4 & [-0.032, -0.013] & I \\
+Sum Squares & 0.138 & 0.135 & -0.003 & -2.0 & [-0.006, $-4.35\times10^{-5}$] & I \\
+\bottomrule
+\end{tabular}
+\end{table}

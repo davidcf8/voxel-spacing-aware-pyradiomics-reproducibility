@@ -1,0 +1,16 @@
+{
+  "acquisitions": 16,
+  "methods": 19,
+  "feature_values": 14256,
+  "nonfinite": 0,
+  "total_extraction_seconds": 1.8172601689584553,
+  "maximum_guard_estimate_bytes": 138072320,
+  "seeds_excluded_from_evaluation": [
+    9001
+  ],
+  "full_acquisitions": 2700,
+  "estimated_extraction_minutes": 5.111044225195656,
+  "conservative_wall_budget_minutes": 60,
+  "process_memory_budget_GiB": 2,
+  "max_expanded_voxels": 20000000
+}

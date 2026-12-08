@@ -1,0 +1,256 @@
+running build_ext
+building 'radiomics._cmatrices' extension
+creating build/temp.macosx-11.1-arm64-cpython-310/radiomics/src
+clang -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -fwrapv -O2 -Wall -fPIC -O2 -isystem LOCAL_PATH_REDACTED -arch arm64 -fPIC -O2 -isystem LOCAL_PATH_REDACTED -arch arm64 -ICLEAN_ENV/lib/python3.10/site-packages/numpy/_core/include -ICLEAN_ENV/include -ILOCAL_PATH_REDACTED -c radiomics/src/_cmatrices.c -o build/temp.macosx-11.1-arm64-cpython-310/radiomics/src/_cmatrices.o
+radiomics/src/_cmatrices.c:174:45: warning: comparison of integers of different signs: 'npy_intp' (aka 'long') and 'unsigned long' [-Wsign-compare]
+  174 |   if (dims[0] * dims[1] * dims[2] * dims[3] > SIZE_MAX)
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~
+radiomics/src/_cmatrices.c:421:35: warning: comparison of integers of different signs: 'npy_intp' (aka 'long') and 'unsigned long' [-Wsign-compare]
+  421 |   if (dims[0] * dims[1] * dims[2] > SIZE_MAX)
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~
+radiomics/src/_cmatrices.c:524:45: warning: comparison of integers of different signs: 'npy_intp' (aka 'long') and 'unsigned long' [-Wsign-compare]
+  524 |   if (dims[0] * dims[1] * dims[2] * dims[3] > SIZE_MAX)
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~
+radiomics/src/_cmatrices.c:679:35: warning: comparison of integers of different signs: 'npy_intp' (aka 'long') and 'unsigned long' [-Wsign-compare]
+  679 |   if (dims[0] * dims[1] * dims[2] > SIZE_MAX)
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~
+radiomics/src/_cmatrices.c:814:9: warning: variable 'angles_arr' is used uninitialized whenever 'if' condition is true [-Wsometimes-uninitialized]
+  814 |     if (PyArray_NDIM(spacing_arr) != 1 || PyArray_DIM(spacing_arr, 0) != Nd)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+radiomics/src/_cmatrices.c:889:14: note: uninitialized use occurs here
+  889 |   Py_XDECREF(angles_arr);
+      |              ^~~~~~~~~~
+LOCAL_PATH_REDACTED note: expanded from macro 'Py_XDECREF'
+  571 | #define Py_XDECREF(op) _Py_XDECREF(_PyObject_CAST(op))
+      |                                                   ^~
+LOCAL_PATH_REDACTED note: expanded from macro '_PyObject_CAST'
+  112 | #define _PyObject_CAST(op) ((PyObject*)(op))
+      |                                         ^~
+radiomics/src/_cmatrices.c:814:5: note: remove the 'if' if its condition is always false
+  814 |     if (PyArray_NDIM(spacing_arr) != 1 || PyArray_DIM(spacing_arr, 0) != Nd)
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  815 |     {
+      |     ~
+  816 |       PyErr_SetString(PyExc_ValueError, "spacing must be a 1D array of length Nd");
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  817 |       goto fail;
+      |       ~~~~~~~~~~
+  818 |     }
+      |     ~
+radiomics/src/_cmatrices.c:814:9: warning: variable 'angles_arr' is used uninitialized whenever '||' condition is true [-Wsometimes-uninitialized]
+  814 |     if (PyArray_NDIM(spacing_arr) != 1 || PyArray_DIM(spacing_arr, 0) != Nd)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+radiomics/src/_cmatrices.c:889:14: note: uninitialized use occurs here
+  889 |   Py_XDECREF(angles_arr);
+      |              ^~~~~~~~~~
+LOCAL_PATH_REDACTED note: expanded from macro 'Py_XDECREF'
+  571 | #define Py_XDECREF(op) _Py_XDECREF(_PyObject_CAST(op))
+      |                                                   ^~
+LOCAL_PATH_REDACTED note: expanded from macro '_PyObject_CAST'
+  112 | #define _PyObject_CAST(op) ((PyObject*)(op))
+      |                                         ^~
+radiomics/src/_cmatrices.c:814:9: note: remove the '||' if its condition is always false
+  814 |     if (PyArray_NDIM(spacing_arr) != 1 || PyArray_DIM(spacing_arr, 0) != Nd)
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+radiomics/src/_cmatrices.c:808:9: warning: variable 'angles_arr' is used uninitialized whenever 'if' condition is true [-Wsometimes-uninitialized]
+  808 |     if (!spacing_arr)
+      |         ^~~~~~~~~~~~
+radiomics/src/_cmatrices.c:889:14: note: uninitialized use occurs here
+  889 |   Py_XDECREF(angles_arr);
+      |              ^~~~~~~~~~
+LOCAL_PATH_REDACTED note: expanded from macro 'Py_XDECREF'
+  571 | #define Py_XDECREF(op) _Py_XDECREF(_PyObject_CAST(op))
+      |                                                   ^~
+LOCAL_PATH_REDACTED note: expanded from macro '_PyObject_CAST'
+  112 | #define _PyObject_CAST(op) ((PyObject*)(op))
+      |                                         ^~
+radiomics/src/_cmatrices.c:808:5: note: remove the 'if' if its condition is always false
+  808 |     if (!spacing_arr)
+      |     ^~~~~~~~~~~~~~~~~
+  809 |     {
+      |     ~
+  810 |       PyErr_SetString(PyExc_ValueError, "Could not convert spacing to numpy array");
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  811 |       goto fail;
+      |       ~~~~~~~~~~
+  812 |     }
+      |     ~
+radiomics/src/_cmatrices.c:777:40: note: initialize the variable 'angles_arr' to silence this warning
+  777 |   PyArrayObject *ngtdm_arr, *angles_arr;
+      |                                        ^
+      |                                         = NULL
+radiomics/src/_cmatrices.c:963:35: warning: comparison of integers of different signs: 'npy_intp' (aka 'long') and 'unsigned long' [-Wsign-compare]
+  963 |   if (dims[0] * dims[1] * dims[2] > SIZE_MAX)
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~
+8 warnings generated.
+clang -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -fwrapv -O2 -Wall -fPIC -O2 -isystem LOCAL_PATH_REDACTED -arch arm64 -fPIC -O2 -isystem LOCAL_PATH_REDACTED -arch arm64 -ICLEAN_ENV/lib/python3.10/site-packages/numpy/_core/include -ICLEAN_ENV/include -ILOCAL_PATH_REDACTED -c radiomics/src/cmatrices.c -o build/temp.macosx-11.1-arm64-cpython-310/radiomics/src/cmatrices.o
+radiomics/src/cmatrices.c:27:17: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+   27 |   for (d = 1; d < Nd; d++)
+      |               ~ ^ ~~
+radiomics/src/cmatrices.c:40:22: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+   40 |       if (cur_idx[d] > bb[Nd + d])
+      |           ~~~~~~~~~~ ^ ~~~~~~~~~~
+radiomics/src/cmatrices.c:48:27: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+   48 |       else if (cur_idx[d] < bb[d])
+      |                ~~~~~~~~~~ ^ ~~~~~
+radiomics/src/cmatrices.c:56:20: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+   56 |     if (cur_idx[0] > bb[Nd])  // No need to check < bb[d], as initialization sets this at bb[d]
+      |         ~~~~~~~~~~ ^ ~~~~~~
+radiomics/src/cmatrices.c:62:21: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+   62 |       for (a = 0; a < Na; a++)
+      |                   ~ ^ ~~
+radiomics/src/cmatrices.c:65:23: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+   65 |         for (d = 0; d < Nd; d++)
+      |                     ~ ^ ~~
+radiomics/src/cmatrices.c:68:91: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+   68 |           if (cur_idx[d] + angles[a * Nd + d] < bb[d] ||  cur_idx[d] + angles[a * Nd + d] > bb[Nd + d])
+      |                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~
+radiomics/src/cmatrices.c:68:47: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+   68 |           if (cur_idx[d] + angles[a * Nd + d] < bb[d] ||  cur_idx[d] + angles[a * Nd + d] > bb[Nd + d])
+      |               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~
+radiomics/src/cmatrices.c:140:17: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  140 |   for (d = 1; d < Nd; d++)
+      |               ~ ^ ~~
+radiomics/src/cmatrices.c:153:22: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  153 |       if (cur_idx[d] > bb[Nd + d])
+      |           ~~~~~~~~~~ ^ ~~~~~~~~~~
+radiomics/src/cmatrices.c:158:27: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  158 |       else if (cur_idx[d] < bb[d])
+      |                ~~~~~~~~~~ ^ ~~~~~
+radiomics/src/cmatrices.c:162:24: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  162 |     if (i / strides[0] > bb[Nd])  // No need to check < bb[d], as initialization sets this at bb[d]
+      |         ~~~~~~~~~~~~~~ ^ ~~~~~~
+radiomics/src/cmatrices.c:177:27: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  177 |         if (processed_idx >= Ns)  // index out of range
+      |             ~~~~~~~~~~~~~ ^  ~~
+radiomics/src/cmatrices.c:202:23: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  202 |         for (d = 1; d < Nd; d++)
+      |                     ~ ^ ~~
+radiomics/src/cmatrices.c:206:23: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  206 |         for (a = 0; a < Na; a++)  // Iterate over angles to get the neighbours
+      |                     ~ ^ ~~
+radiomics/src/cmatrices.c:209:25: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  209 |           for (d = 0; d < Nd; d++)
+      |                       ~ ^ ~~
+radiomics/src/cmatrices.c:212:93: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  212 |             if (cur_idx[d] + angles[a * Nd + d] < bb[d] ||  cur_idx[d] + angles[a * Nd + d] > bb[Nd + d])
+      |                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~
+radiomics/src/cmatrices.c:212:49: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  212 |             if (cur_idx[d] + angles[a * Nd + d] < bb[d] ||  cur_idx[d] + angles[a * Nd + d] > bb[Nd + d])
+      |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~
+radiomics/src/cmatrices.c:229:33: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  229 |               if (processed_idx >= Ns)  // index out of range
+      |                   ~~~~~~~~~~~~~ ^  ~~
+radiomics/src/cmatrices.c:337:17: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  337 |   for (d = 1; d < Nd; d++)
+      |               ~ ^ ~~
+radiomics/src/cmatrices.c:343:17: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  343 |   for (a = 0; a < Na; a++)  // Iterate over angles to get the neighbours
+      |               ~ ^ ~~
+radiomics/src/cmatrices.c:349:19: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  349 |     for (d = 0; d < Nd; d++)
+      |                 ~ ^ ~~
+radiomics/src/cmatrices.c:370:21: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  370 |         if (cur_idx > bb[Nd + d])
+      |             ~~~~~~~ ^ ~~~~~~~~~~
+radiomics/src/cmatrices.c:377:26: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  377 |         else if (cur_idx < bb[d])
+      |                  ~~~~~~~ ^ ~~~~~
+radiomics/src/cmatrices.c:382:26: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  382 |       if (i / strides[0] > bb[Nd])  // No need to check < bb[d], as initialization sets this at bb[d]
+      |           ~~~~~~~~~~~~~~ ^ ~~~~~~
+radiomics/src/cmatrices.c:426:25: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  426 |             if (cur_idx > bb[Nd + d])
+      |                 ~~~~~~~ ^ ~~~~~~~~~~
+radiomics/src/cmatrices.c:433:30: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  433 |             else if (cur_idx < bb[d])
+      |                      ~~~~~~~ ^ ~~~~~
+radiomics/src/cmatrices.c:438:28: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  438 |         if (i / strides[0] > bb[Nd])
+      |             ~~~~~~~~~~~~~~ ^ ~~~~~~
+radiomics/src/cmatrices.c:504:85: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  504 |           if (cur_idx + angles[a * Nd + d] < bb[d] ||  cur_idx + angles[a * Nd + d] > bb[Nd + d])
+      |                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~
+radiomics/src/cmatrices.c:504:44: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  504 |           if (cur_idx + angles[a * Nd + d] < bb[d] ||  cur_idx + angles[a * Nd + d] > bb[Nd + d])
+      |               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~
+radiomics/src/cmatrices.c:535:37: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  535 |       for (glrlm_idx = 0; glrlm_idx < Ng; glrlm_idx++)
+      |                           ~~~~~~~~~ ^ ~~
+radiomics/src/cmatrices.c:578:17: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  578 |   for (d = 1; d < Nd; d++)
+      |               ~ ^ ~~
+radiomics/src/cmatrices.c:591:22: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  591 |       if (cur_idx[d] > bb[Nd + d])
+      |           ~~~~~~~~~~ ^ ~~~~~~~~~~
+radiomics/src/cmatrices.c:599:27: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  599 |       else if (cur_idx[d] < bb[d])
+      |                ~~~~~~~~~~ ^ ~~~~~
+radiomics/src/cmatrices.c:607:20: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  607 |     if (cur_idx[0] > bb[Nd])  // No need to check < bb[d], as initialization sets this at bb[d]
+      |         ~~~~~~~~~~ ^ ~~~~~~
+radiomics/src/cmatrices.c:616:21: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  616 |       for (a = 0; a < Na; a++)
+      |                   ~ ^ ~~
+radiomics/src/cmatrices.c:619:23: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  619 |         for (d = 0; d < Nd; d++)
+      |                     ~ ^ ~~
+radiomics/src/cmatrices.c:622:91: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  622 |           if (cur_idx[d] + angles[a * Nd + d] < bb[d] ||  cur_idx[d] + angles[a * Nd + d] > bb[Nd + d])
+      |                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~
+radiomics/src/cmatrices.c:622:47: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  622 |           if (cur_idx[d] + angles[a * Nd + d] < bb[d] ||  cur_idx[d] + angles[a * Nd + d] > bb[Nd + d])
+      |               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~
+radiomics/src/cmatrices.c:687:17: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  687 |   for (d = 1; d < Nd; d++) {
+      |               ~ ^ ~~
+radiomics/src/cmatrices.c:695:22: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  695 |       if (cur_idx[d] > bb[Nd + d]) {
+      |           ~~~~~~~~~~ ^ ~~~~~~~~~~
+radiomics/src/cmatrices.c:698:29: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  698 |       } else if (cur_idx[d] < bb[d]) {
+      |                  ~~~~~~~~~~ ^ ~~~~~
+radiomics/src/cmatrices.c:705:20: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  705 |     if (cur_idx[0] > bb[Nd])
+      |         ~~~~~~~~~~ ^ ~~~~~~
+radiomics/src/cmatrices.c:712:21: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  712 |       for (a = 0; a < Na; a++) {
+      |                   ~ ^ ~~
+radiomics/src/cmatrices.c:718:23: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  718 |         for (d = 0; d < Nd; d++) {
+      |                     ~ ^ ~~
+radiomics/src/cmatrices.c:784:17: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  784 |   for (d = 1; d < Nd; d++)
+      |               ~ ^ ~~
+radiomics/src/cmatrices.c:797:22: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  797 |       if (cur_idx[d] > bb[Nd + d])
+      |           ~~~~~~~~~~ ^ ~~~~~~~~~~
+radiomics/src/cmatrices.c:805:27: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  805 |       else if (cur_idx[d] < bb[d])
+      |                ~~~~~~~~~~ ^ ~~~~~
+radiomics/src/cmatrices.c:813:20: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  813 |     if (cur_idx[0] > bb[Nd])  // No need to check < bb[d], as initialization sets this at bb[d]
+      |         ~~~~~~~~~~ ^ ~~~~~~
+radiomics/src/cmatrices.c:821:21: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  821 |       for (a = 0; a < Na; a++)
+      |                   ~ ^ ~~
+radiomics/src/cmatrices.c:824:23: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  824 |         for (d = 0; d < Nd; d++)
+      |                     ~ ^ ~~
+radiomics/src/cmatrices.c:827:91: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  827 |           if (cur_idx[d] + angles[a * Nd + d] < bb[d] ||  cur_idx[d] + angles[a * Nd + d] > bb[Nd + d])
+      |                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~~~~~~
+radiomics/src/cmatrices.c:827:47: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int' [-Wsign-compare]
+  827 |           if (cur_idx[d] + angles[a * Nd + d] < bb[d] ||  cur_idx[d] + angles[a * Nd + d] > bb[Nd + d])
+      |               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~~~
+53 warnings generated.
+creating build/lib.macosx-11.1-arm64-cpython-310/radiomics
+clang -bundle -undefined dynamic_lookup -Wl,-rpath,LOCAL_PATH_REDACTED -LLOCAL_PATH_REDACTED -Wl,-rpath,LOCAL_PATH_REDACTED -LLOCAL_PATH_REDACTED build/temp.macosx-11.1-arm64-cpython-310/radiomics/src/_cmatrices.o build/temp.macosx-11.1-arm64-cpython-310/radiomics/src/cmatrices.o -o build/lib.macosx-11.1-arm64-cpython-310/radiomics/_cmatrices.cpython-310-darwin.so
+ld: warning: duplicate -rpath 'LOCAL_PATH_REDACTED' ignored
+building 'radiomics._cshape' extension
+clang -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -fwrapv -O2 -Wall -fPIC -O2 -isystem LOCAL_PATH_REDACTED -arch arm64 -fPIC -O2 -isystem LOCAL_PATH_REDACTED -arch arm64 -ICLEAN_ENV/lib/python3.10/site-packages/numpy/_core/include -ICLEAN_ENV/include -ILOCAL_PATH_REDACTED -c radiomics/src/_cshape.c -o build/temp.macosx-11.1-arm64-cpython-310/radiomics/src/_cshape.o
+clang -Wno-unused-result -Wsign-compare -Wunreachable-code -DNDEBUG -fwrapv -O2 -Wall -fPIC -O2 -isystem LOCAL_PATH_REDACTED -arch arm64 -fPIC -O2 -isystem LOCAL_PATH_REDACTED -arch arm64 -ICLEAN_ENV/lib/python3.10/site-packages/numpy/_core/include -ICLEAN_ENV/include -ILOCAL_PATH_REDACTED -c radiomics/src/cshape.c -o build/temp.macosx-11.1-arm64-cpython-310/radiomics/src/cshape.o
+clang -bundle -undefined dynamic_lookup -Wl,-rpath,LOCAL_PATH_REDACTED -LLOCAL_PATH_REDACTED -Wl,-rpath,LOCAL_PATH_REDACTED -LLOCAL_PATH_REDACTED build/temp.macosx-11.1-arm64-cpython-310/radiomics/src/_cshape.o build/temp.macosx-11.1-arm64-cpython-310/radiomics/src/cshape.o -o build/lib.macosx-11.1-arm64-cpython-310/radiomics/_cshape.cpython-310-darwin.so
+ld: warning: duplicate -rpath 'LOCAL_PATH_REDACTED' ignored
+copying build/lib.macosx-11.1-arm64-cpython-310/radiomics/_cmatrices.cpython-310-darwin.so -> radiomics
+copying build/lib.macosx-11.1-arm64-cpython-310/radiomics/_cshape.cpython-310-darwin.so -> radiomics

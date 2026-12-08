@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "wall_seconds": 0.0016089169948827475,
+  "process_peak_rss_bytes": 137887744,
+  "baseline_high_water_bytes": 137003008,
+  "native_shape": [
+    32,
+    32,
+    32
+  ],
+  "native_roi_voxels": 4224,
+  "spacing_zyx": [
+    1,
+    1,
+    1
+  ],
+  "guard": {
+    "expanded_voxels": 32768,
+    "expanded_roi": 4224,
+    "expansion_factor": 1,
+    "estimated_bytes": 136888320,
+    "budget_bytes": 2147483648,
+    "allowed": true
+  },
+  "input": 0,
+  "method": "aware_original",
+  "family": "gldm",
+  "repetition": 0
+}
